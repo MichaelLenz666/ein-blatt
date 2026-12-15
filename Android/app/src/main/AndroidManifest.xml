@@ -1,7 +1,7 @@
 <manifest package="de.ochtrup.tagesblatt.regional" xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.READ_CALENDAR"/>
-    <application android:label="Ein Blatt für heute · Regional" android:icon="@drawable/lesebuch" android:theme="@style/Lesebuch" android:allowBackup="false" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
+    <application android:label="Ein Blatt für heute · Regional" android:icon="@mipmap/ic_launcher" android:theme="@style/Lesebuch" android:allowBackup="false" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
         <activity android:name="de.ochtrup.tagesblatt.ReaderActivity" android:exported="true" android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize">
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
