@@ -313,6 +313,13 @@ nav a{padding:0 12px}
 .credits li{margin:0 0 6px}
 .credits a{color:var(--muted)}
 .credits p{margin:8px 0 0}
+.daycard .apo,.apo-card details.apo{border:0;margin:0;padding:0}
+.apo summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.apo summary::-webkit-details-marker{display:none}
+.apo summary h2{margin:0}
+.apo-chevron{font:700 34px/1 system-ui;color:#13695a;transition:transform .2s;padding:0 6px}
+.apo[open] .apo-chevron{transform:rotate(90deg)}
+.apo[open] summary{margin-bottom:12px}
 </style>
 
 </head>
@@ -329,7 +336,6 @@ nav a{padding:0 12px}
 <div class="weather-body weather-head"><h2 id="weather-title">Ochtrup</h2>
 <div id="warnings" aria-live="polite"></div>
 <div id="forecast" aria-live="polite"></div></div>
-<div id="tip" class="tip" hidden><span class="label">Tipp für heute</span><p id="tip-text"></p></div>
 <div class="camera-stage"><a id="cam-layer" hidden></a>
 <div class="cam-head"><label>Ansicht <select id="scene"><option value="burg">Burg Bentheim · Beispiel</option><option value="plain">Ohne Bild</option></select></label></div>
 <small id="windy-credit" hidden>Webcams provided by <a href="https://www.windy.com/">windy.com</a> · <a href="https://www.windy.com/webcams/add">add a webcam</a></small>
@@ -353,9 +359,9 @@ nav a{padding:0 12px}
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a></div></section>
 <section class="daycard theme-peach"><h2><span class="ico" aria-hidden="true">🌸</span><span class="label">Namenstag heute</span></h2><p><strong id="names"></strong><a id="name-source">Zum Namenstagskalender</a></p></section>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true">📖</span><span class="label">Dein Blatt</span></h2><time class="date" id="date"></time><article id="story"></article></section>
-<section class="daycard theme-mint" aria-labelledby="apo-title"><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Apotheken-Notdienst</span></h2>
+<section class="daycard theme-mint apo-card"><details class="apo"><summary><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Apotheken-Notdienst</span></h2><span class="apo-chevron" aria-hidden="true">›</span></summary>
 <ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
-<small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a> · Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a></small></section>
+<small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a> · Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a></small></details></section>
 
 </div><footer class="credits" aria-labelledby="credits-title"><h2 id="credits-title">Quellen und Hinweise</h2>
 <ul>
@@ -519,17 +525,6 @@ function paint(data, caption) {
   const hours=hourlyForecast(data);
   get("forecast").replaceChildren(hero);
   if(hours) get("forecast").append(hours);
-  tip(data.daily);
-}
-function tip(daily){
-  const low=daily.temperature_2m_min?.[0], rain=daily.precipitation_probability_max?.[0], high=daily.temperature_2m_max?.[0];
-  let text="";
-  if(Number.isFinite(low)&&low<=0) text=Number.isFinite(rain)&&rain>=40?"Es kann glatt werden. Lieber feste Schuhe und langsam machen.":"Frostig heute. Handschuhe und Schal nicht vergessen.";
-  else if(Number.isFinite(rain)&&rain>=60) text="Heute lieber den Schirm einpacken.";
-  else if(Number.isFinite(rain)&&rain<=20) text=Number.isFinite(high)&&high>=25?"Trocken und warm. Viel trinken und den Schatten suchen.":"Trocken heute. Gutes Wetter für einen Spaziergang.";
-  else text="Wechselhaft. Eine Jacke mit Kapuze passt heute gut.";
-  get("tip-text").textContent=text;
-  get("tip").hidden=false;
 }
 async function forecast(day,today,request) {
   const mode=get("weather-test").value;
