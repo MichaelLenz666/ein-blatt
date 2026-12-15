@@ -290,6 +290,29 @@ section.daycard.weather{background:linear-gradient(180deg,var(--navy),var(--navy
 /* Gedenken */
 .memorial{background:#ebe8e3}.memorial h2{color:#4a4640}.memorial .ico{background:#4a4640}
 .controls summary{padding-left:4px}
+
+/* ===== Seite 3 ===== */
+.brand{white-space:nowrap;font-size:13px;letter-spacing:.08em;padding:9px 10px}
+header{gap:6px}
+nav{flex:none}
+nav a{padding:0 12px}
+.memorial{background:#121212;color:#ece8e1}
+.memorial h2{color:#ece8e1}.memorial .ico{background:#2c2c2c}
+.memorial p,.memorial small{color:#b9b3a8!important}
+.memorial a{color:#f1dfb8}
+.memorial li{border-color:#ffffff22!important}
+.memorial li a{font:600 19px system-ui;color:#fff}
+.weather .data-credit{display:block;font-size:13px;color:#9fb3c8;margin-top:10px}
+.weather .data-credit a{color:#b9d6f2}
+#windy-credit{position:absolute;left:10px;bottom:8px;z-index:2;font-size:12px;color:#fff;background:#0d2234c8;border-radius:6px;padding:2px 8px}
+#windy-credit a{color:#fff}
+.camera-stage:has(#windy-credit:not([hidden])) #camera-credit{display:none}
+.credits{margin:26px 4px 6px;font-size:14px;line-height:1.5;color:var(--muted)}
+.credits h2{font:800 13px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.credits ul{padding:0;margin:0;list-style:none}
+.credits li{margin:0 0 6px}
+.credits a{color:var(--muted)}
+.credits p{margin:8px 0 0}
 </style>
 
 </head>
@@ -309,33 +332,44 @@ section.daycard.weather{background:linear-gradient(180deg,var(--navy),var(--navy
 <div id="tip" class="tip" hidden><span class="label">Tipp für heute</span><p id="tip-text"></p></div>
 <div class="camera-stage"><a id="cam-layer" hidden></a>
 <div class="cam-head"><label>Ansicht <select id="scene"><option value="burg">Burg Bentheim · Beispiel</option><option value="plain">Ohne Bild</option></select></label></div>
+<small id="windy-credit" hidden>Webcams provided by <a href="https://www.windy.com/">windy.com</a> · <a href="https://www.windy.com/webcams/add">add a webcam</a></small>
 <p id="camera-credit" role="status">Beispielaufnahme · <a href="https://www.meteoblue.com/de/wetter/webcams/ochtrup_deutschland_6557599">Webcam ansehen ↗</a></p></div>
 <div class="weather-body weather-extra"><h3 id="sun-label"></h3>
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
 <details class="weather-disclosure" id="history" hidden><summary>Wetter am selben Tag früher</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
-<details class="stations"><summary>📷 Regionale Kameras ansehen</summary><ul><li><a href="https://www.windy.com/webcams/1606491152">Bad Bentheim › North-west: Bentheim Castle ↗</a></li><li><a href="https://www.windy.com/webcams/1338720269">Haaksbergen › South: weercam ↗</a></li><li><a href="https://www.windy.com/webcams/1526982052">Vreden › South: Altes Rathaus - Musikschule Vreden-Südlohn e.V. ↗</a></li><li><a href="https://www.windy.com/webcams/1310412945">Ibbenburen: Schierloh › South-west: Gravenhorster Straße ↗</a></li><li><a href="https://www.windy.com/webcams/1214305868">Lingen › North: Marktplatz 2 ↗</a></li><li><a href="https://www.windy.com/webcams/1241624421">Münster › East: Geo 1 - Institut für Pharmazeutische und Medizinische Chemie, Universität Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1555591114">Munster-Mitte › West: Segelschule Overschmidt - Aasee ↗</a></li><li><a href="https://www.windy.com/webcams/1581985545">Munster-Mitte: Prinzipalmarkt ↗</a></li><li><a href="https://www.windy.com/webcams/1601802143">Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1219213655">Munster-Mitte: Heilig-Geist-Kirche ↗</a></li><li><a href="https://www.windy.com/webcams/1581322209">Senden: Senden Rathaus ↗</a></li><li><a href="https://www.windy.com/webcams/1363284282">Ludinghausen: Flugplatz Borkenberge West ↗</a></li></ul></details><small><a href="https://www.wetteronline.de/wetter/ochtrup">WetterOnline</a> · <a href="https://www.sonnenuntergang.de/sonnenuntergang/48607/Ochtrup/dezember.html">Sonnenzeiten</a></small>
-<small id="windy-credit" hidden>Webcams provided by <a href="https://www.windy.com/">Windy.com</a> · <a href="https://www.windy.com/webcams/add">add a webcam</a></small>
-<small><a href="https://open-meteo.com/">Open-Meteo</a></small></div>
+<details class="stations"><summary>📷 Regionale Kameras ansehen</summary><ul><li><a href="https://www.windy.com/webcams/1606491152">Bad Bentheim › North-west: Bentheim Castle ↗</a></li><li><a href="https://www.windy.com/webcams/1338720269">Haaksbergen › South: weercam ↗</a></li><li><a href="https://www.windy.com/webcams/1526982052">Vreden › South: Altes Rathaus - Musikschule Vreden-Südlohn e.V. ↗</a></li><li><a href="https://www.windy.com/webcams/1310412945">Ibbenburen: Schierloh › South-west: Gravenhorster Straße ↗</a></li><li><a href="https://www.windy.com/webcams/1214305868">Lingen › North: Marktplatz 2 ↗</a></li><li><a href="https://www.windy.com/webcams/1241624421">Münster › East: Geo 1 - Institut für Pharmazeutische und Medizinische Chemie, Universität Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1555591114">Munster-Mitte › West: Segelschule Overschmidt - Aasee ↗</a></li><li><a href="https://www.windy.com/webcams/1581985545">Munster-Mitte: Prinzipalmarkt ↗</a></li><li><a href="https://www.windy.com/webcams/1601802143">Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1219213655">Munster-Mitte: Heilig-Geist-Kirche ↗</a></li><li><a href="https://www.windy.com/webcams/1581322209">Senden: Senden Rathaus ↗</a></li><li><a href="https://www.windy.com/webcams/1363284282">Ludinghausen: Flugplatz Borkenberge West ↗</a></li></ul></details><small class="data-credit">Wetterdaten: <a href="https://open-meteo.com/">Open-Meteo.com</a> · Warnungen und Pollen: Deutscher Wetterdienst</small></div>
 </section>
 <section class="daycard theme-blue" id="police"><h2><span class="ico" aria-hidden="true">🚔</span><span class="label">Polizei aus der Region</span></h2>
 <label>Gebiet <select id="district"><option value="near">Ochtrup und Nachbarorte</option><option value="ochtrup">Nur Ochtrup</option><option value="all">Kreis Steinfurt</option></select></label>
-<ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section><section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
-<div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><ul id="bins"></ul><small class="source">Abfuhrtermine: <a href="https://www.egst.de/de/abfallabholung/">EGST Kreis Steinfurt</a></small></section>
+<ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section>
+<aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside><section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
+<div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><ul id="bins"></ul></section>
 <section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine heute</span></h2>
 <ul id="appointments"></ul><div id="calendar-hint"></div></section>
 <section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
 <ul id="birthday-list"></ul></section>
-<section class="daycard theme-mint" aria-labelledby="apo-title"><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Apotheken-Notdienst</span></h2>
-<ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
-<small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a> · Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a></small></section>
 <section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte der Woche</span></h2>
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a></div></section>
 <section class="daycard theme-peach"><h2><span class="ico" aria-hidden="true">🌸</span><span class="label">Namenstag heute</span></h2><p><strong id="names"></strong><a id="name-source">Zum Namenstagskalender</a></p></section>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true">📖</span><span class="label">Dein Blatt</span></h2><time class="date" id="date"></time><article id="story"></article></section>
-<section class="daycard theme-red saying" aria-labelledby="saying-title"><h2 id="saying-title"><span class="ico" aria-hidden="true">💬</span><span class="label" id="saying-kind">Spruch des Tages</span></h2><blockquote id="saying"></blockquote><details id="riddle-answer" hidden><summary>Auflösung zeigen</summary><p id="riddle-text"></p></details></section>
-<aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
-</div><details class="controls"><summary>⚙ Einstellungen</summary>
+<section class="daycard theme-mint" aria-labelledby="apo-title"><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Apotheken-Notdienst</span></h2>
+<ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
+<small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a> · Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a></small></section>
+
+</div><footer class="credits" aria-labelledby="credits-title"><h2 id="credits-title">Quellen und Hinweise</h2>
+<ul>
+<li><b>Wetter:</b> <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, Darstellung angepasst.</li>
+<li><b>Warnungen, Pollenflug, Wetterrückblick:</b> Quelle: <a href="https://www.dwd.de/">Deutscher Wetterdienst</a> (Open Data, GeoNutzV).</li>
+<li><b>Webcams:</b> <a href="https://www.windy.com/webcams">Windy.com Webcams</a>. Bilder gehören den jeweiligen Kamerabetreibern.</li>
+<li><b>Polizeimeldungen:</b> <a href="https://www.presseportal.de/blaulicht/nr/43526">Polizei Steinfurt über presseportal.de</a></li>
+<li><b>Gedenkseiten:</b> <a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Volkery Bestattungen</a></li>
+<li><b>Müllabfuhr:</b> <a href="https://www.egst.de/de/abfallabholung/">EGST Entsorgungsgesellschaft Steinfurt</a>, Stand 15.12.2026</li>
+<li><b>Apotheken-Notdienst:</b> <a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">aponet.de</a>, Daten der Bundesapothekerkammer</li>
+<li><b>Namenstage:</b> <a href="https://namenstage.katholisch.de/">katholisch.de</a> · <b>Sonnenzeiten:</b> <a href="https://www.sonnenuntergang.de/sonnenuntergang/48607/Ochtrup/dezember.html">sonnenuntergang.de</a> · <b>Mehr Wetter:</b> <a href="https://www.wetteronline.de/wetter/ochtrup">WetterOnline</a></li>
+</ul>
+<p>Alle Angaben ohne Gewähr. Termine und Geburtstage stammen aus dem Kalender dieses Handys und verlassen es nicht.</p></footer>
+<details class="controls"><summary>⚙ Einstellungen</summary>
 <div class="camera-settings">
 <label for="camera-key">Windy Webcams API-Key</label>
 <input id="camera-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="camera-storage">
@@ -857,7 +891,7 @@ async function showPharmacies() {
       const doc = new DOMParser().parseFromString(await loadText("/apotheken.html"), "text/html");
       items = [...doc.querySelectorAll("li.list-group-item")].map(li => ({
         name: li.querySelector(".name")?.textContent.trim(),
-        distance: li.querySelector(".distanz")?.textContent.replace(/Entfernung:\s*/, "").trim(),
+        distance: li.querySelector(".distanz")?.textContent.replace(/Entfernung:\s*/, "").trim().replace(".", ","),
         duty: [...li.querySelectorAll("p")].map(p => p.textContent.trim()).find(t => t.startsWith("Notdienst")),
         street: li.querySelector(".strasse")?.textContent.trim(),
         town: [li.querySelector(".plz")?.textContent.trim(), li.querySelector(".ort")?.textContent.trim()].filter(Boolean).join(" "),
@@ -889,34 +923,6 @@ async function showPharmacies() {
   }
 }
 
-// ---- Spruch oder Rätsel des Tages ----
-const SAYINGS = [
-  ["Morgenstund hat Gold im Mund."], ["Was hat einen Hals, aber keinen Kopf?", "Eine Flasche."],
-  ["Geteilte Freude ist doppelte Freude."], ["Je mehr man davon wegnimmt, desto größer wird es. Was ist das?", "Ein Loch."],
-  ["Gut Ding will Weile haben."], ["Was wird nass, während es trocknet?", "Ein Handtuch."],
-  ["In der Ruhe liegt die Kraft."], ["Es hat Zähne, beißt aber nie. Was ist das?", "Ein Kamm."],
-  ["Kommt Zeit, kommt Rat."], ["Welcher Monat hat 28 Tage?", "Alle zwölf."],
-  ["Wer rastet, der rostet."], ["Was gehört dir, wird aber von anderen viel öfter benutzt?", "Dein Name."],
-  ["Lachen ist die beste Medizin."], ["Es hat Blätter, ist aber kein Baum. Was ist das?", "Ein Buch."],
-  ["Liebe geht durch den Magen."], ["Was kann man fangen, aber nicht werfen?", "Eine Erkältung."],
-  ["Wo ein Wille ist, ist auch ein Weg."], ["Welches Haus hat weder Fenster noch Türen?", "Ein Schneckenhaus."],
-  ["Übung macht den Meister."], ["Was läuft den ganzen Tag und kommt doch nicht vom Fleck?", "Eine Uhr."],
-  ["Ende gut, alles gut."], ["Was ist schwerer: ein Kilo Federn oder ein Kilo Steine?", "Beides wiegt gleich viel."],
-  ["Aller Anfang ist schwer."], ["Was hat ein Bett, schläft aber nie?", "Ein Fluss."],
-  ["Viele Köche verderben den Brei."], ["Was geht durchs Glas, ohne es zu zerbrechen?", "Das Licht."],
-  ["Der Apfel fällt nicht weit vom Stamm."], ["Je mehr es trocknet, desto nasser wird es. Was ist es?", "Ein Geschirrtuch."],
-  ["Ohne Fleiß kein Preis."], ["Was hat vier Beine und kann trotzdem nicht laufen?", "Ein Tisch."]
-];
-function showSaying(today) {
-  const day = Math.floor((Date.parse(today) - Date.parse(today.slice(0, 4) + "-01-01")) / 864e5) + (+today.slice(0, 4)) * 7;
-  const [text, answer] = SAYINGS[day % SAYINGS.length];
-  get("saying-kind").textContent = answer ? "Rätsel des Tages" : "Spruch des Tages";
-  get("saying").textContent = answer ? text : "„" + text + "“";
-  get("riddle-answer").hidden = !answer;
-  get("riddle-answer").open = false;
-  get("riddle-text").textContent = answer || "";
-}
-
 // ---- Ablauf ----
 let lastDay;
 function refreshDay(force) {
@@ -925,7 +931,6 @@ function refreshDay(force) {
   lastDay = today;
   showBins(today);
   showBirthdays(today);
-  showSaying(today);
 }
 function refreshFeeds() { showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
 refreshDay(true);
