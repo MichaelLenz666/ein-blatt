@@ -4,9 +4,9 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "a90b538ec5e67b3ee221f21e3d8c7e2804402d126fe061a7ce056d5ea9adb2e1",
+  "index.html": "acf2bbccab33db86c5ad630b17e085d8511303da09cd00c9f62df67e2a173eff",
   "webcams.js": "448f8ea116a33bb25043302d0aa7a20a99f3a15ffaf5e1f6dc55b291e3c7706d"
  },
  "minApp": 9,
- "version": 1
+ "version": 2
 }

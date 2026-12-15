@@ -177,25 +177,140 @@ section[aria-labelledby="weather-title"]{padding:0;background:var(--card)}
 .saying details{border:0;padding:6px 0 0}
 .saying summary{font:600 16px system-ui;color:var(--accent)}
 .daycard>small.source,.daycard small.source{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+
+/* ===== Seite 2 · mehr Liebe zum Detail ===== */
+:root{--bg:#f2eee6;--ink:#1d2421;--muted:#5d6a63;--line:#e2dccf;--navy:#10233a;--navy2:#1b3a58;--serif:"Noto Serif",Georgia,serif}
+body{background:var(--bg);font:18px/1.55 system-ui,sans-serif}
+main{padding:0 14px 36px}
+header{background:var(--bg);margin:0 -14px;padding:10px 14px 8px}
+.brand{display:inline-block;background:#2f5444;color:#fff;font:800 15px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:8px}
+nav a{font-size:15px}
+#greeting{margin:14px 4px 0;font:500 17px var(--serif);color:var(--muted)}
+#today-heading{margin:0 4px 10px;font:700 clamp(26px,7.4vw,34px)/1.15 var(--serif);letter-spacing:-.01em}
+.note{margin:0 4px 10px}
+.daycard,.story-card,.memorial{border:0;border-radius:24px;padding:18px 18px 20px;margin:14px 0;box-shadow:0 1px 2px #0000000d,0 6px 18px #00000010}
+.daycard h2,.memorial h2,.story-label{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:800 14px/1.2 system-ui;letter-spacing:.14em;text-transform:uppercase}
+.ico{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;font-size:20px;letter-spacing:0;background:#ffffffa8}
+.label{min-width:0}
+.keyfig .big,.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 8px}
+.big strong{font:800 clamp(40px,12vw,54px)/1 system-ui;letter-spacing:-.03em}
+.big .unit{font:600 20px system-ui;color:var(--muted)}
+.source,.daycard small.source{font-size:14px}
+/* Wetterkopf */
+section.daycard.weather{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#eef4fb;padding:0;overflow:hidden;margin:6px -14px 14px;border-radius:0 0 26px 26px}
+.weather .weather-head{padding:16px 18px 6px}
+#weather-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.weather .hero{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:0}
+.place strong{display:block;font:800 22px/1.2 system-ui;color:#fff}
+.place span{display:block;font-size:15px;color:#b9cadb;margin-top:2px}
+.now{text-align:right;display:grid;justify-items:end}
+.now-line{display:flex;align-items:center;gap:8px}
+.now-line .weather-icon{font-size:34px}
+.now strong{font:300 clamp(62px,18vw,80px)/.95 system-ui;letter-spacing:-.05em;color:#fff}
+.now b{font:600 18px system-ui;color:#fff}
+.now .range{font-size:15px;color:#b9cadb;white-space:pre}
+.weather .weather-hourly{border-top:1px solid #ffffff22;margin:12px -18px 0;padding:4px 18px 10px}
+.weather .weather-hourly h3{display:none}
+.weather .weather-hour{background:transparent;min-width:58px;gap:4px;padding:6px 2px}
+.weather .weather-hour:first-child .weather-hour-time{color:#ffd76a;font-weight:700}
+.weather .weather-hour strong{font:400 21px system-ui;color:#fff}
+.weather .weather-hour-time{font-size:15px;color:#dfe9f3}
+.weather .weather-hour-rain{color:#9cc8ea;font-size:14px}
+.warn{margin:0 0 8px}
+.tip{margin:4px 14px 14px;background:#3a2238;border:1px solid #8a5577;border-radius:20px;padding:12px 16px;position:relative}
+.tip:before{content:"";position:absolute;top:-9px;right:56px;width:16px;height:16px;background:#3a2238;border-left:1px solid #8a5577;border-top:1px solid #8a5577;transform:rotate(45deg)}
+.tip .label{display:block;font:800 13px system-ui;letter-spacing:.14em;text-transform:uppercase;color:#f0b9d3}
+.tip p{margin:4px 0 0;font:500 21px/1.4 var(--serif);color:#fff}
+.weather .camera-stage{margin:0 14px;border-radius:18px;overflow:hidden;max-height:200px}
+.weather .weather-extra{padding:12px 18px 16px}
+.weather #sun{border-color:#ffffff22}
+.weather #sun dt{color:#b9cadb}
+.weather #sun dd{color:#fff}
+.weather #pollen{color:#b9cadb}.weather #pollen b{color:#fff}
+.weather summary,.weather .weather-body summary{color:#dfe9f3}
+.weather #past{background:#ffffff14;color:#fff}
+.weather a,.weather .weather-body>small a{color:#b9d6f2}
+.weather .weather-body>small{color:#b9cadb}
+.weather .stations li{border-color:#ffffff22!important}
+/* Farbthemen */
+#police.theme-blue{background:#e5eef9}.theme-blue h2{color:#1f4b86}.theme-blue .ico{background:#1f4b86;color:#fff}
+.theme-green{background:#dcefe3}.theme-green h2{color:#1d6b45}.theme-green .ico{background:#1d6b45}
+.theme-lilac{background:#ebe6f7}.theme-lilac h2{color:#5a3d9a}.theme-lilac .ico{background:#5a3d9a}
+.theme-rose{background:#fbe3e6}.theme-rose h2{color:#a3263f}.theme-rose .ico{background:#a3263f}
+.theme-mint{background:#dff3ef}.theme-mint h2{color:#126b5d}.theme-mint .ico{background:#126b5d}
+.theme-sand{background:#fbf0d6}.theme-sand h2{color:#8a5a00}.theme-sand .ico{background:#8a5a00}
+.theme-peach,.daycard.theme-peach:has(#names){background:#fde7d8}.theme-peach h2{color:#a4471a}.theme-peach .ico{background:#a4471a}
+.theme-red{background:#fde2dc}.theme-red h2{color:#b3261e}.theme-red .ico{background:#b3261e}
+/* Polizei */
+#police label{font-size:15px}
+#district{background:#fff;border-color:#c9d8ea}
+#reports li{border-color:#c9d8ea;padding:12px 0}
+#reports .meta{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+#reports .meta b{color:#1f4b86}#reports .meta span{color:var(--muted)}
+#police #reports a{display:block;font:500 19px/1.35 system-ui;color:var(--ink);text-decoration:none;margin-top:2px}
+#reports a:after{content:""}
+#police>small{font-size:14px}
+/* Müll */
+#bins-next .chips{display:flex;flex-wrap:wrap;gap:6px}
+.bin{background:#fff;font-size:16px;padding:5px 12px 5px 8px}
+.bin i{width:16px;height:16px}
+#bins-next .big strong{color:#123d29}
+.tomorrow{background:#fff;border:2px solid #1d6b45;font-size:17px;margin:10px 0}
+#bins{margin-top:8px;padding:0;list-style:none}
+.row .when{white-space:nowrap;min-width:92px}
+.chips .bin,#bins .bin{margin:2px 4px 2px 0}
+#bins .row{border-color:#b9dcc6}
+#bins .when{color:#1d6b45}
+/* Termine, Geburtstage */
+.dein-tag .row{border-color:#0000001a;font-size:18px}
+.theme-lilac .when{color:#5a3d9a}.theme-rose .when{color:#a3263f}
+.calendar-connect{background:#fff;border-color:#5a3d9a;color:#5a3d9a;font-weight:600}
+/* Apotheke */
+#pharmacies b{font:700 21px system-ui}
+#pharmacies li{border-color:#b6ddd5}
+.call{background:#126b5d;border-radius:999px;padding:0 18px}
+.theme-mint .source a{color:#126b5d}
+/* Prospekte */
+.flyers a{border-radius:18px;min-height:96px;font-size:22px}
+.flyers .aldi{background:#0b2a6b}.flyers .lidl{background:#0050aa;box-shadow:inset 0 -6px 0 #ffe500}
+/* Namenstag */
+.theme-peach p{margin:0;color:var(--muted)}
+#names{font:700 30px/1.2 var(--serif);color:#3d1d0c}
+/* Blatt */
+.story-card{background:#fffdf6}
+.story-label{color:#2f5444}.story-label .ico{background:#2f5444}
+.story-card .date{font:700 14px system-ui;letter-spacing:.1em;color:var(--muted)}
+.story-card article{font-family:var(--serif);font-size:19px;line-height:1.6}
+.story-card h1{font:700 clamp(30px,8.5vw,40px)/1.12 var(--serif);letter-spacing:-.01em}
+.story-card summary{font-family:system-ui}
+/* Spruch */
+.saying blockquote{font:700 clamp(25px,7vw,30px)/1.3 var(--serif);color:#3b0d0a}
+.saying summary{color:#b3261e}
+.saying #riddle-text{font:500 21px var(--serif);margin:6px 0 0}
+/* Gedenken */
+.memorial{background:#ebe8e3}.memorial h2{color:#4a4640}.memorial .ico{background:#4a4640}
+.controls summary{padding-left:4px}
 </style>
 
 </head>
 <body><main>
-<header>Ein Blatt für heute
+<header><span class="brand">Ein Blatt für heute</span>
 <nav aria-label="Lesebuch"><a href="#heute">Heute</a><a href="#archiv">Archiv</a></nav>
 </header>
 
-<time id="today-heading"></time><section id="archive" hidden><h1>Archiv</h1><p id="archive-note"></p><ul class="archive" id="archive-list"></ul></section>
+<p id="greeting"></p><time id="today-heading"></time><section id="archive" hidden><h1>Archiv</h1><p id="archive-note"></p><ul class="archive" id="archive-list"></ul></section>
 <div id="reading">
 <p class="note" id="note" hidden></p>
 
-<section class="daycard" aria-labelledby="weather-title">
+<section class="daycard weather" aria-labelledby="weather-title">
+<div class="weather-body weather-head"><h2 id="weather-title">Ochtrup</h2>
+<div id="warnings" aria-live="polite"></div>
+<div id="forecast" aria-live="polite"></div></div>
+<div id="tip" class="tip" hidden><span class="label">Tipp für heute</span><p id="tip-text"></p></div>
 <div class="camera-stage"><a id="cam-layer" hidden></a>
 <div class="cam-head"><label>Ansicht <select id="scene"><option value="burg">Burg Bentheim · Beispiel</option><option value="plain">Ohne Bild</option></select></label></div>
 <p id="camera-credit" role="status">Beispielaufnahme · <a href="https://www.meteoblue.com/de/wetter/webcams/ochtrup_deutschland_6557599">Webcam ansehen ↗</a></p></div>
-<div class="weather-body"><h2 id="weather-title">Ochtrup</h2>
-<div id="warnings" aria-live="polite"></div>
-<div id="forecast" aria-live="polite"></div><h3 id="sun-label"></h3>
+<div class="weather-body weather-extra"><h3 id="sun-label"></h3>
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
 <details class="weather-disclosure" id="history" hidden><summary>Wetter am selben Tag früher</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
@@ -203,23 +318,23 @@ section[aria-labelledby="weather-title"]{padding:0;background:var(--card)}
 <small id="windy-credit" hidden>Webcams provided by <a href="https://www.windy.com/">Windy.com</a> · <a href="https://www.windy.com/webcams/add">add a webcam</a></small>
 <small><a href="https://open-meteo.com/">Open-Meteo</a></small></div>
 </section>
-<section class="daycard" id="police"><h2><span aria-hidden="true" class="beacon">🚨</span> Polizei aus der Region</h2>
+<section class="daycard theme-blue" id="police"><h2><span class="ico" aria-hidden="true">🚔</span><span class="label">Polizei aus der Region</span></h2>
 <label>Gebiet <select id="district"><option value="near">Ochtrup und Nachbarorte</option><option value="ochtrup">Nur Ochtrup</option><option value="all">Kreis Steinfurt</option></select></label>
-<ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section><section class="daycard dein-tag" aria-labelledby="tag-title"><h2 id="tag-title">📅 Dein Tag</h2>
-<div id="bins-tomorrow" class="tomorrow" hidden></div>
-<h3>Termine heute</h3><ul id="appointments"></ul><div id="calendar-hint"></div>
-<h3>Geburtstage</h3><ul id="birthday-list"></ul>
-<h3 id="bins-title">Müllabfuhr</h3><ul id="bins"></ul>
-<small class="source">Abfuhrtermine: <a href="https://www.egst.de/de/abfallabholung/">EGST Kreis Steinfurt</a></small></section>
-<section class="daycard" aria-labelledby="apo-title"><h2 id="apo-title">💊 Apotheken-Notdienst</h2>
+<ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section><section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
+<div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><ul id="bins"></ul><small class="source">Abfuhrtermine: <a href="https://www.egst.de/de/abfallabholung/">EGST Kreis Steinfurt</a></small></section>
+<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine heute</span></h2>
+<ul id="appointments"></ul><div id="calendar-hint"></div></section>
+<section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
+<ul id="birthday-list"></ul></section>
+<section class="daycard theme-mint" aria-labelledby="apo-title"><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Apotheken-Notdienst</span></h2>
 <ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
 <small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a> · Ärztlicher Bereitschaftsdienst <a href="tel:116117">116 117</a></small></section>
-<section class="daycard" aria-labelledby="flyer-title"><h2 id="flyer-title">🛒 Prospekte der Woche</h2>
+<section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte der Woche</span></h2>
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a></div></section>
-<section class="daycard"><h2>✿ Namenstage</h2><p><strong id="names"></strong><a id="name-source">Zum Namenstagskalender</a></p></section>
-<section class="story-card"><time class="date" id="date"></time><article id="story"></article></section>
-<section class="daycard saying" aria-labelledby="saying-title"><h2 id="saying-title">💬 <span id="saying-kind">Spruch des Tages</span></h2><blockquote id="saying"></blockquote><details id="riddle-answer" hidden><summary>Auflösung zeigen</summary><p id="riddle-text"></p></details></section>
-<aside class="memorial"><h2>🕯️ Gedenkportal</h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
+<section class="daycard theme-peach"><h2><span class="ico" aria-hidden="true">🌸</span><span class="label">Namenstag heute</span></h2><p><strong id="names"></strong><a id="name-source">Zum Namenstagskalender</a></p></section>
+<section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true">📖</span><span class="label">Dein Blatt</span></h2><time class="date" id="date"></time><article id="story"></article></section>
+<section class="daycard theme-red saying" aria-labelledby="saying-title"><h2 id="saying-title"><span class="ico" aria-hidden="true">💬</span><span class="label" id="saying-kind">Spruch des Tages</span></h2><blockquote id="saying"></blockquote><details id="riddle-answer" hidden><summary>Auflösung zeigen</summary><p id="riddle-text"></p></details></section>
+<aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
 </div><details class="controls"><summary>⚙ Einstellungen</summary>
 <div class="camera-settings">
 <label for="camera-key">Windy Webcams API-Key</label>
@@ -327,8 +442,8 @@ function hourlyForecast(live) {
   const strip=node('ul','','weather-strip');
   strip.tabIndex=0;
   strip.setAttribute('aria-label','Stundenwerte, horizontal scrollbar');
-  for (const hour of rows) {
-    const time=hour.time.slice(11,16);
+  for (const [index,hour] of rows.entries()) {
+    const time=index===0?'Jetzt':hour.time.slice(11,16);
     const item=node('li','','weather-hour');
     item.append(node('span',time,'weather-hour-time'),weatherIcon(hour.code,hour.day),node('strong',degrees(hour.temp)));
     if (Number.isFinite(hour.rain)) {
@@ -350,24 +465,37 @@ const degrees = value => Math.round(value)+"°";
 function sample(day) {
   const temps=[2,2,3,3,2,1,1,0];
   return {current:{time:day+"T10:00",temperature_2m:2,weather_code:71,is_day:1},
-    daily:{temperature_2m_min:[-2],temperature_2m_max:[3]},
+    daily:{temperature_2m_min:[-2],temperature_2m_max:[3],precipitation_probability_max:[70]},
     hourly:{time:temps.map((_,i)=>day+"T"+(10+i)+":00"),temperature_2m:temps,
       weather_code:[71,71,71,3,3,3,2,2],is_day:[1,1,1,1,1,1,1,0],
       precipitation_probability:[70,65,50,35,25,15,10,10]}};
 }
 function paint(data, caption) {
-  const hero=node("div","","hero");
   const current=data.current;
   const [,label]=weatherCondition(current.weather_code,current.is_day);
-  const temperature = node("div", "", "temperature");
-  temperature.append(node("strong", degrees(current.temperature_2m)));
-  const conditions = node("div", "", "conditions");
-  conditions.append(weatherIcon(current.weather_code, current.is_day), node("b", label),
-    node("span", "↓ " + degrees(data.daily.temperature_2m_min[0]) + "  ↑ " + degrees(data.daily.temperature_2m_max[0])));
-  hero.append(temperature, conditions);
+  const hero=node("div","","hero");
+  const place=node("div","","place");
+  const live=caption.startsWith("Open-Meteo");
+  place.append(node("strong","Ochtrup"),node("span",live?"Stand "+caption.split("· ")[1]:caption));
+  const now=node("div","","now");
+  const line=node("div","","now-line");
+  line.append(weatherIcon(current.weather_code,current.is_day),node("strong",degrees(current.temperature_2m)));
+  now.append(line,node("b",label),node("span","↓ "+degrees(data.daily.temperature_2m_min[0])+"   ↑ "+degrees(data.daily.temperature_2m_max[0]),"range"));
+  hero.append(place,now);
   const hours=hourlyForecast(data);
-  get("forecast").replaceChildren(...(caption.startsWith("Open-Meteo") ? [] : [node("small",caption)]),hero);
+  get("forecast").replaceChildren(hero);
   if(hours) get("forecast").append(hours);
+  tip(data.daily);
+}
+function tip(daily){
+  const low=daily.temperature_2m_min?.[0], rain=daily.precipitation_probability_max?.[0], high=daily.temperature_2m_max?.[0];
+  let text="";
+  if(Number.isFinite(low)&&low<=0) text=Number.isFinite(rain)&&rain>=40?"Es kann glatt werden. Lieber feste Schuhe und langsam machen.":"Frostig heute. Handschuhe und Schal nicht vergessen.";
+  else if(Number.isFinite(rain)&&rain>=60) text="Heute lieber den Schirm einpacken.";
+  else if(Number.isFinite(rain)&&rain<=20) text=Number.isFinite(high)&&high>=25?"Trocken und warm. Viel trinken und den Schatten suchen.":"Trocken heute. Gutes Wetter für einen Spaziergang.";
+  else text="Wechselhaft. Eine Jacke mit Kapuze passt heute gut.";
+  get("tip-text").textContent=text;
+  get("tip").hidden=false;
 }
 async function forecast(day,today,request) {
   const mode=get("weather-test").value;
@@ -397,7 +525,8 @@ function archive(released) {
     return row;
   }));
 }
-function markToday(){get("today-heading").textContent=new Intl.DateTimeFormat("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"}).format(new Date());}
+function greet(){const h=+new Intl.DateTimeFormat("de-DE",{hour:"numeric",hourCycle:"h23",timeZone:"Europe/Berlin"}).format(new Date());get("greeting").textContent=h<5?"Gute Nacht!":h<11?"Guten Morgen!":h<14?"Schönen Mittag!":h<18?"Guten Tag!":"Guten Abend!";}
+function markToday(){greet();get("today-heading").textContent=new Intl.DateTimeFormat("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"}).format(new Date());}
 async function render() {
   markToday();
   const request = ++revision;
@@ -465,13 +594,24 @@ function visibleReports(items,area){
   return valid.filter(i=>!superseded.has(i.link)&& (area==="all"||places.test(i.title.replace(/^POL-ST:\s*Kreis Steinfurt/i,""))))
     .sort((a,b)=>Date.parse(b.pubDate)-Date.parse(a.pubDate)).slice(0,3);
 }
+function ago(date){
+  const hours=Math.round((Date.now()-date)/36e5);
+  if(hours<1)return "gerade eben";
+  if(hours<24)return "vor "+hours+" Std.";
+  const days=Math.round(hours/24);
+  return days===1?"gestern":"vor "+days+" Tagen";
+}
 function displayReports(){
   const list=document.getElementById("reports");list.replaceChildren();
   for(const item of visibleReports(policeData.items,district.value)){
-    const row=document.createElement("li"), link=document.createElement("a"), time=document.createElement("small");
-    link.href=item.link;link.textContent=item.title.replace(/^POL-ST:\s*/,"");
-    time.textContent=timeLabel.format(new Date(item.pubDate))+" Uhr";
-    row.append(time,link);list.append(row);
+    const row=document.createElement("li"), link=document.createElement("a"), meta=document.createElement("div");
+    const text=item.title.replace(/^POL-ST:\s*/,"");
+    const cut=text.indexOf(", ");
+    const town=cut>0?text.slice(0,cut):"Kreis Steinfurt", what=cut>0?text.slice(cut+2):text;
+    meta.className="meta";
+    meta.append(node("b",town),node("span",ago(new Date(item.pubDate))));
+    link.href=item.link;link.textContent=what;
+    row.append(meta,link);list.append(row);
   }
   if(!list.children.length)list.textContent="Im vorliegenden Feed gibt es für dieses Gebiet keine Meldung.";
   document.getElementById("feed-state").textContent="Stand des Abrufs: "+timeLabel.format(new Date(policeData.checked))+" Uhr";
@@ -561,10 +701,21 @@ function bin(kind) {
   return el;
 }
 function showBins(today) {
-  if (window.PRIVAT?.strasse) get("bins-title").textContent = "Müllabfuhr · " + window.PRIVAT.strasse;
-  const upcoming = wasteDates.filter(d => d.date >= today).slice(0, 3);
+  if (window.PRIVAT?.strasse) get("bins-title").querySelector(".label").textContent = "Müllabfuhr · " + window.PRIVAT.strasse;
+  const upcoming = wasteDates.filter(d => d.date >= today).slice(0, 4);
   const list = get("bins");
-  list.replaceChildren(...upcoming.map(d => {
+  const next = get("bins-next");
+  next.replaceChildren();
+  if (upcoming.length) {
+    const first = upcoming[0];
+    const big = node("div", "", "big");
+    big.append(node("strong", relDay(first.date, today)));
+    if (/^(Heute|Morgen|Übermorgen)$/.test(relDay(first.date, today))) big.append(node("span", shortDate.format(new Date(first.date + "T12:00:00Z")), "unit"));
+    const chips = node("div", "", "chips");
+    chips.append(...first.kinds.map(bin));
+    next.append(big, chips);
+  }
+  list.replaceChildren(...upcoming.slice(1).map(d => {
     const li = node("li", "", "row");
     const what = node("span", "");
     what.append(...d.kinds.map(bin));
