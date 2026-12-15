@@ -1,0 +1,8 @@
+# Persönliche Daten und Schlüssel gehören nie ins öffentliche Repository
+Android/app/src/main/assets/privat.js
+*.p12
+*.jks
+*.pem
+*.apk
+Auslieferung/
+__pycache__/
