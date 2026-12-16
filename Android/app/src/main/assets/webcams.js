@@ -122,6 +122,8 @@
 
   function clearOptions() {
     scene.querySelectorAll("[data-camera]").forEach(option => option.remove());
+    const sample = scene.querySelector('option[value="burg"]');
+    if (sample) sample.hidden = false;
   }
 
   async function loadCameras(activate = false) {
@@ -144,7 +146,10 @@
       }
       const first = cameras.find(camera => /bentheim/i.test(camera.title) && /castle|burg/i.test(camera.title))
         || cameras.find(camera => /bentheim/i.test(camera.title)) || cameras[0];
-      const available = Array.from(scene.options).some(option => option.value === preferred);
+      // Sobald Live-Kameras da sind, zählt das Beispielbild nicht mehr als Auswahl.
+      const sample = scene.querySelector('option[value="burg"]');
+      if (sample) sample.hidden = true;
+      const available = preferred === "plain" || (preferred?.startsWith("id-") && Array.from(scene.options).some(option => option.value === preferred));
       const firstActivation = activate && selectionAtStart === selectionVersion && !preferred?.startsWith("id-");
       scene.value = available && !firstActivation ? preferred : "id-" + first.webcamId;
       remember(scene.value);
