@@ -275,7 +275,6 @@ section.daycard.weather{background:linear-gradient(180deg,var(--navy),var(--navy
 .flyers .aldi{background:#0b2a6b}.flyers .lidl{background:#0050aa;box-shadow:inset 0 -6px 0 #ffe500}
 /* Namenstag */
 .theme-peach p{margin:0;color:var(--muted)}
-#names{font:700 30px/1.2 var(--serif);color:#3d1d0c}
 /* Blatt */
 .story-card{background:#fffdf6}
 .story-label{color:#2f5444}.story-label .ico{background:#2f5444}
@@ -327,15 +326,20 @@ nav a{padding:0 12px}
 .call{display:block;background:#13695a;color:#fff!important;text-decoration:none;border-radius:14px;padding:12px 16px;font:600 17px system-ui}
 .call.urgent{background:#b3261e}
 .apo-head{font:800 13px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#13695a;margin:6px 0 8px}
+
+/* Namenstag als Hinweis unter dem Datum */
+.nameday-badge{display:inline-block;margin:0 4px 14px;padding:8px 16px;max-width:calc(100% - 8px);box-sizing:border-box;border-radius:999px;background:#fde7d6;color:#3d1d0c;font:600 16px/1.3 system-ui}
+#nameday #names{display:inline;margin:0;font:inherit;color:inherit}
+.nameday-badge a{color:#8a3b12;text-decoration:underline;text-underline-offset:2px}
 </style>
 
 </head>
 <body><main>
 <header><span class="brand">Ein Blatt für heute</span>
-<nav aria-label="Lesebuch"><a href="#heute">Heute</a><a href="#archiv">Archiv</a></nav>
+
 </header>
 
-<p id="greeting"></p><time id="today-heading"></time><section id="archive" hidden><h1>Archiv</h1><p id="archive-note"></p><ul class="archive" id="archive-list"></ul></section>
+<p id="greeting"></p><time id="today-heading"></time><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p>
 <div id="reading">
 <p class="note" id="note" hidden></p>
 
@@ -351,7 +355,7 @@ nav a{padding:0 12px}
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
 <details class="weather-disclosure" id="history" hidden><summary>Wetter am selben Tag früher</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
-<details class="stations"><summary>📷 Regionale Kameras ansehen</summary><ul><li><a href="https://www.windy.com/webcams/1606491152">Bad Bentheim › North-west: Bentheim Castle ↗</a></li><li><a href="https://www.windy.com/webcams/1338720269">Haaksbergen › South: weercam ↗</a></li><li><a href="https://www.windy.com/webcams/1526982052">Vreden › South: Altes Rathaus - Musikschule Vreden-Südlohn e.V. ↗</a></li><li><a href="https://www.windy.com/webcams/1310412945">Ibbenburen: Schierloh › South-west: Gravenhorster Straße ↗</a></li><li><a href="https://www.windy.com/webcams/1214305868">Lingen › North: Marktplatz 2 ↗</a></li><li><a href="https://www.windy.com/webcams/1241624421">Münster › East: Geo 1 - Institut für Pharmazeutische und Medizinische Chemie, Universität Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1555591114">Munster-Mitte › West: Segelschule Overschmidt - Aasee ↗</a></li><li><a href="https://www.windy.com/webcams/1581985545">Munster-Mitte: Prinzipalmarkt ↗</a></li><li><a href="https://www.windy.com/webcams/1601802143">Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1219213655">Munster-Mitte: Heilig-Geist-Kirche ↗</a></li><li><a href="https://www.windy.com/webcams/1581322209">Senden: Senden Rathaus ↗</a></li><li><a href="https://www.windy.com/webcams/1363284282">Ludinghausen: Flugplatz Borkenberge West ↗</a></li></ul></details><small class="data-credit">Wetterdaten: <a href="https://open-meteo.com/">Open-Meteo.com</a> · Warnungen und Pollen: Deutscher Wetterdienst</small></div>
+<details class="stations"><summary>📷 Regionale Kameras ansehen</summary><ul><li><a href="https://www.windy.com/webcams/1606491152">Bad Bentheim › North-west: Bentheim Castle ↗</a></li><li><a href="https://www.windy.com/webcams/1338720269">Haaksbergen › South: weercam ↗</a></li><li><a href="https://www.windy.com/webcams/1526982052">Vreden › South: Altes Rathaus - Musikschule Vreden-Südlohn e.V. ↗</a></li><li><a href="https://www.windy.com/webcams/1310412945">Ibbenburen: Schierloh › South-west: Gravenhorster Straße ↗</a></li><li><a href="https://www.windy.com/webcams/1214305868">Lingen › North: Marktplatz 2 ↗</a></li><li><a href="https://www.windy.com/webcams/1241624421">Münster › East: Geo 1 - Institut für Pharmazeutische und Medizinische Chemie, Universität Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1555591114">Munster-Mitte › West: Segelschule Overschmidt - Aasee ↗</a></li><li><a href="https://www.windy.com/webcams/1581985545">Munster-Mitte: Prinzipalmarkt ↗</a></li><li><a href="https://www.windy.com/webcams/1601802143">Münster ↗</a></li><li><a href="https://www.windy.com/webcams/1219213655">Munster-Mitte: Heilig-Geist-Kirche ↗</a></li><li><a href="https://www.windy.com/webcams/1581322209">Senden: Senden Rathaus ↗</a></li><li><a href="https://www.windy.com/webcams/1363284282">Ludinghausen: Flugplatz Borkenberge West ↗</a></li></ul></details></div>
 </section>
 
 
@@ -360,7 +364,7 @@ nav a{padding:0 12px}
 
 
 
-<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine heute</span></h2>
+<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Annettes Kalender</span></h2>
 <ul id="appointments"></ul><div id="calendar-hint"></div></section>
 <section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
 <ul id="birthday-list"></ul></section>
@@ -371,7 +375,7 @@ nav a{padding:0 12px}
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
 <section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte der Woche</span></h2>
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a></div></section>
-<section class="daycard theme-peach"><h2><span class="ico" aria-hidden="true">🌸</span><span class="label">Namenstag heute</span></h2><p><strong id="names"></strong><a id="name-source">Zum Namenstagskalender</a></p></section>
+
 <section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
 <div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><p id="bins-note" class="empty" hidden></p><details class="bins-more" id="bins-more" hidden><summary>Weitere Termine</summary><ul id="bins"></ul></details></section>
 <section class="daycard theme-mint apo-card"><details class="apo"><summary><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Notdienste</span></h2><span class="apo-sub">Arzt · Apotheke</span><span class="apo-chevron" aria-hidden="true">›</span></summary>
@@ -609,17 +613,6 @@ async function forecast(day,today,request) {
     if(request===revision)paint(sample(day.date),"Beispielwetter · Live-Abruf nicht verfügbar");
   }
 }
-function archive(released) {
-  get("archive-note").textContent = released.length ? "" : "Das erste Blatt erscheint an Heiligabend.";
-  get("archive-list").replaceChildren(...released.slice().reverse().map(day => {
-    const row = document.createElement("li");
-    const link = document.createElement("a");
-    link.href = "#blatt/" + day.date;
-    link.textContent = dateLabel(day.date) + " · " + day.title;
-    row.append(link);
-    return row;
-  }));
-}
 function greet(){const h=+new Intl.DateTimeFormat("de-DE",{hour:"numeric",hourCycle:"h23",timeZone:"Europe/Berlin"}).format(new Date());get("greeting").textContent=h<5?"Gute Nacht!":h<11?"Guten Morgen!":h<14?"Schönen Mittag!":h<18?"Guten Tag!":"Guten Abend!";}
 function markToday(){greet();get("today-heading").textContent=new Intl.DateTimeFormat("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"}).format(new Date());}
 async function render() {
@@ -628,18 +621,7 @@ async function render() {
   const today = lastDate = selectedDate.value || berlinDate.format(new Date());
   const route = location.hash.slice(1) || "heute";
   const released = days.filter(day => day.date <= today);
-  const showingArchive = route === "archiv";
-  get("archive").hidden = !showingArchive;
-  get("reading").hidden = showingArchive;
-  for (const link of document.querySelectorAll("nav a")) {
-    if (link.hash === (showingArchive ? "#archiv" : "#heute")) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  }
   window.scrollTo(0, 0);
-  if (showingArchive) {
-    archive(released);
-    return;
-  }
   const day = released.find(day => route === "blatt/" + day.date) ?? released.at(-1) ?? days[0];
   const note = get("note");
   note.textContent = !released.length ? "Vorschau · Start am 24. Dezember 2026"
@@ -647,8 +629,8 @@ async function render() {
   note.hidden = !note.textContent;
   get("date").dateTime = day.date;
   get("date").textContent = day.occasion + " · " + dateLabel(day.date);
-  get("names").textContent = day.names || "";
-  get("name-source").textContent = day.names ? "Zum Namenstagskalender" : "Wer heute Namenstag hat ↗";
+  get("names").textContent = day.names ? "Namenstag: " + day.names + " · " : "";
+  get("name-source").textContent = day.names ? "mehr ↗" : "Wer hat heute Namenstag? ↗";
   get("name-source").href = "https://namenstage.katholisch.de/namenstage.php?day=" + Number(day.date.slice(-2)) + "&month=" + Number(day.date.slice(5, 7));
   get("story-ico").textContent = day.ico || "📖";
   get("sun-label").textContent = "Sonnenzeiten am " + dateLabel(day.date);
