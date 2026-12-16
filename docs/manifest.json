@@ -35,9 +35,9 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "2b4c25768f1edd024631b0d22df3248fa455f4e26b8a9845745d02c93654c531",
+  "index.html": "9a7ea9d449693c34a6013179e63501de05ecbdf4dcfe6ed9e9bad00c07c49b43",
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 6
+ "version": 7
 }
