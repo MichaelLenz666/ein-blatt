@@ -1,5 +1,10 @@
 {
  "files": {
+  "content/2026-12-27.html": "de8c69223ecc70bfc7c5216b441cf7739ed480accc32a2a39f4d62f87f45c2a4",
+  "content/2026-12-28.html": "af60e7d4791532082c55174df93b7e7ed80db25b89ee3c7bbdfb0eeb26735297",
+  "content/2026-12-29.html": "af7d80efa6ccf8456d5adf6d96e6260caf2cfa4e4dcf78e961b47b7f0beaba81",
+  "content/2026-12-30.html": "d2ce72ee323e5b08cd7509a9ada832fdee80b1d09eaa5e4b2d32e8585e09c040",
+  "content/2026-12-31.html": "07a71a2869dc7a2def60cec5def577d171728c4c9a374933e64066fbe4eaf3ed",
   "content/2027-01-01.html": "2982a93907eb7c65fc3839908e16e40c0637a0bc2f08c1335e8ec1bf1cca3204",
   "content/2027-01-02.html": "7654148f912cc895b2d44d659901dae4470172db7103cde24f31f96b2bbe5c74",
   "content/2027-01-03.html": "802fba4fa3532770a65825c0cd76f46107b55e9db3c03b8f407b24ccc5451db9",
@@ -35,9 +40,9 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "9a7ea9d449693c34a6013179e63501de05ecbdf4dcfe6ed9e9bad00c07c49b43",
+  "index.html": "82ebc6efa1c0852ef567570b6b60e602a59f9607cef75ba0b8720c0dd53692fb",
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 7
+ "version": 8
 }
