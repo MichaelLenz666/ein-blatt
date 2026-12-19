@@ -40,10 +40,10 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "4899df8d7610bacd340654a748c23af3b1c76a5c9986aafbe81711acc248591c",
+  "index.html": "9646fc6f271b91d2cbaed8a6b28fdc2e7d77dcadd3f745bba82b58ff7d8431d6",
   "quellen.json": "c65d518adcf699b9f927aa28c8bbdcdecdbf748a76d10f4ddc59cd59488776f8",
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 11
+ "version": 12
 }
