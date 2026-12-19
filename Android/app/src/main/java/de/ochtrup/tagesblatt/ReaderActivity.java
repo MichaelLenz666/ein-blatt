@@ -66,6 +66,7 @@ public final class ReaderActivity extends Activity {
         reader.getSettings().setBuiltInZoomControls(true);
         reader.getSettings().setDisplayZoomControls(false);
         final WindyWebcams webcams = new WindyWebcams(getApplicationContext());
+        final FuelPrices fuel = new FuelPrices(getApplicationContext());
         calendar = new PhoneCalendar(this);
         web = new WebUpdater(this);
         reader.setWebViewClient(new WebViewClient() {
@@ -80,8 +81,11 @@ public final class ReaderActivity extends Activity {
                 if (isLocal(uri) && uri.getPath() != null && uri.getPath().startsWith("/kalender")) {
                     return calendarResponse(request);
                 }
-                if (isLocal(uri) && FEEDS.containsKey(uri.getPath())) {
-                    String[] feed = FEEDS.get(uri.getPath());
+                if (isLocal(uri) && uri.getPath() != null && uri.getPath().startsWith("/sprit/")) {
+                    return fuel.handle(request);
+                }
+                String[] feed = isLocal(uri) ? feedFor(uri.getPath()) : null;
+                if (feed != null) {
                     try {
                         java.net.URLConnection connection = new java.net.URL(feed[0]).openConnection();
                         connection.setConnectTimeout(8000);
@@ -132,6 +136,30 @@ public final class ReaderActivity extends Activity {
         if (state == null || reader.restoreState(state) == null)
             reader.loadUrl("https://" + HOST + "/index.html");
         startUpdate(true);
+    }
+    /**
+     * Quelle für einen lokalen Feed-Pfad: zuerst die fest eingebauten, dann quellen.json aus der
+     * signierten Leseseite (so kommen neue Quellen ohne neue APK). Nur https, nur einfache Pfade.
+     */
+    private String[] feedFor(String path) {
+        if (path == null) return null;
+        if (FEEDS.containsKey(path)) return FEEDS.get(path);
+        if (!path.matches("/[a-z0-9-]{1,40}\\.(xml|json|html)")) return null;
+        try (InputStream in = web.open("quellen.json")) {
+            java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+            byte[] buffer = new byte[4096];
+            int count;
+            while ((count = in.read(buffer)) != -1 && out.size() < 65536) out.write(buffer, 0, count);
+            org.json.JSONArray entry = new org.json.JSONObject(out.toString("UTF-8")).optJSONArray(path);
+            if (entry == null || entry.length() < 2) return null;
+            String url = entry.getString(0), type = entry.getString(1);
+            Uri source = Uri.parse(url);
+            if (!"https".equals(source.getScheme()) || source.getHost() == null || source.getUserInfo() != null) return null;
+            if (!type.matches("(application/(json|xml|rss\\+xml)|text/(html|plain|xml))")) return null;
+            return new String[]{url, type};
+        } catch (IOException | org.json.JSONException e) {
+            return null;
+        }
     }
     private WebResourceResponse calendarResponse(WebResourceRequest request) {
         if (request.isForMainFrame()) return plain(403, "");

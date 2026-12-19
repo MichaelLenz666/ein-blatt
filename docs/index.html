@@ -343,6 +343,19 @@ nav a{padding:0 12px}
 
 /* Lotto-Kachel */
 .flyers .lotto{grid-column:1 / -1;min-height:72px;background:#c8102e;box-shadow:inset 0 -6px 0 #ffd400}
+
+/* Rathaus und Spritpreise */
+#townhall-list{list-style:none;padding:0;margin:0}
+#townhall-list a{color:var(--ink);text-decoration:none;font-weight:600}
+#townhall .when{color:#1d6b45}
+#fuel ul{list-style:none;padding:0;margin:6px 0 0}
+.fuel-pick{display:flex;gap:8px;margin:2px 0 6px}
+.fuel-pick button{flex:1;border:1px solid #126b5d55;background:#fff8;color:#0d4f45;border-radius:999px;padding:8px 6px;font:600 15px system-ui}
+.fuel-pick button[aria-pressed="true"]{background:#126b5d;color:#fff;border-color:#126b5d}
+.fuel-row .when{font:750 24px/1.1 system-ui;color:#126b5d;min-width:96px}
+.fuel-row .when sup{font-size:13px;margin-left:1px}
+.fuel-row.cheapest .when{color:#0b7a3e}
+#fuel-state{display:block;margin-top:8px;font:400 14px/1.4 system-ui;color:var(--muted)}
 </style>
 
 </head>
@@ -384,10 +397,15 @@ nav a{padding:0 12px}
 <section class="daycard theme-blue" id="police"><h2><span class="ico" aria-hidden="true">🚔</span><span class="label">Polizei aus der Region</span></h2>
 <label>Gebiet <select id="district"><option value="near">Ochtrup und Nachbarorte</option><option value="ochtrup">Nur Ochtrup</option><option value="all">Kreis Steinfurt</option></select></label>
 <ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section>
+<section class="daycard theme-green" id="townhall" hidden><h2><span class="ico" aria-hidden="true">🏛️</span><span class="label">Neues aus dem Rathaus</span></h2>
+<ul id="townhall-list"></ul><small><a href="https://www.ochtrup.de/rathaus-buergerservice/presse-und-oeffentlichkeitsarbeit/aktuelles/">Alle Meldungen der Stadt Ochtrup ↗</a></small></section>
 <aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
 <section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte &amp; Lotto</span></h2>
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a><a class="lotto" href="https://www.lotto.de/lotto-6aus49/lottozahlen">🍀 LOTTO 6aus49<small id="lotto-sub">Gewinnzahlen ansehen ↗</small></a></div></section>
+<section class="daycard theme-mint" id="fuel" hidden><h2><span class="ico" aria-hidden="true">⛽</span><span class="label">Spritpreise in Ochtrup</span></h2>
+<div class="fuel-pick" role="group" aria-label="Sorte"><button type="button" data-fuel="e5">Super E5</button><button type="button" data-fuel="e10">E10</button><button type="button" data-fuel="diesel">Diesel</button></div>
+<ul id="fuel-list"></ul><small id="fuel-state"></small></section>
 
 <section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
 <div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><p id="bins-note" class="empty" hidden></p><details class="bins-more" id="bins-more" hidden><summary>Weitere Termine</summary><ul id="bins"></ul></details></section>
@@ -405,6 +423,8 @@ nav a{padding:0 12px}
 <li><b>Polizeimeldungen:</b> <a href="https://www.presseportal.de/blaulicht/nr/43526">Polizei Steinfurt über presseportal.de</a></li>
 <li><b>Gedenkseiten:</b> <a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Volkery Bestattungen</a></li>
 <li><b>Müllabfuhr:</b> <a href="https://www.egst.de/de/abfallabholung/">EGST Entsorgungsgesellschaft Steinfurt</a>, Stand 15.12.2026</li>
+<li><b>Spritpreise:</b> <a href="https://www.tankerkoenig.de/">Tankerkönig</a>, Daten der Markttransparenzstelle für Kraftstoffe (MTS-K), Lizenz <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+<li><b>Neues aus dem Rathaus:</b> <a href="https://www.ochtrup.de/rathaus-buergerservice/presse-und-oeffentlichkeitsarbeit/aktuelles/">Stadt Ochtrup</a></li>
 <li><b>Apotheken-Notdienst:</b> <a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">aponet.de</a>, Daten der Bundesapothekerkammer</li>
 <li><b>Namenstage:</b> <a href="https://namenstage.katholisch.de/">katholisch.de</a> · <b>Sonnenzeiten:</b> für Ochtrup berechnet (NOAA-Näherung, auf etwa eine Minute genau) · <b>Mehr Wetter:</b> <a href="https://www.wetteronline.de/wetter/ochtrup">WetterOnline</a></li>
 </ul>
@@ -417,6 +437,11 @@ nav a{padding:0 12px}
 <div class="camera-actions"><button id="camera-connect" type="button" disabled>Schlüssel speichern und Kameras laden</button>
 <button id="camera-forget" type="button" hidden>Schlüssel entfernen</button></div>
 <p id="cam-status" role="status"></p></div>
+<div class="camera-settings" id="fuel-settings">
+<label for="fuel-key">Tankerkönig API-Key (Spritpreise)</label>
+<input id="fuel-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none">
+<div class="camera-actions"><button id="fuel-save" type="button">Schlüssel speichern</button><button id="fuel-forget" type="button" hidden>Schlüssel entfernen</button></div>
+<p id="fuel-key-status" role="status"></p></div>
 <p>Das Testdatum steuert die Freigabe der Kalenderblätter.</p>
 <p><label>Testdatum <input type="date" id="test-date" ></label></p>
 <p><label>Wetterabruf <select id="weather-test"><option value="live">Live · heute</option><option value="example">Beispieldaten</option><option value="offline">Offline testen</option></select></label></p><p class="page-version" id="page-version"></p></details></main><script>
@@ -954,6 +979,111 @@ function nextPhase(from, full) {
   while (jdToDate(moonPhaseJD(k, full)) < from) k++;
   return jdToDate(moonPhaseJD(k, full));
 }
+// ---- Neues aus dem Rathaus (Stadt Ochtrup, Überschriften mit Link) ----
+async function showTownhall() {
+  const card = get("townhall");
+  try {
+    let items;
+    if (android) {
+      const response = await fetch("/stadt.html", { cache: "no-store" });
+      if (!response.ok) throw Error();
+      const doc = new DOMParser().parseFromString(await response.text(), "text/html");
+      items = [...doc.querySelectorAll("article[data-date]")].map(a => {
+        const link = a.querySelector('a[href^="https://www.ochtrup.de/"][href*="/aktuelles/nachrichten/"]');
+        const title = (a.querySelector("h2,h3,h4")?.textContent || "").replace(/\s+/g, " ").replace(/^\d\d\.\d\d\.\d{4}\s*/, "").trim();
+        return { date: new Date(Number(a.dataset.date)), href: link?.href, title, teaser: (a.querySelector("p")?.textContent || "").replace(/\s+/g, " ").trim() };
+      }).filter(x => x.href && x.title && !isNaN(x.date));
+      const seen = new Set();
+      items = items.filter(x => !seen.has(x.href) && seen.add(x.href));
+    } else {
+      items = [{ date: new Date(Date.now() - 864e5), href: "#", title: "Öffnungszeiten zum Jahreswechsel", teaser: "Beispielmeldung", sample: true },
+               { date: new Date(Date.now() - 2 * 864e5), href: "#", title: "Wochenmarkt am Jahresende", teaser: "Beispielmeldung", sample: true }];
+    }
+    items.sort((a, b) => b.date - a.date);
+    const short = d => new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "numeric", timeZone: "Europe/Berlin" }).format(d);
+    get("townhall-list").replaceChildren(...items.slice(0, 3).map(x => {
+      const li = node("li", "", "row"), body = node("span", ""), a = node("a", x.title);
+      a.href = x.href;
+      body.append(a);
+      if (x.sample) body.append(badge());
+      if (x.teaser) body.append(node("small", x.teaser));
+      li.append(node("span", short(x.date), "when"), body);
+      return li;
+    }));
+    card.hidden = !items.length;
+  } catch { card.hidden = true; }
+}
+
+// ---- Spritpreise (Tankerkönig / MTS-K). Schlüssel nur im Gerätespeicher der App ----
+const FUEL_LABEL = { e5: "Super E5", e10: "E10", diesel: "Diesel" };
+let fuelKind = (() => { try { return localStorage.getItem("fuelKind") || "e5"; } catch { return "e5"; } })();
+let fuelData = null;
+async function fuelApi(path, method = "GET", key) {
+  const headers = { "X-Tagesblatt-Client": "app" };
+  if (key) headers["X-Tagesblatt-Sprit-Key"] = key;
+  const response = await fetch("/sprit/" + path, { method, headers, cache: "no-store", credentials: "omit" });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) throw Object.assign(Error(body.error || "Abruf nicht möglich."), { status: response.status });
+  return body;
+}
+function paintFuel() {
+  for (const b of document.querySelectorAll("#fuel .fuel-pick button")) b.setAttribute("aria-pressed", String(b.dataset.fuel === fuelKind));
+  if (!fuelData) return;
+  const stations = fuelData.stations.filter(s => s.isOpen && typeof s[fuelKind] === "number" && s[fuelKind] > 0)
+    .sort((a, b) => a[fuelKind] - b[fuelKind]).slice(0, 4);
+  const price = v => { const t = v.toFixed(3).replace(".", ","); return [t.slice(0, -1), t.slice(-1)]; };
+  get("fuel-list").replaceChildren(...stations.map((s, i) => {
+    const li = node("li", "", "row fuel-row" + (i === 0 ? " cheapest" : ""));
+    const [main, sup] = price(s[fuelKind]);
+    const when = node("span", main, "when"); when.append(node("sup", sup));
+    const body = node("span", (s.brand || s.name || "Tankstelle").trim());
+    body.append(node("small", [s.street && (s.street + " " + (s.houseNumber || "")).trim(), s.place, s.dist != null ? s.dist.toFixed(1).replace(".", ",") + " km" : ""].filter(Boolean).join(" · ")));
+    li.append(when, body);
+    return li;
+  }));
+  if (!stations.length) get("fuel-list").replaceChildren(node("p", "Gerade hat keine Tankstelle in der Nähe geöffnet.", "empty"));
+  get("fuel-state").textContent = FUEL_LABEL[fuelKind] + " · geöffnete Tankstellen bis 6 km, günstigste zuerst · Stand "
+    + fuelData.at.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr · Tankerkönig (MTS-K)";
+}
+async function showFuel() {
+  const card = get("fuel");
+  if (!android) {
+    fuelData = { at: new Date(), stations: [
+      { brand: "Beispiel-Tankstelle", street: "Bahnhofstraße", houseNumber: "1", place: "Ochtrup", dist: 0.8, isOpen: true, e5: 1.749, e10: 1.689, diesel: 1.629 },
+      { brand: "Beispiel 2", street: "Laurenzstraße", houseNumber: "", place: "Ochtrup", dist: 1.4, isOpen: true, e5: 1.769, e10: 1.709, diesel: 1.649 }] };
+    card.hidden = false; paintFuel(); return;
+  }
+  try {
+    const data = await fuelApi("preise");
+    fuelData = { at: new Date(), stations: data.stations || [] };
+    card.hidden = false;
+    paintFuel();
+  } catch (e) { card.hidden = !fuelData; if (fuelData) get("fuel-state").textContent = "Aktualisierung gerade nicht möglich."; }
+}
+document.querySelectorAll("#fuel .fuel-pick button").forEach(b => b.addEventListener("click", () => {
+  fuelKind = b.dataset.fuel; try { localStorage.setItem("fuelKind", fuelKind); } catch {}
+  paintFuel();
+}));
+async function fuelSettings(action) {
+  const status = get("fuel-key-status"), field = get("fuel-key");
+  if (!android) { status.textContent = "Der Schlüssel lässt sich nur in der Android-App speichern."; return; }
+  try {
+    const result = action === "save" ? await fuelApi("key", "PUT", field.value.trim())
+      : action === "forget" ? await fuelApi("key", "DELETE") : await fuelApi("key");
+    field.value = "";
+    get("fuel-forget").hidden = !result.stored;
+    status.textContent = result.stored ? "Schlüssel auf diesem Gerät gespeichert." : "Noch kein Schlüssel gespeichert.";
+    if (action !== "load") { fuelData = null; showFuel(); }
+  } catch (e) {
+    status.textContent = e.status === 404 ? "Für Spritpreise wird die App-Version 2.0 benötigt." : e.message;
+  }
+}
+get("fuel-save").addEventListener("click", () => fuelSettings("save"));
+get("fuel-forget").addEventListener("click", () => fuelSettings("forget"));
+fuelSettings("load");
+// Spritpreise nur beim Öffnen bzw. Zurückkehren in die App abrufen, nicht im Hintergrund-Takt (Tankerkönig-Bedingungen).
+showFuel();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) showFuel(); });
 function showLotto() {
   const parts = Object.fromEntries(new Intl.DateTimeFormat("en-US", { weekday: "short", hour: "numeric", hourCycle: "h23", timeZone: "Europe/Berlin" })
     .formatToParts(new Date()).map(p => [p.type, p.value]));
@@ -1052,7 +1182,7 @@ function refreshDay(force) {
   showBins(today);
   showBirthdays(today);
 }
-function refreshFeeds() { showMoon(); showLotto(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
+function refreshFeeds() { showMoon(); showLotto(); showTownhall(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
 refreshDay(true);
 refreshFeeds();
 selectedDate.addEventListener("change", () => refreshDay(true));
