@@ -337,6 +337,12 @@ nav a{padding:0 12px}
 #appointments .row .when{min-width:78px}
 #appointments .row .when small{display:block;margin:0;font:500 13px/1.2 system-ui;color:var(--muted)}
 #appointments .row > span:last-child small{margin:0;line-height:1.3}
+
+/* Mondphase */
+#moon{font-size:15px;margin:8px 0 0;color:#b9cadb}#moon b{color:#fff}
+
+/* Lotto-Kachel */
+.flyers .lotto{grid-column:1 / -1;min-height:72px;background:#c8102e;box-shadow:inset 0 -6px 0 #ffd400}
 </style>
 
 </head>
@@ -360,6 +366,7 @@ nav a{padding:0 12px}
 <div class="weather-body weather-extra"><h3 id="sun-label"></h3>
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
+<p id="moon"></p>
 <details class="weather-disclosure" id="history" hidden><summary>Wetter am selben Tag früher</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
 </div>
 </section>
@@ -379,8 +386,8 @@ nav a{padding:0 12px}
 <ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section>
 <aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
-<section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte der Woche</span></h2>
-<div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a></div></section>
+<section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte &amp; Lotto</span></h2>
+<div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a><a class="lotto" href="https://www.lotto.de/lotto-6aus49/lottozahlen">🍀 LOTTO 6aus49<small id="lotto-sub">Gewinnzahlen ansehen ↗</small></a></div></section>
 
 <section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
 <div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><p id="bins-note" class="empty" hidden></p><details class="bins-more" id="bins-more" hidden><summary>Weitere Termine</summary><ul id="bins"></ul></details></section>
@@ -926,6 +933,55 @@ async function showWarnings() {
   } catch { /* Hinweis entfällt */ }
   box.replaceChildren(...cards);
 }
+// ---- Mondphase, berechnet nach Meeus (Astronomical Algorithms, Kap. 49), auf wenige Minuten genau ----
+const SYNODIC = 29.530588861;
+function moonPhaseJD(k, full) {
+  const r = Math.PI / 180, T = k / 1236.85, E = 1 - 0.002516 * T - 0.0000074 * T * T;
+  const M = (2.5534 + 29.1053567 * k) * r, Mp = (201.5643 + 385.81693528 * k) * r;
+  const F = (160.7108 + 390.67050284 * k) * r, O = (124.7746 - 1.56375588 * k) * r;
+  const c = full ? [-0.40614, 0.17302, 0.01614, 0.01043, 0.00734, -0.00515, 0.00209]
+                 : [-0.40720, 0.17241, 0.01608, 0.01039, 0.00739, -0.00514, 0.00208];
+  return 2451550.09766 + SYNODIC * k + 0.00015437 * T * T
+    + c[0] * Math.sin(Mp) + c[1] * E * Math.sin(M) + c[2] * Math.sin(2 * Mp) + c[3] * Math.sin(2 * F)
+    + c[4] * E * Math.sin(Mp - M) + c[5] * E * Math.sin(Mp + M) + c[6] * E * E * Math.sin(2 * M)
+    - 0.00111 * Math.sin(Mp - 2 * F) - 0.00057 * Math.sin(Mp + 2 * F) + 0.00056 * E * Math.sin(2 * Mp + M)
+    - 0.00042 * Math.sin(3 * Mp) + 0.00042 * E * Math.sin(M + 2 * F) + 0.00038 * E * Math.sin(M - 2 * F)
+    - 0.00024 * E * Math.sin(2 * Mp - M) - 0.00017 * Math.sin(O);
+}
+const jdToDate = jd => new Date((jd - 2440587.5) * 864e5 - 69e3);
+function nextPhase(from, full) {
+  let k = Math.floor((from / 864e5 + 2440587.5 - 2451550.09766) / SYNODIC) - 1 + (full ? 0.5 : 0);
+  while (jdToDate(moonPhaseJD(k, full)) < from) k++;
+  return jdToDate(moonPhaseJD(k, full));
+}
+function showLotto() {
+  const parts = Object.fromEntries(new Intl.DateTimeFormat("en-US", { weekday: "short", hour: "numeric", hourCycle: "h23", timeZone: "Europe/Berlin" })
+    .formatToParts(new Date()).map(p => [p.type, p.value]));
+  const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(parts.weekday), hour = Number(parts.hour);
+  // Ziehung Mittwoch 18:25 und Samstag 19:25 Uhr, Zahlen danach auf lotto.de
+  const drawn = (day === 3 && hour >= 19) || day === 4 ? "Mittwoch" : (day === 6 && hour >= 20) || day === 0 ? "Samstag" : "";
+  get("lotto-sub").textContent = drawn ? "Gewinnzahlen vom " + drawn + " ansehen ↗"
+    : day === 3 || day === 6 ? "Ziehung heute Abend ↗"
+    : "Nächste Ziehung " + (day >= 4 ? "am Samstag ↗" : "am Mittwoch ↗");
+}
+function showMoon() {
+  const now = new Date(), dayMs = 864e5;
+  const nextNew = nextPhase(now, false), nextFull = nextPhase(now, true);
+  const lastNew = new Date(nextNew - SYNODIC * dayMs);
+  const age = (now - lastNew) / dayMs;
+  const lit = Math.round((1 - Math.cos(2 * Math.PI * age / SYNODIC)) / 2 * 100);
+  const sameDay = (a, b) => berlinDate.format(a) === berlinDate.format(b);
+  const weekday = d => new Intl.DateTimeFormat("de-DE", { weekday: "short", day: "numeric", month: "numeric", timeZone: "Europe/Berlin" }).format(d);
+  const phases = [[1, "🌑", "Neumond"], [6.4, "🌒", "zunehmende Sichel"], [8.4, "🌓", "erstes Viertel"], [13.8, "🌔", "zunehmender Mond"],
+    [15.8, "🌕", "Vollmond"], [21.1, "🌖", "abnehmender Mond"], [23.1, "🌗", "letztes Viertel"], [28.5, "🌘", "abnehmende Sichel"], [99, "🌑", "Neumond"]];
+  let [, icon, name] = phases.find(([until]) => age < until);
+  if (sameDay(nextFull, now)) [icon, name] = ["🌕", "Vollmond"];
+  if (sameDay(nextNew, now)) [icon, name] = ["🌑", "Neumond"];
+  const out = get("moon");
+  out.replaceChildren(icon + " Mond heute: ", node("b", name), " · " + lit + " % beleuchtet");
+  const upcoming = nextFull < nextNew ? ["Vollmond", nextFull] : ["Neumond", nextNew];
+  if (!sameDay(upcoming[1], now)) out.append(" · " + upcoming[0] + " am " + weekday(upcoming[1]));
+}
 const POLLEN_LEVEL = { "0-1": "kaum", "1": "gering", "1-2": "gering bis mittel", "2": "mittel", "2-3": "mittel bis hoch", "3": "hoch" };
 const POLLEN_NAME = { Graeser: "Gräser", Beifuss: "Beifuß" };
 async function showPollen() {
@@ -996,7 +1052,7 @@ function refreshDay(force) {
   showBins(today);
   showBirthdays(today);
 }
-function refreshFeeds() { showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
+function refreshFeeds() { showMoon(); showLotto(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
 refreshDay(true);
 refreshFeeds();
 selectedDate.addEventListener("change", () => refreshDay(true));
