@@ -71,5 +71,685 @@
    "Mann",
    "Zeichen"
   ]
+ },
+ "2026-12-27": {
+  "kind": "Naturphänomen",
+  "ico": "❄️",
+  "title": "Raureif",
+  "alt": "Raureif",
+  "text": [
+   "Wenn morgens jeder Grashalm und jeder Zweig weiß bepelzt ist, war Raureif am Werk. Er entsteht bei Nebel und strengem Frost: Die winzigen Tröpfchen oder der Wasserdampf in der Luft gefrieren direkt an Ästen und Zäunen.",
+   "Dabei wachsen feine Eisnadeln, und zwar gegen den Wind, denn von dort kommt die feuchte Luft. Bei langer Kälte können die Eisfedern fünf Zentimeter und länger werden.",
+   "Schön, aber nicht ohne: Wird der Behang zu schwer, brechen Äste ab. Förster nennen das Duftbruch."
+  ],
+  "source": {
+   "label": "Wikipedia: Raureif",
+   "url": "https://de.wikipedia.org/wiki/Raureif"
+  },
+  "img": "natur/raureif.jpg",
+  "credit": "Foto: Tsyganov Sergey, CC0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Hoar_frost_%D0%98%D0%B7%D0%BC%D0%BE%D1%80%D0%BE%D0%B7%D1%8C_%D0%B2_%D0%BA%D0%BE%D0%BD%D1%86%D0%B5_%D0%B7%D0%B8%D0%BC%D1%8B_01.jpg"
+ },
+ "2026-12-28": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Die Blaumeise",
+  "alt": "Die Blaumeise",
+  "text": [
+   "Blau-gelb, keck und knapp zwölf Zentimeter klein: Die Blaumeise ist im Winter Stammgast am Futterhaus. In der kalten Zeit zieht sie oft in gemischten Trupps mit anderen Meisen und Kleibern umher.",
+   "Sie hat ein Geheimnis: Ihr Gefieder leuchtet zusätzlich im ultravioletten Licht. Wir sehen das nicht, Blaumeisen schon. Daran erkennen sie, ob ein Männchen oder ein Weibchen vor ihnen sitzt.",
+   "In England lernten Blaumeisen um 1950, die Alu-Deckel von Milchflaschen vor der Haustür aufzupicken. Der Trick sprach sich unter den Vögeln herum."
+  ],
+  "fact": "Nistkasten-Tipp: Einflugloch 26 bis 28 mm, dann bleibt die größere Kohlmeise draußen",
+  "source": {
+   "label": "Wikipedia: Blaumeise",
+   "url": "https://de.wikipedia.org/wiki/Blaumeise"
+  },
+  "img": "natur/blaumeise.jpg",
+  "credit": "Foto: Francis Franklin, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg"
+ },
+ "2026-12-29": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌿",
+  "title": "Die Mistel",
+  "alt": "Die Mistel",
+  "text": [
+   "Im Winter, wenn die Bäume kahl sind, sieht man sie gut: kugelige grüne Büschel hoch oben in Apfelbäumen, Linden oder Ahorn. Die Mistel wurzelt nicht im Boden, sondern zapft den Baum an und holt sich dort Wasser und Nährsalze.",
+   "Gepflanzt wird sie von Vögeln. Misteldrossel und Mönchsgrasmücke fressen die klebrigen weißen Beeren und hinterlassen die Samen auf den Ästen.",
+   "In England hängt man zu Weihnachten einen Mistelzweig über die Tür. Wer darunter steht, darf geküsst werden. Den gallischen Druiden war die Mistel heilig, besonders wenn sie auf einer Eiche wuchs."
+  ],
+  "source": {
+   "label": "Wikipedia: Weißbeerige Mistel",
+   "url": "https://de.wikipedia.org/wiki/Weißbeerige_Mistel"
+  },
+  "img": "natur/mistel.jpg",
+  "credit": "Foto: Matthias Böhm, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fbeerige_Mistel_am_Apfelbaum_(Sch%C3%B6ner_aus_Boskoop).jpg"
+ },
+ "2026-12-30": {
+  "kind": "Tier des Tages",
+  "ico": "🐿️",
+  "title": "Das Eichhörnchen",
+  "alt": "Das Eichhörnchen",
+  "text": [
+   "Einen richtigen Winterschlaf hält das Eichhörnchen nicht. Es bleibt den ganzen Winter wach, nur bei strenger Kälte verkriecht es sich manchmal ein paar Tage in seinem Kobel, einem kugeligen Nest aus Zweigen hoch im Baum.",
+   "Im Herbst hat es überall Nüsse und Samen vergraben. Längst nicht alle findet es wieder, und aus den vergessenen Vorräten wachsen im Frühjahr neue Bäume. So hilft das Eichhörnchen, den Wald zu verjüngen.",
+   "Rot ist es übrigens nicht immer: Das Fell reicht von hellrot bis fast schwarz und wird im Winter oft dunkler."
+  ],
+  "fact": "200 bis 400 Gramm leicht · Schwanz fast so lang wie der Körper",
+  "source": {
+   "label": "Wikipedia: Eurasisches Eichhörnchen",
+   "url": "https://de.wikipedia.org/wiki/Eurasisches_Eichhörnchen"
+  },
+  "img": "natur/eichhoernchen.jpg",
+  "credit": "Foto: Ray eye, CC BY-SA 2.0 de, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg"
+ },
+ "2026-12-31": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Zaunkönig",
+  "alt": "Der Zaunkönig",
+  "text": [
+   "Er ist einer der kleinsten Vögel Europas, nur gut zehn Zentimeter lang und 8 bis 11 Gramm leicht, so viel wie drei Stück Würfelzucker. Aber singen kann er: Sein Lied ist bis zu 500 Meter weit zu hören.",
+   "Seinen Namen verdankt er einer alten Fabel. Die Vögel wollten den zum König machen, der am höchsten fliegt. Der Adler gewann, doch der Zaunkönig hatte sich in seinem Gefieder versteckt, flog noch ein Stück höher und rief: „König bin ich!“",
+   "In eiskalten Nächten rücken Zaunkönige zusammen. Bis zu zwanzig Vögel schlafen dann dicht an dicht in einem alten Nest oder Nistkasten, die Köpfe nach innen."
+  ],
+  "fact": "Das Männchen baut bis zu acht Nester, das Weibchen sucht eins aus",
+  "source": {
+   "label": "Wikipedia: Zaunkönig",
+   "url": "https://de.wikipedia.org/wiki/Zaunkönig"
+  },
+  "img": "natur/zaunkoenig.jpg",
+  "credit": "Foto: Alexis Lours, CC BY 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg"
+ },
+ "2027-01-01": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌿",
+  "title": "Der Efeu",
+  "alt": "Der Efeu",
+  "text": [
+   "Ein guter Begleiter ins neue Jahr: Der Efeu bleibt immer grün und klettert mit kleinen Haftwurzeln an Mauern und Bäumen empor. Er ist bei uns die einzige Pflanze, die das so macht.",
+   "Er blüht spät im Herbst, wenn sonst kaum noch etwas blüht, und ist dann ein Festessen für Bienen. Seine schwarzen Beeren reifen erst jetzt im Winter bis zum Frühjahr. Amseln und Rotkehlchen freuen sich darüber, für Menschen sind sie giftig.",
+   "Junge Triebe haben gelappte Blätter, ältere blühende Zweige dagegen glatte, eiförmige. Und alt werden kann Efeu: bis zu 450 Jahre."
+  ],
+  "source": {
+   "label": "Wikipedia: Gemeiner Efeu",
+   "url": "https://de.wikipedia.org/wiki/Gemeiner_Efeu"
+  },
+  "img": "natur/efeu.jpg",
+  "credit": "Foto: H. Zell, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Hedera_helix_002.JPG"
+ },
+ "2027-01-02": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Erkennst du ihn wieder?",
+  "intro": "Diesen Vogel hast du am Montag kennengelernt. Wie heißt er?",
+  "answer": [
+   "Blaumeise"
+  ],
+  "alt": "Kleiner Vogel mit blauer Kappe und gelber Brust",
+  "options": [
+   "Kohlmeise",
+   "Blaumeise",
+   "Buchfink"
+  ],
+  "img": "natur/blaumeise.jpg",
+  "credit": "Foto: Francis Franklin, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg"
+ },
+ "2027-01-03": {
+  "kind": "Naturphänomen",
+  "ico": "🌠",
+  "title": "Sternschnuppen im Januar",
+  "alt": "Sternschnuppen im Januar",
+  "text": [
+   "Gleich am Anfang des Jahres gibt es einen Sternschnuppenstrom: die Quadrantiden. Ihr Höhepunkt liegt meist in der Nacht vom 3. auf den 4. Januar und dauert nur wenige Stunden. Unter besten Bedingungen sind dann über hundert Sternschnuppen pro Stunde möglich.",
+   "Am besten schaut man in der zweiten Nachthälfte, dann steht ihr Ausgangspunkt hoch am Himmel. In diesem Jahr stört der Mond kaum, er ist nur eine schmale Sichel.",
+   "Der Name kommt von einem Sternbild, das es heute gar nicht mehr gibt: dem Mauerquadranten. Die Sternschnuppen selbst sind Staubkörnchen, vermutlich von einem längst zerfallenen Kometen."
+  ],
+  "source": {
+   "label": "Wikipedia: Quadrantiden",
+   "url": "https://de.wikipedia.org/wiki/Quadrantiden"
+  },
+  "img": "natur/quadrantiden.jpg",
+  "credit": "Foto: Brocken Inaglory, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:QUADRANTID_meteor_on_January_3_2009.jpg"
+ },
+ "2027-01-04": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Die Amsel",
+  "alt": "Die Amsel",
+  "text": [
+   "Pechschwarz mit leuchtend gelbem Schnabel: So sieht das Amselmännchen aus. Das Weibchen ist dunkelbraun und hat einen unauffälligen Schnabel.",
+   "Früher war die Amsel ein scheuer Waldvogel. Erst seit dem 19. Jahrhundert ist sie in Gärten, Parks und Städten zu Hause und heute einer der häufigsten Vögel bei uns.",
+   "Im Winter bleibt der größte Teil hier, nur etwa jede vierte Amsel zieht weg. Ab dem Frühjahr singt das Männchen dann schon vor der Morgendämmerung, und abends noch einmal."
+  ],
+  "fact": "Rund 100 Gramm schwer · 24 bis 27 cm lang",
+  "source": {
+   "label": "Wikipedia: Amsel",
+   "url": "https://de.wikipedia.org/wiki/Amsel"
+  },
+  "img": "natur/amsel.jpg",
+  "credit": "Foto: Andreas Trepte, CC BY-SA 2.5, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Common_Blackbird.jpg"
+ },
+ "2027-01-05": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌸",
+  "title": "Die Christrose",
+  "alt": "Die Christrose",
+  "text": [
+   "Weiße Blüten in der kalten Jahreszeit: Die Christrose, auch Schneerose genannt, blüht meist von Februar bis April, je nach Lage aber schon ab November. Den Namen Christrose bekam sie, weil Gärtner sie so ziehen, dass sie zu Weihnachten blüht.",
+   "In Deutschland ist sie besonders geschützt und gilt als gefährdet, vor allem weil zu viele Pflanzen ausgegraben wurden.",
+   "So hübsch sie ist: Alle Teile der Pflanze sind giftig, am meisten die Wurzel."
+  ],
+  "source": {
+   "label": "Wikipedia: Christrose",
+   "url": "https://de.wikipedia.org/wiki/Christrose"
+  },
+  "img": "natur/christrose.jpg",
+  "credit": "Zeichnung, gemeinfrei, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Helleborus_niger0.jpg"
+ },
+ "2027-01-06": {
+  "kind": "Tier des Tages",
+  "ico": "🦔",
+  "title": "Der Igel",
+  "alt": "Der Igel",
+  "text": [
+   "Während wir den Dreikönigstag feiern, schläft der Igel tief und fest, meist von Oktober oder November bis in den April. Seine Körpertemperatur sinkt dabei von 36 auf wenige Grad, das Herz schlägt nur noch etwa fünfmal in der Minute.",
+   "Ein ausgewachsener Igel trägt rund 5.000 Stacheln. Unterwegs ist er in der Dämmerung und nachts, und am liebsten allein.",
+   "Wichtig, falls im Winter einmal einer im Garten auftaucht: Bitte keine Milch hinstellen. Igel vertragen sie nicht und können davon schwer krank werden."
+  ],
+  "fact": "Tier des Jahres 2009 und 2024",
+  "source": {
+   "label": "Wikipedia: Braunbrustigel",
+   "url": "https://de.wikipedia.org/wiki/Braunbrustigel"
+  },
+  "img": "natur/igel.jpg",
+  "credit": "Foto: Jörg Hempel, CC BY-SA 2.0 de, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"
+ },
+ "2027-01-07": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Gimpel",
+  "alt": "Der Gimpel",
+  "text": [
+   "Rosenrote Brust, schwarze Kappe, gemütliche Figur: Der Gimpel ist ein echter Hingucker im Schnee. Manche fanden, er sehe aus wie ein Domherr in seinem Gewand. Deshalb heißt er auch Dompfaff.",
+   "Die leuchtende Farbe trägt nur das Männchen, das Weibchen ist bräunlich-grau. Viele Gimpel, vor allem ältere, bleiben auch im Winter als Paar zusammen.",
+   "Man hört ihn kaum: Sein Ruf ist ein leises, weiches „bit-bit“. Im Winter knabbert er gerne Knospen an Obstbäumen."
+  ],
+  "fact": "15 bis 19 cm lang · etwa 26 Gramm",
+  "source": {
+   "label": "Wikipedia: Gimpel",
+   "url": "https://de.wikipedia.org/wiki/Gimpel_(Art)"
+  },
+  "img": "natur/gimpel.jpg",
+  "credit": "Foto: Francis Franklin, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
+ },
+ "2027-01-08": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌿",
+  "title": "Die Hasel",
+  "alt": "Die Hasel",
+  "text": [
+   "Die Hasel ist einer der ersten Frühlingsboten. Schon im Februar, in milden Jahren sogar Ende Januar, hängen die gelben Kätzchen an den kahlen Zweigen. Das sind die männlichen Blüten.",
+   "Die weiblichen Blüten muss man suchen: Sie bleiben fast ganz in der Knospe versteckt, nur winzige rote Fädchen schauen heraus. Aus ihnen werden im Herbst die Haselnüsse.",
+   "Bestäubt wird die Hasel vom Wind. Ein einziges Kätzchen enthält rund zwei Millionen Pollenkörner. Und aus Haselzweigen schnitzt man seit jeher Wünschelruten."
+  ],
+  "source": {
+   "label": "Wikipedia: Gemeine Hasel",
+   "url": "https://de.wikipedia.org/wiki/Gemeine_Hasel"
+  },
+  "img": "natur/hasel.jpg",
+  "credit": "Zeichnung, gemeinfrei, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Corylus_avellana0.jpg"
+ },
+ "2027-01-09": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Buchstabensalat",
+  "intro": "Hier sind die Buchstaben von fünf Wintervögeln durcheinandergeraten. Welche Vögel verstecken sich?",
+  "answer": [
+   "Amsel",
+   "Gimpel",
+   "Kleiber",
+   "Blaumeise",
+   "Zaunkönig"
+  ],
+  "items": [
+   "MELAS",
+   "PEMLIG",
+   "BLEIKER",
+   "SIEBLAUME",
+   "NUZKÖGANI"
+  ]
+ },
+ "2027-01-10": {
+  "kind": "Naturphänomen",
+  "ico": "❄️",
+  "title": "Eisblumen",
+  "alt": "Eisblumen",
+  "text": [
+   "Früher kannte sie jeder: An kalten Wintermorgen war die Fensterscheibe von innen mit Eismustern überzogen, wie gemalte Farnblätter. Die Feuchtigkeit der Zimmerluft gefror an der eiskalten Scheibe direkt zu Eis.",
+   "Winzige Staubkörnchen oder Kratzer im Glas sind die Keime, an denen das Eis zu wachsen beginnt. Schon kleine Unterschiede in Temperatur und Feuchtigkeit verändern das Muster.",
+   "Heute sieht man sie nur noch selten. Moderne Fenster sind so gut gedämmt, dass die Innenscheibe nicht mehr kalt genug wird."
+  ],
+  "source": {
+   "label": "Wikipedia: Eisblume",
+   "url": "https://de.wikipedia.org/wiki/Eisblume"
+  },
+  "img": "natur/eisblumen.jpg",
+  "credit": "Foto: Christoph Waghubinger (Lewenstein), CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eisblumenfenster_1.jpg"
+ },
+ "2027-01-11": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Die Kohlmeise",
+  "alt": "Die Kohlmeise",
+  "text": [
+   "Sie ist die größte und häufigste Meise bei uns. In Deutschland brüten sechs bis sieben Millionen Paare. Ihren Namen hat sie vom kohlschwarzen Kopf.",
+   "Männchen und Weibchen kann man am Bauch unterscheiden: Das Männchen trägt einen breiten, tiefschwarzen Streifen, beim Weibchen ist er schmal und oft unterbrochen.",
+   "Ihren hellen Gesang „zi-da, zi-da“ hört man manchmal schon im Winter. Am Futterhaus ist sie fast immer dabei."
+  ],
+  "fact": "13 bis 15 cm lang · 14 bis 22 Gramm",
+  "source": {
+   "label": "Wikipedia: Kohlmeise",
+   "url": "https://de.wikipedia.org/wiki/Kohlmeise"
+  },
+  "img": "natur/kohlmeise.jpg",
+  "credit": "Foto: Luc Viatour from Bruxelles, Belgique, CC BY-SA 2.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Parus_major_Luc_Viatour.jpg"
+ },
+ "2027-01-12": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌲",
+  "title": "Die Eibe",
+  "alt": "Die Eibe",
+  "text": [
+   "Die Eibe ist ein Baum der Rekorde: Sie wächst sehr langsam und kann uralt werden. Eine Eibe in Schottland wird auf 3.000 bis 5.000 Jahre geschätzt.",
+   "Ihr Holz ist hart und doch biegsam. Schon Ötzi trug vor über 5.000 Jahren einen Bogen aus Eibenholz bei sich, und die Langbögen des Mittelalters waren aus Eibe.",
+   "Vorsicht im Garten: Fast alles an der Eibe ist stark giftig. Nur der rote, süße Mantel um den Samen ist es nicht, der Samen darin aber sehr wohl."
+  ],
+  "fact": "Baum des Jahres 1994 · wild in Deutschland geschützt",
+  "source": {
+   "label": "Wikipedia: Europäische Eibe",
+   "url": "https://de.wikipedia.org/wiki/Europäische_Eibe"
+  },
+  "img": "natur/eibe.jpg",
+  "credit": "Foto: 4028mdk09, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eibe_Samen_mit_Samenmantel.JPG"
+ },
+ "2027-01-13": {
+  "kind": "Tier des Tages",
+  "ico": "🦌",
+  "title": "Das Reh",
+  "alt": "Das Reh",
+  "text": [
+   "Das Reh ist die kleinste und häufigste Hirschart Europas. Im Winter trägt es ein graues Fell statt des rotbraunen Sommerkleids und lebt oft in kleinen Gruppen, die Jäger Sprünge nennen.",
+   "Gerade jetzt sind die Böcke mit ihrem neuen Geweih fertig. Das alte haben sie im Oktober oder November abgeworfen, das neue wächst in etwa 60 Tagen nach.",
+   "Erschrickt ein Reh, stellt es die weißen Haare am Hinterteil auf. Dieser Spiegel wird dann mehr als doppelt so groß und warnt die anderen."
+  ],
+  "fact": "Böcke 20 bis 34 kg, Ricken 17 bis 29 kg",
+  "source": {
+   "label": "Wikipedia: Reh",
+   "url": "https://de.wikipedia.org/wiki/Reh"
+  },
+  "img": "natur/reh.jpg",
+  "credit": "Foto: Sylvouille, CC BY-SA 1.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Chevreuil(brocard)-HAYE_sylvain.jpg"
+ },
+ "2027-01-14": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Buntspecht",
+  "alt": "Der Buntspecht",
+  "text": [
+   "Schwarz-weiß mit roter Unterseite: Der Buntspecht ist der häufigste Specht bei uns. Das Männchen hat zusätzlich einen roten Fleck im Nacken.",
+   "Schon ab Dezember trommelt er im Wald: zehn bis fünfzehn schnelle Schläge in bis zu zwei Sekunden. Das ist kein Futtersuchen, sondern sein Liebeslied. Ein federndes Gelenk am Schnabel fängt die Stöße ab.",
+   "Ein schlauer Handwerker ist er auch: Er klemmt Kiefernzapfen oder Nüsse in eine Ritze und hackt sie dort auf. Solche Stellen nennt man Spechtschmieden."
+  ],
+  "fact": "Etwa 23 cm lang · 60 bis 90 Gramm",
+  "source": {
+   "label": "Wikipedia: Buntspecht",
+   "url": "https://de.wikipedia.org/wiki/Buntspecht"
+  },
+  "img": "natur/buntspecht.jpg",
+  "credit": "Foto: Dion Art, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%BF%D1%91%D1%81%D1%82%D1%80%D0%B0%D1%8F_%D0%B4%D1%8F%D1%82%D0%BB%D0%B8%D1%85%D0%B0,_%D0%A3%D1%81%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0.jpg"
+ },
+ "2027-01-15": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌼",
+  "title": "Der Winterling",
+  "alt": "Der Winterling",
+  "text": [
+   "Gelbe Blüten mit einem grünen Kragen aus drei Blättchen: Der Winterling gehört zu den allerersten Blumen des Jahres und blüht manchmal sogar im Schnee.",
+   "Seine Blüten öffnen sich nur, wenn die Sonne scheint und es warm genug ist. Abends und bei Kälte bleiben sie zu.",
+   "Ursprünglich stammt er aus Südeuropa. Bei uns wurde er in Gärten gepflanzt und ist von dort in Parks verwildert. Die Knollen sind stark giftig."
+  ],
+  "source": {
+   "label": "Wikipedia: Winterling",
+   "url": "https://de.wikipedia.org/wiki/Winterling"
+  },
+  "img": "natur/winterling.jpg",
+  "credit": "Zeichnung, gemeinfrei, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Eranthis_hyemalis0.jpg"
+ },
+ "2027-01-16": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Brückenwörter",
+  "intro": "Welches Wort passt in die Lücke? Es muss mit dem Wort davor und mit dem Wort danach ein bekanntes Wort ergeben.",
+  "answer": [
+   "Ball",
+   "Blumen",
+   "Mantel",
+   "Haus",
+   "Zapfen"
+  ],
+  "puzzle": [
+   [
+    "Schnee",
+    "Saal"
+   ],
+   [
+    "Eis",
+    "Kohl"
+   ],
+   [
+    "Winter",
+    "Tasche"
+   ],
+   [
+    "Vogel",
+    "Tür"
+   ],
+   [
+    "Tannen",
+    "Streich"
+   ]
+  ]
+ },
+ "2027-01-17": {
+  "kind": "Naturphänomen",
+  "ico": "❄️",
+  "title": "Schneekristalle",
+  "alt": "Schneekristalle",
+  "text": [
+   "Jeder Schneekristall hat sechs Arme oder sechs Ecken. Das liegt am Bau der Wassermoleküle: Sie können sich nur in Winkeln von 60 oder 120 Grad aneinanderlagern.",
+   "Welche Form entsteht, hängt von Temperatur und Feuchtigkeit in der Wolke ab: mal kleine Plättchen, mal Säulen, mal die bekannten Sterne. Dass zwei kunstvolle Schneesterne ganz genau gleich sind, gilt als äußerst unwahrscheinlich.",
+   "Der Amerikaner Wilson Bentley hat ab 1885 über 5.000 Schneekristalle fotografiert. Einige seiner Aufnahmen zeigt das Bild."
+  ],
+  "fact": "Eine Schneeflocke ist im Schnitt 5 mm groß und wiegt 4 Milligramm",
+  "source": {
+   "label": "Wikipedia: Schneekristall",
+   "url": "https://de.wikipedia.org/wiki/Schneekristall"
+  },
+  "img": "natur/schneekristall.jpg",
+  "credit": "Foto: Wilson Bentley, gemeinfrei, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg"
+ },
+ "2027-01-18": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Kleiber",
+  "alt": "Der Kleiber",
+  "text": [
+   "Er kann etwas, das weder Spechte noch Baumläufer können: kopfüber den Baumstamm hinunterklettern.",
+   "Er macht seinem Namen alle Ehre: Ist der Eingang seiner Bruthöhle zu groß, verklebt er ihn mit Lehm und Speichel, bis er selbst gerade noch hindurchpasst.",
+   "Im Winter kommt er gerne zum Futterhaus und nimmt Körner und Nüsse. Einen Teil davon versteckt er als Vorrat in Rindenritzen."
+  ],
+  "fact": "12 bis 14,5 cm lang",
+  "source": {
+   "label": "Wikipedia: Kleiber",
+   "url": "https://de.wikipedia.org/wiki/Kleiber_(Art)"
+  },
+  "img": "natur/kleiber.jpg",
+  "credit": "Foto: Tehgnz1, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Kleiber_vertikal_klassisch_nah.jpg"
+ },
+ "2027-01-19": {
+  "kind": "Pflanze des Tages",
+  "ico": "🤍",
+  "title": "Das Schneeglöckchen",
+  "alt": "Das Schneeglöckchen",
+  "text": [
+   "Kaum eine Blume ist so frosthart wie das Schneeglöckchen. Sogar die Blüten halten Kälte aus. Meist blüht es im Februar und März, in milden Wintern aber schon ab Dezember.",
+   "Für Honigbienen ist es eine der ersten Futterquellen des Jahres, vor allem wegen seiner Pollen.",
+   "Für die Verbreitung sorgen Ameisen: An jedem Samen hängt ein kleines nahrhaftes Anhängsel, und die Ameisen schleppen ihn deshalb fort. Die Zwiebeln sind giftig."
+  ],
+  "source": {
+   "label": "Wikipedia: Kleines Schneeglöckchen",
+   "url": "https://de.wikipedia.org/wiki/Kleines_Schneeglöckchen"
+  },
+  "img": "natur/schneegloeckchen.jpg",
+  "credit": "Foto, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg"
+ },
+ "2027-01-20": {
+  "kind": "Tier des Tages",
+  "ico": "🐇",
+  "title": "Der Feldhase",
+  "alt": "Der Feldhase",
+  "text": [
+   "Der Feldhase gräbt keinen Bau wie das Kaninchen. Er ruht tagsüber in einer flachen Mulde auf dem Feld, der Sasse, und verlässt sich auf seine Tarnung.",
+   "Schon jetzt im Januar beginnt die Paarungszeit. Die Jungen kommen mit Fell und offenen Augen zur Welt. Findet man eines allein, bitte nicht anfassen, die Mutter kommt wieder.",
+   "Wenn es darauf ankommt, ist er schnell: Auf kurzen Strecken schafft er bis zu 70 Kilometer pro Stunde und springt zwei Meter hoch."
+  ],
+  "fact": "In Deutschland gefährdet (Rote Liste)",
+  "source": {
+   "label": "Wikipedia: Feldhase",
+   "url": "https://de.wikipedia.org/wiki/Feldhase"
+  },
+  "img": "natur/feldhase.jpg",
+  "credit": "Foto: Bengt Nyman from Vaxholm, Sweden, CC BY 2.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Lepus_EM115247_(27783674376).jpg"
+ },
+ "2027-01-21": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Spatz",
+  "alt": "Der Spatz",
+  "text": [
+   "Der Haussperling, wie der Spatz richtig heißt, lebt schon seit über 10.000 Jahren mit uns Menschen zusammen, seit die Menschen sesshaft wurden.",
+   "Das Männchen trägt einen schwarzen Latz an der Kehle, das Weibchen ist schlicht braun. Gern nehmen Spatzen ein Staubbad. Das hält Federparasiten fern.",
+   "Er ist immer noch einer der häufigsten Brutvögel in Deutschland, aber es gibt deutlich weniger Spatzen als früher."
+  ],
+  "fact": "Etwa 30 Gramm · 14 bis 16 cm",
+  "source": {
+   "label": "Wikipedia: Haussperling",
+   "url": "https://de.wikipedia.org/wiki/Haussperling"
+  },
+  "img": "natur/haussperling.jpg",
+  "credit": "Foto: Rhododendrites, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg"
+ },
+ "2027-01-22": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌼",
+  "title": "Die Zaubernuss",
+  "alt": "Die Zaubernuss",
+  "text": [
+   "Mitten im Winter, meist zwischen Dezember und Februar, leuchtet sie in Gärten und Parks: Die Zaubernuss trägt gelbe oder orangefarbene Blüten, die wie kleine Fäden aussehen. Oft duften sie weit.",
+   "Wild wächst sie bei uns nicht. Ihre Heimat sind Nordamerika und Ostasien.",
+   "Ihre Samen verschießt sie regelrecht: Die holzigen Kapseln platzen auf und schleudern die Samen mehr als zehn Meter weit. Eine nordamerikanische Art liefert das bekannte Hamamelis-Heilmittel."
+  ],
+  "source": {
+   "label": "Wikipedia: Zaubernuss",
+   "url": "https://de.wikipedia.org/wiki/Zaubernuss"
+  },
+  "img": "natur/zaubernuss.jpg",
+  "credit": "Foto: Donar Reiskoffer, CC BY 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Hamamelis_Japonica_x_Mollis.JPG"
+ },
+ "2027-01-23": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Was passt nicht?",
+  "intro": "In jeder Reihe gehört ein Wort nicht dazu. Welches, und warum?",
+  "answer": [
+   "Hase (kein Vogel)",
+   "Tulpe (kein Baum)",
+   "Eichhörnchen (hält keinen Winterschlaf)",
+   "Sonnenblume (blüht nicht im Winter)"
+  ],
+  "items": [
+   "Amsel · Drossel · Fink · Hase",
+   "Eiche · Buche · Tulpe · Tanne",
+   "Igel · Siebenschläfer · Eichhörnchen · Fledermaus",
+   "Schneeglöckchen · Sonnenblume · Winterling · Christrose"
+  ]
+ },
+ "2027-01-24": {
+  "kind": "Naturphänomen",
+  "ico": "🌫️",
+  "title": "Nebel",
+  "alt": "Nebel",
+  "text": [
+   "Nebel ist eigentlich nichts anderes als eine Wolke, die auf dem Boden liegt. Von Nebel spricht man, wenn man weniger als einen Kilometer weit sehen kann.",
+   "In klaren, windstillen Nächten kühlt der Boden stark ab, die kalte Luft sammelt sich in Senken, und am Morgen liegt der Nebel über den Wiesen. Meist löst er sich bis zum Vormittag auf.",
+   "Die Tröpfchen sind winzig, nur wenige Hundertstel Millimeter groß."
+  ],
+  "source": {
+   "label": "Wikipedia: Nebel",
+   "url": "https://de.wikipedia.org/wiki/Nebel"
+  },
+  "img": "natur/nebel.jpg",
+  "credit": "Foto: Simon Eugster, CC BY-SA 2.5, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Clouds_CL6.jpg"
+ },
+ "2027-01-25": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Buchfink",
+  "alt": "Der Buchfink",
+  "text": [
+   "Der Buchfink ist einer der häufigsten Vögel in Deutschland, wahrscheinlich ist nur die Amsel noch häufiger. Das Männchen hat eine rötliche Brust und einen blaugrauen Kopf.",
+   "Sein wissenschaftlicher Name lautet Fringilla coelebs, der Junggeselle. Carl von Linné fiel auf, dass im Winter viele Männchen hier bleiben und allein zu leben scheinen.",
+   "Ab März schmettert das Männchen seinen Gesang, und zwar je nach Gegend in einem anderen Dialekt."
+  ],
+  "fact": "14 bis 18 cm lang · 18 bis 25 Gramm",
+  "source": {
+   "label": "Wikipedia: Buchfink",
+   "url": "https://de.wikipedia.org/wiki/Buchfink"
+  },
+  "img": "natur/buchfink.jpg",
+  "credit": "Foto: MichaelMaggs, CC BY-SA 2.5, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_(chaffinch),_male.jpg"
+ },
+ "2027-01-26": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌼",
+  "title": "Der Winterjasmin",
+  "alt": "Der Winterjasmin",
+  "text": [
+   "Leuchtend gelbe Blüten an grünen, kahlen Zweigen, und das von Dezember bis April: Der Winterjasmin ist einer der zuverlässigsten Winterblüher im Garten.",
+   "Er stammt aus China. Anders als fast alle anderen Jasmine duftet er nicht.",
+   "Seine langen, grünen, vierkantigen Zweige hängen gern über Mauern. Wo sie den Boden berühren, schlagen sie Wurzeln."
+  ],
+  "source": {
+   "label": "Wikipedia: Winter-Jasmin",
+   "url": "https://de.wikipedia.org/wiki/Winter-Jasmin"
+  },
+  "img": "natur/winterjasmin.jpg",
+  "credit": "Foto: Wildfeuer, CC BY 2.5, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:2006-12-01Jasminum_nudiflorum13.jpg"
+ },
+ "2027-01-27": {
+  "kind": "Tier des Tages",
+  "ico": "🦊",
+  "title": "Der Fuchs",
+  "alt": "Der Fuchs",
+  "text": [
+   "Wer jetzt nachts ein heiseres Bellen hört, hört vielleicht einen Fuchs. Von Dezember bis Februar ist Ranzzeit, und Füchse rufen sich mit einem drei- bis fünfsilbigen „wau-wau-wau“.",
+   "Mäuse findet der Fuchs mit den Ohren. Dann springt er hoch in die Luft und landet mit den Vorderpfoten auf seiner Beute, bis zu vier Meter weit.",
+   "Längst lebt er nicht nur im Wald: Auch in Berlin, Paris oder Zürich gibt es Stadtfüchse."
+  ],
+  "fact": "5 bis 8 kg schwer",
+  "source": {
+   "label": "Wikipedia: Rotfuchs",
+   "url": "https://de.wikipedia.org/wiki/Rotfuchs"
+  },
+  "img": "natur/fuchs.jpg",
+  "credit": "Foto: Martin Mecnarowski, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_1_(Martin_Mecnarowski).jpg"
+ },
+ "2027-01-28": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Der Eichelhäher",
+  "alt": "Der Eichelhäher",
+  "text": [
+   "Er ist der Wächter des Waldes: Naht Gefahr, warnt er alle anderen mit lautem Rätschen. Er kann auch die Stimmen anderer Vögel nachahmen.",
+   "Im Herbst versteckt ein einziger Eichelhäher rund 3.000 Eicheln. Nicht alle findet er wieder, und so pflanzt er ganz nebenbei neue Eichen. Förster sprechen von Hähersaat.",
+   "Erkennbar ist er an den himmelblauen, schwarz gestreiften Federn am Flügel."
+  ],
+  "fact": "32 bis 35 cm lang · etwa 170 Gramm",
+  "source": {
+   "label": "Wikipedia: Eichelhäher",
+   "url": "https://de.wikipedia.org/wiki/Eichelhäher"
+  },
+  "img": "natur/eichelhaeher.jpg",
+  "credit": "Foto: Markus Beck, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eichelh%C3%A4her_im_Geb%C3%BCsch.jpg"
+ },
+ "2027-01-29": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌿",
+  "title": "Die Salweide",
+  "alt": "Die Salweide",
+  "text": [
+   "Bald ist es so weit: Ab März trägt die Salweide ihre silbrig-weichen Kätzchen, die Palmkätzchen. Vielerorts werden Zweige davon zu Palmsonntag in die Kirche gebracht.",
+   "Für die Bienen sind die Kätzchen die erste wichtige Mahlzeit des Jahres.",
+   "Männliche und weibliche Kätzchen wachsen auf verschiedenen Bäumen."
+  ],
+  "source": {
+   "label": "Wikipedia: Sal-Weide",
+   "url": "https://de.wikipedia.org/wiki/Sal-Weide"
+  },
+  "img": "natur/salweide.jpg",
+  "credit": "Foto: Willow, CC BY 2.5, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Salix_caprea_036.jpg"
+ },
+ "2027-01-30": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Wer bin ich?",
+  "intro": "Alle fünf kamen diesen Monat in der Naturkarte vor.",
+  "answer": [
+   "Zaunkönig",
+   "Kleiber",
+   "Eichelhäher",
+   "Igel",
+   "Gimpel"
+  ],
+  "items": [
+   "Ich bin winzig, aber mein Lied hört man 500 Meter weit.",
+   "Ich klettere kopfüber den Baumstamm hinunter.",
+   "Ich verstecke im Herbst rund 3.000 Eicheln.",
+   "Ich schlafe den ganzen Winter, mein Herz schlägt dabei fünfmal pro Minute.",
+   "Man nennt mich auch Dompfaff."
+  ]
+ },
+ "2027-01-31": {
+  "kind": "Naturphänomen",
+  "ico": "☀️",
+  "title": "Das Licht kommt zurück",
+  "alt": "Das Licht kommt zurück",
+  "text": [
+   "Am 21. Dezember war in Ochtrup der kürzeste Tag: Die Sonne ging um 8:38 Uhr auf und um 16:21 Uhr unter. Heute scheint sie schon 1 Stunde und 20 Minuten länger.",
+   "Am Abend merkt man das am meisten: Heute geht die Sonne erst um 17:16 Uhr unter, fast eine Stunde später als vor Weihnachten. Morgens ist sie nur 25 Minuten früher da.",
+   "Bis Ende Februar kommen noch einmal über anderthalb Stunden Tageslicht dazu."
+  ],
+  "fact": "Sonnenzeiten für Ochtrup berechnet"
  }
 }
