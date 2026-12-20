@@ -1,0 +1,75 @@
+{
+ "2026-12-24": {
+  "kind": "Vogel des Tages",
+  "ico": "🐦",
+  "title": "Das Rotkehlchen",
+  "img": "natur/rotkehlchen.jpg",
+  "alt": "Rotkehlchen auf einem Zweig",
+  "credit": "Foto: Jacob Spinks, CC BY 2.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Robin_(9509442456).jpg",
+  "text": [
+   "Es passt zu Heiligabend wie kaum ein anderer Vogel: In Großbritannien gehört das Rotkehlchen fest zu Weihnachten.",
+   "Bei uns bleiben die meisten Rotkehlchen im Winter da. Männchen und Weibchen haben dann jeweils ein eigenes Revier und verteidigen es mit Gesang. Deshalb singen im Winter auch die Weibchen.",
+   "Es ist nur 14 Zentimeter groß und wiegt 15 bis 18 Gramm, so viel wie fünf, sechs Stück Würfelzucker. Scheu ist es kaum: Oft kommt es bis auf einen Meter heran. Am Futterhaus duldet es aber keinen anderen Vogel."
+  ],
+  "fact": "Vogel des Jahres 1992 und 2021",
+  "source": {
+   "label": "Wikipedia: Rotkehlchen",
+   "url": "https://de.wikipedia.org/wiki/Rotkehlchen"
+  }
+ },
+ "2026-12-25": {
+  "kind": "Pflanze des Tages",
+  "ico": "🌿",
+  "title": "Die Stechpalme",
+  "img": "natur/stechpalme.jpg",
+  "alt": "Alte Zeichnung einer Stechpalme mit roten Beeren",
+  "credit": "Zeichnung aus Köhler's Medizinal-Pflanzen (1887), gemeinfrei, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Ilex_aquifolium0.jpg",
+  "text": [
+   "Grüne Blätter und rote Beeren mitten im Winter: Kein Wunder, dass Stechpalmenzweige in England und Amerika ein beliebter Weihnachtsschmuck sind. Bei uns wurden sie früher am Palmsonntag als Ersatz für Palmzweige geweiht.",
+   "Beeren tragen nur die weiblichen Pflanzen, und auch nur, wenn ein männlicher Strauch in der Nähe blüht. Für Vögel werden die Beeren erst nach mehreren Frostnächten weich genug. Für Menschen sind sie giftig.",
+   "Übrigens: Ganz oben am Strauch sind die Blätter oft gar nicht stachelig. Die Stacheln sitzen vor allem unten, wo Tiere knabbern könnten."
+  ],
+  "fact": "In Deutschland besonders geschützt · Baum des Jahres 2021",
+  "source": {
+   "label": "Wikipedia: Europäische Stechpalme",
+   "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Stechpalme"
+  }
+ },
+ "2026-12-26": {
+  "kind": "Rätsel zum Wochenende",
+  "ico": "🧩",
+  "title": "Brückenwörter",
+  "intro": "Welches Wort passt in die Lücke? Es muss mit dem Wort davor und mit dem Wort danach ein bekanntes Wort ergeben.",
+  "puzzle": [
+   [
+    "Weihnachts",
+    "Schule"
+   ],
+   [
+    "Kerzen",
+    "Blick"
+   ],
+   [
+    "Glüh",
+    "Berg"
+   ],
+   [
+    "Schnee",
+    "Schaft"
+   ],
+   [
+    "Stern",
+    "Trick"
+   ]
+  ],
+  "answer": [
+   "Baum",
+   "Licht",
+   "Wein",
+   "Mann",
+   "Zeichen"
+  ]
+ }
+}
