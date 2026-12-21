@@ -352,6 +352,7 @@ nav a{padding:0 12px}
 .fuel-pick{display:flex;gap:8px;margin:2px 0 6px}.fuel-pick[hidden]{display:none}
 .fuel-pick button{flex:1;border:1px solid #126b5d55;background:#fff8;color:#0d4f45;border-radius:999px;padding:8px 6px;font:600 15px system-ui}
 .fuel-pick button[aria-pressed="true"]{background:#126b5d;color:#fff;border-color:#126b5d}
+.fuel-row.cheapest .when{font-size:34px}
 .fuel-row .when{font:750 24px/1.1 system-ui;color:#126b5d;min-width:96px}
 .fuel-row .when sup{font-size:13px;margin-left:1px}
 .fuel-row.cheapest .when{color:#0b7a3e}
@@ -435,9 +436,9 @@ section[aria-labelledby="weather-title"] #history > :not(summary){margin:0 14px 
 <div id="nature-body"></div></section>
 <section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte &amp; Lotto</span></h2>
 <div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a><a class="lotto" href="https://www.lotto.de/lotto-6aus49/lottozahlen">🍀 LOTTO 6aus49<small id="lotto-sub">Gewinnzahlen ansehen ↗</small></a></div></section>
-<section class="daycard theme-mint" id="fuel" hidden><h2><span class="ico" aria-hidden="true">⛽</span><span class="label">Spritpreise in Ochtrup</span></h2>
-<div class="fuel-pick" role="group" aria-label="Sorte"><button type="button" data-fuel="e5">Super E5</button><button type="button" data-fuel="e10">E10</button><button type="button" data-fuel="diesel">Diesel</button></div>
-<ul id="fuel-list"></ul><small id="fuel-state"></small></section>
+<section class="daycard theme-mint" id="fuel" hidden><h2><span class="ico" aria-hidden="true">⛽</span><span class="label">Dieselpreis in Ochtrup</span></h2>
+<div class="fuel-pick" hidden></div>
+<ul id="fuel-list"></ul><details class="bins-more" id="fuel-more" hidden><summary>Weitere Tankstellen</summary><ul id="fuel-rest"></ul></details><small id="fuel-state"></small></section>
 
 <section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
 <div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><p id="bins-note" class="empty" hidden></p><details class="bins-more" id="bins-more" hidden><summary>Weitere Termine</summary><ul id="bins"></ul></details></section>
@@ -1091,7 +1092,7 @@ async function showTownhall() {
 
 // ---- Spritpreise (Tankerkönig / MTS-K). Schlüssel nur im Gerätespeicher der App ----
 const FUEL_LABEL = { e5: "Super E5", e10: "E10", diesel: "Diesel" };
-let fuelKind = (() => { try { return localStorage.getItem("fuelKind") || "e5"; } catch { return "e5"; } })();
+const fuelKind = "diesel";
 let fuelData = null;
 async function fuelApi(path, method = "GET", key) {
   const headers = { "X-Tagesblatt-Client": "app" };
@@ -1102,13 +1103,11 @@ async function fuelApi(path, method = "GET", key) {
   return body;
 }
 function paintFuel() {
-  for (const b of document.querySelectorAll("#fuel .fuel-pick button")) b.setAttribute("aria-pressed", String(b.dataset.fuel === fuelKind));
   if (!fuelData) return;
-  get("fuel").querySelector(".fuel-pick").hidden = false;
   const stations = fuelData.stations.filter(s => s.isOpen && typeof s[fuelKind] === "number" && s[fuelKind] > 0)
-    .sort((a, b) => a[fuelKind] - b[fuelKind]).slice(0, 4);
+    .sort((a, b) => a[fuelKind] - b[fuelKind]).slice(0, 6);
   const price = v => { const t = v.toFixed(3).replace(".", ","); return [t.slice(0, -1), t.slice(-1)]; };
-  get("fuel-list").replaceChildren(...stations.map((s, i) => {
+  const rows = stations.map((s, i) => {
     const li = node("li", "", "row fuel-row" + (i === 0 ? " cheapest" : ""));
     const [main, sup] = price(s[fuelKind]);
     const when = node("span", main, "when"); when.append(node("sup", sup));
@@ -1116,9 +1115,12 @@ function paintFuel() {
     body.append(node("small", [s.street && (s.street + " " + (s.houseNumber || "")).trim(), s.place, s.dist != null ? s.dist.toFixed(1).replace(".", ",") + " km" : ""].filter(Boolean).join(" · ")));
     li.append(when, body);
     return li;
-  }));
+  });
+  get("fuel-list").replaceChildren(...rows.slice(0, 1));
+  get("fuel-rest").replaceChildren(...rows.slice(1));
+  get("fuel-more").hidden = rows.length < 2;
   if (!stations.length) get("fuel-list").replaceChildren(node("p", "Gerade hat keine Tankstelle in der Nähe geöffnet.", "empty"));
-  get("fuel-state").textContent = FUEL_LABEL[fuelKind] + " · geöffnete Tankstellen bis 6 km, günstigste zuerst · Stand "
+  get("fuel-state").textContent = "Günstigste geöffnete Tankstelle bis 6 km · Stand "
     + fuelData.at.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr · Tankerkönig (MTS-K)";
 }
 async function showFuel() {
@@ -1145,14 +1147,10 @@ function fuelFallback() {
   link.href = "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/kraftstoffpreise/";
   link.append(node("small", "Preisvergleich beim ADAC öffnen ↗"));
   get("fuel-list").replaceChildren(link);
-  get("fuel").querySelector(".fuel-pick").hidden = true;
+  get("fuel-more").hidden = true;
   get("fuel-state").textContent = "";
   get("fuel").hidden = false;
 }
-document.querySelectorAll("#fuel .fuel-pick button").forEach(b => b.addEventListener("click", () => {
-  fuelKind = b.dataset.fuel; try { localStorage.setItem("fuelKind", fuelKind); } catch {}
-  paintFuel();
-}));
 async function fuelSettings(action) {
   const status = get("fuel-key-status"), field = get("fuel-key");
   if (!android) { status.textContent = "Der Schlüssel lässt sich nur in der Android-App speichern."; return; }
