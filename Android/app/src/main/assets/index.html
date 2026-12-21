@@ -472,6 +472,13 @@ body.intro-open{overflow:hidden}
 .mk-brief{margin:0;text-align:left;border-left:4px solid #c9a86a;padding-left:10px;font:.95rem/1.45 var(--serif)!important;color:#20352c!important}
 .mk-day small:first-child{color:#526358}
 
+
+.kicker#greeting{margin:16px 4px 2px;font:800 13px/1.2 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#8a6a2c}
+#today-heading{display:grid;grid-template-columns:auto 1fr;align-items:end;column-gap:12px;margin:0 4px 12px}
+#today-heading .th-week{grid-column:1 / -1;font:500 clamp(22px,6.2vw,28px)/1.2 var(--serif);color:var(--ink)}
+#today-heading .th-date{font:700 clamp(64px,20vw,92px)/.95 var(--serif);letter-spacing:-.03em;color:#1d2f27}
+#today-heading .th-year{font:500 clamp(18px,5vw,24px)/1 var(--serif);color:#8a7a57;padding-bottom:10px}
+.brief b{font-weight:700}
 </style>
 
 </head>
@@ -480,7 +487,7 @@ body.intro-open{overflow:hidden}
 
 </header>
 
-<p id="greeting"></p><time id="today-heading"></time><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p>
+<p id="greeting" class="kicker">Annettes Kalender für</p><time id="today-heading"></time><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p>
 <p class="bday-banner" id="bday-banner" hidden></p>
 <div class="brief" id="brief" hidden><p id="brief-text"></p><p class="brief-note" id="brief-note" hidden></p></div>
 <div id="reading">
@@ -508,12 +515,10 @@ body.intro-open{overflow:hidden}
 
 
 
-<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Annettes Kalender</span></h2>
+<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine heute</span></h2>
 <ul id="appointments"></ul><div id="calendar-hint"></div></section>
 <section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
 <ul id="birthday-list"></ul></section>
-<section class="daycard theme-green" id="townhall" hidden><h2><span class="ico" aria-hidden="true">🏛️</span><span class="label">Neues aus dem Rathaus</span></h2>
-<ul id="townhall-list"></ul><small><a href="https://www.ochtrup.de/rathaus-buergerservice/presse-und-oeffentlichkeitsarbeit/aktuelles/">Alle Meldungen der Stadt Ochtrup ↗</a></small></section>
 <aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
 <section class="daycard theme-nature" id="nature" hidden><h2><span class="ico" aria-hidden="true" id="nature-ico">🐦</span><span class="label" id="nature-kind">Natur des Tages</span></h2>
@@ -544,7 +549,6 @@ body.intro-open{overflow:hidden}
 <li><b>Gedenkseiten:</b> <a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Volkery Bestattungen</a></li>
 <li><b>Müllabfuhr:</b> <a href="https://www.egst.de/de/abfallabholung/">EGST Entsorgungsgesellschaft Steinfurt</a>, Stand 15.12.2026</li>
 <li><b>Spritpreise:</b> <a href="https://www.tankerkoenig.de/">Tankerkönig</a>, Daten der Markttransparenzstelle für Kraftstoffe (MTS-K), Lizenz <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
-<li><b>Neues aus dem Rathaus:</b> <a href="https://www.ochtrup.de/rathaus-buergerservice/presse-und-oeffentlichkeitsarbeit/aktuelles/">Stadt Ochtrup</a></li>
 <li><b>Apotheken-Notdienst:</b> <a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">aponet.de</a>, Daten der Bundesapothekerkammer</li>
 <li><b>Namenstage:</b> <a href="https://namenstage.katholisch.de/">katholisch.de</a> · <b>Sonnenzeiten:</b> für Ochtrup berechnet (NOAA-Näherung, auf etwa eine Minute genau) · <b>Mehr Wetter:</b> <a href="https://www.wetteronline.de/wetter/ochtrup">WetterOnline</a></li>
 </ul>
@@ -778,15 +782,15 @@ async function forecast(day,today,request) {
     if(request===revision)paint(sample(day.date),"Beispielwetter · Live-Abruf nicht verfügbar");
   }
 }
-function greet(){const h=+new Intl.DateTimeFormat("de-DE",{hour:"numeric",hourCycle:"h23",timeZone:"Europe/Berlin"}).format(new Date());get("greeting").textContent=h<5?"Gute Nacht, Annette!":h<11?"Guten Morgen, Annette!":h<14?"Schönen Mittag, Annette!":h<18?"Guten Tag, Annette!":"Guten Abend, Annette!";}
-function markToday(){greet();get("today-heading").textContent=new Intl.DateTimeFormat("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Berlin"}).format(new Date());}
+function greet(){const h=+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",hourCycle:"h23",timeZone:"Europe/Berlin"}).format(new Date());brief.hello=h<5?"Gute Nacht, Annette!":h<11?"Guten Morgen, Annette!":h<14?"Schönen Mittag, Annette!":h<18?"Guten Tag, Annette!":"Guten Abend, Annette!";renderBrief();}
+function markToday(){greet();const d=new Date(),tz="Europe/Berlin";const f=o=>new Intl.DateTimeFormat("de-DE",{...o,timeZone:tz}).format(d);const h=get("today-heading");h.setAttribute("datetime",berlinDate.format(d));h.replaceChildren(node("span",f({weekday:"long"}),"th-week"),node("span",f({day:"2-digit",month:"2-digit"}),"th-date"),node("span",f({year:"numeric"}),"th-year"));h.setAttribute("aria-label",f({weekday:"long",day:"numeric",month:"long",year:"numeric"}));}
 // ---- Morgengruß: das Wichtigste des Tages in ein paar Sätzen ----
-const brief = { warn: "", weather: "", appts: "", bins: "" };
+const brief = { hello: "", warn: "", weather: "", appts: "", bins: "" };
 function renderBrief() {
   const text = [brief.warn, brief.weather, brief.appts, brief.bins].filter(Boolean).join(" ");
-  get("brief-text").textContent = text;
-  get("brief-text").hidden = !text;
-  get("brief").hidden = !text && get("brief-note").hidden;
+  get("brief-text").replaceChildren(...(brief.hello ? [node("b", brief.hello), " "] : []), text);
+  get("brief-text").hidden = !text && !brief.hello;
+  get("brief").hidden = get("brief-text").hidden && get("brief-note").hidden;
 }
 function weatherSentence(data) {
   const h = data.hourly, cur = data.current;
@@ -948,14 +952,14 @@ function showIntro() {
   const mock = {
     wetter: () => { const w = el("div", "mk-wrap"); const r = el("div", "mk-row"); const m = el("div", "mk-weather"); m.append(el("small", "", "Ochtrup"), el("b", "", "2 °C"), el("span", "mk-w-ico", "❄︎ Schnee, ab 14 Uhr trocken")); const c = el("div", "mk-cam"); c.append(el("small", "", "Webcam")); r.append(m, c); const warn = el("div", "mk-warn", "⚠️ Glätte möglich"); w.append(r, warn); return w; },
     tag: () => { const w = el("div", "mk-wrap"); w.append(el("div", "mk-bday", "🎂 Heute hat Tante Hilde Geburtstag."), el("p", "mk-brief", "Bis 15 Uhr bleibt es trocken. Heute im Kalender: 10:30 Uhr Kaffee bei Gisela. Heute Abend kommt der Gelbe Sack an die Straße.")); return w; },
-    ort: () => { const m = el("div", "mk-arch"); m.append(el("div", "mk-archhead", "Aus Ochtrup")); for (const [d, t] of [["🏛️", "Neues aus dem Rathaus"], ["🕯️", "Gedenkportal"], ["🚔", "Polizei, nur wenn es etwas gibt"]]) { const r = el("div", "mk-arow"); r.append(el("b", "", d), el("span", "", t)); m.append(r); } return m; },
+    ort: () => { const m = el("div", "mk-arch"); m.append(el("div", "mk-archhead", "Aus Ochtrup")); for (const [d, t] of [["🕯️", "Gedenkportal"], ["🚔", "Polizei, nur wenn es etwas gibt"]]) { const r = el("div", "mk-arow"); r.append(el("b", "", d), el("span", "", t)); m.append(r); } return m; },
     schoen: () => { const f = el("figure", "mk-photo"); const i = document.createElement("img"); i.src = "natur/rotkehlchen.jpg"; i.alt = ""; f.append(i, el("figcaption", "", "Vogel des Tages, Heute vor …, samstags ein Rätsel")); return f; },
     alltag: () => { const m = el("div", "mk-week"); for (const [i, t] of [["⛽", "Diesel"], ["🗑️", "Müll"], ["🛒", "Prospekte"], ["🍀", "Lotto"], ["💊", "Notdienst"]]) { const c = el("div", "mk-day"); c.append(el("span", "mk-day-ico", i), el("small", "", t)); m.append(c); } return m; },
   };
   const slides = [
     ["Das Wetter zuerst", "Jeden Morgen das Wetter für Ochtrup, mit Warnungen, Webcam und dem Wetter von früher.", "wetter"],
     ["Dein Tag auf einen Blick", "Ganz oben steht, was heute wichtig ist: Geburtstage, Termine aus deinem Kalender und die Tonne.", "tag"],
-    ["Neues aus Ochtrup", "Was im Rathaus los ist, das Gedenkportal und wichtige Polizeimeldungen.", "ort"],
+    ["Neues aus Ochtrup", "Das Gedenkportal und aktuelle Polizeimeldungen aus der Nachbarschaft.", "ort"],
     ["Jeden Tag etwas Schönes", "Eine kleine Geschichte zum Datum und ein Vogel, eine Pflanze oder ein Rätsel.", "schoen"],
     ["Für den Alltag", "Der günstigste Diesel, Prospekte, Lotto, Müllabfuhr und die Notdienste zum Antippen.", "alltag"],
   ];
@@ -1513,7 +1517,7 @@ function refreshDay(force) {
   showBirthdays(today);
   showNote(today);
 }
-function refreshFeeds() { showMoon(); showLotto(); showTownhall(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
+function refreshFeeds() { showMoon(); showLotto(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
 refreshDay(true);
 refreshFeeds();
 selectedDate.addEventListener("change", () => refreshDay(true));
