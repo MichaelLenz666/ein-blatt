@@ -42,7 +42,7 @@
   "content/gruesse.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
   "content/natur.json": "c9dc7f91068ac9ece06307f759710bc6b4de2d7264f3fcea4e5eb4988ac83fa6",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "93cf3c1b82af0ca3f1f1261d6c94cf0f269deb1eeefa2cf225b480869c2bf403",
+  "index.html": "f92645480d6e3a0307ba07c278e4b6f8529db24be5a491ab0a340db7ba0e9438",
   "natur/amsel.jpg": "d41bc7f8ed787ea6a2d3f63483dc6eca21a103fed8672f9aeeacff7f6dc45b1d",
   "natur/blaumeise.jpg": "8663331a6a1109e67e500a32fb01adb2ddc611066f61dc95df4bf014e679c5ba",
   "natur/buchfink.jpg": "2bcc25497e3a3385b80d266d550fe1cc7e2c134ef4306a2815c6985f9c853c10",
@@ -79,5 +79,5 @@
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 17
+ "version": 18
 }
