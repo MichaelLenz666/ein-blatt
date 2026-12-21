@@ -397,6 +397,81 @@ section[aria-labelledby="weather-title"] #history > :not(summary){margin:0 14px 
 .brief p{margin:0;font:400 19px/1.55 var(--serif);color:var(--ink)}
 .brief .brief-note{margin-top:10px;font-style:italic;color:#5a4a2a}
 .credits-more summary{cursor:pointer;font:800 14px/1.2 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.intro{position:fixed;inset:0;z-index:1000;overflow-x:hidden;overflow-y:auto;padding:clamp(28px,7vw,48px) 0 190px;background:radial-gradient(ellipse at 80% 8%,#2f5b86 0,transparent 45%),linear-gradient(180deg,#081a2e 0,#123153 50%,#28557a 100%);color:#f4f7f8}
+.intro-stars{position:absolute;inset:0;pointer-events:none}.intro-stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.25}}
+.intro-moon{position:absolute;top:22px;right:9%;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe6,#efe2a8);box-shadow:0 0 40px 8px #fff3c455;pointer-events:none}
+.intro-flakes{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.intro-flakes i{position:absolute;top:-30px;font-style:normal;color:#fff;animation:schnee linear infinite}
+@keyframes schnee{0%{transform:translate(0,-30px) rotate(0)}50%{transform:translate(18px,48vh) rotate(180deg)}100%{transform:translate(-8px,105vh) rotate(360deg)}}
+.intro-town{position:fixed;left:0;right:0;bottom:0;height:150px;pointer-events:none}
+.intro-town svg{width:100%;height:100%;display:block}
+
+.intro-stage{position:relative;z-index:1}
+.stage-tear{text-align:center;padding:0 20px}
+.intro-brand{display:flex;flex-direction:column;align-items:center;margin:4px 0 26px}
+.ib-small{font:600 .8rem system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#f1cf86}
+.ib-big{font:italic clamp(2.6rem,12vw,3.8rem)/1 var(--serif);letter-spacing:-.02em;color:#fff;text-shadow:0 2px 20px #04101f}
+.ib-line{font:.9rem/1.4 var(--serif);color:#d4e1ea;margin-top:10px;padding:5px 14px;border-top:1px solid #f1cf8666;border-bottom:1px solid #f1cf8666}
+.tearpad{position:relative;width:min(230px,62vw);aspect-ratio:4/5;margin:0 auto;perspective:900px}
+.ts-nail{position:absolute;left:50%;top:-34px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#c9b27a;box-shadow:0 1px 3px #000a;z-index:4}
+.ts-nail:after{content:'';position:absolute;left:50%;top:5px;width:60px;height:24px;margin-left:-30px;border:2px solid #c9b27a;border-bottom:0;border-radius:30px 30px 0 0;transform:scaleY(.9)}
+.ts-ring{position:absolute;left:-7px;right:-7px;top:-10px;height:22px;border-radius:5px;background:linear-gradient(#a3352b,#6e1f19);box-shadow:0 3px 8px #0006;z-index:3}
+.tearsheet{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border:0;padding:16px 10px 12px;border-radius:3px 3px 6px 6px;background:linear-gradient(#fffdf5,#f5efdf);color:#20352c;box-shadow:0 12px 34px #000a;transform-origin:30% 0;z-index:2;touch-action:none;transition:transform .95s cubic-bezier(.55,0,.85,.4),opacity .95s}
+.tearsheet:before{content:'';position:absolute;top:13px;left:10px;right:10px;border-top:2px dotted #c9bfa6}
+.tearsheet.under{z-index:1;box-shadow:0 6px 20px #0007}
+.ts-head{font:700 .62rem system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#8a7a57;margin-top:8px}
+.ts-month{font:650 .92rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b1342b;margin-top:auto}
+.ts-day{font:normal clamp(5.4rem,25vw,7.2rem)/.95 var(--serif);letter-spacing:-.05em;color:#1d2f27}
+.ts-week{font:italic 1.25rem var(--serif);color:#264737}
+.ts-foot{font:600 .62rem system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a39878;margin-top:auto;border-top:1px solid #e1d8c2;padding-top:6px;width:80%}
+.tearsheet.torn{transform:translate(20px,120vh) rotate(-28deg);opacity:0}
+.tear-hint{font:.9rem system-ui,sans-serif;color:#d8e4ec;margin:24px 0 0;animation:nudge 1.8s ease-in-out infinite}
+.tear-hint:before{content:'↓ '}
+@keyframes nudge{50%{transform:translateY(5px)}}
+.stage-tour{display:none}
+.intro.touring .stage-tear{display:none}.intro.touring .stage-tour{display:block}
+.tour{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.tour::-webkit-scrollbar{display:none}
+.tour-slide{flex:0 0 100%;scroll-snap-align:center;padding:14px 24px 6px;display:flex;justify-content:center}
+.tour-card{position:relative;width:100%;max-width:400px;background:linear-gradient(#fffdf5,#f6f0e0);color:#20352c;border-radius:4px 4px 14px 14px;padding:0 20px 22px;box-shadow:0 14px 34px #04101f88;text-align:center;min-height:410px;display:flex;flex-direction:column}
+.tour-card:before{content:'';position:absolute;left:-6px;right:-6px;top:-8px;height:16px;border-radius:4px;background:linear-gradient(#a3352b,#6e1f19);box-shadow:0 3px 6px #0004}
+.tc-top{display:flex;justify-content:space-between;font:700 .62rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a7a57;padding:18px 0 10px;border-bottom:2px dotted #d9cfb6}
+.tc-num{letter-spacing:.08em;color:#b1342b}
+.tc-mock{flex:1;display:flex;align-items:center;justify-content:center;padding:18px 0 6px}.tc-mock>*{width:100%}
+.tour-card h2{font:normal clamp(1.75rem,7vw,2.15rem)/1.1 var(--serif);color:#1d2f27;margin:10px 0 8px;text-wrap:balance}
+.tour-card p{font:1.06rem/1.45 var(--serif);color:#4a5a50;margin:0;text-wrap:balance}
+.tour-nav{display:flex;align-items:center;justify-content:space-between;max-width:400px;margin:18px auto 0;padding:0 28px;position:relative;z-index:3}
+.tour-dots{display:flex;gap:7px}.tour-dots span{width:8px;height:8px;border-radius:50%;background:#ffffff55;transition:.3s}.tour-dots span.on{background:#f1cf86;width:22px;border-radius:4px}
+.tour-next{background:#f1cf86;color:#122b47;border:0;border-radius:999px;font:700 1rem system-ui,sans-serif;padding:12px 24px;box-shadow:0 4px 12px #0006}.tour-next:after{content:' →'}
+.tour-next[hidden]{display:none}
+.tour-end{text-align:center;padding:30px 8px 0;align-self:flex-start}
+.te-kicker{font:600 .78rem system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#f1cf86;margin:0 0 6px}
+.tour-end h2{font:italic clamp(2.6rem,12vw,3.8rem)/1.02 var(--serif);color:#fff;margin:0 0 14px;text-shadow:0 2px 18px #04101f}
+.intro-sign{font:1.15rem/1.5 var(--serif);color:#e6eef3;margin:0 0 26px;white-space:pre-line}
+.intro-go{display:inline-block;text-decoration:none;background:#b1342b;color:#fff;font:700 1.08rem system-ui,sans-serif;padding:16px 32px;border-radius:999px;box-shadow:0 6px 18px #04101f99;border:2px solid #f1cf8688}
+.mk-row{display:flex;gap:10px}
+.mk-weather{flex:1.25;background:linear-gradient(145deg,#17394a,#28677a);color:#fff;border-radius:14px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:2px}
+.mk-weather b{font:650 2.4rem/1 system-ui,sans-serif;letter-spacing:-.05em}.mk-weather small{font:600 .72rem system-ui,sans-serif;opacity:.85}.mk-w-ico{font:.8rem system-ui,sans-serif;opacity:.9;margin-top:4px}
+.mk-photo{margin:0;background:#fff;padding:8px 8px 6px;box-shadow:0 6px 16px #0003;transform:rotate(-1.5deg)}.mk-photo img{width:100%;height:170px;object-fit:cover;display:block}.mk-photo figcaption{font:italic .78rem/1.3 var(--serif);color:#5a6a60;padding-top:6px}
+.mk-week{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.mk-day{background:#fff;border:1px solid #e3dac4;border-radius:8px;padding:8px 0 6px;display:flex;flex-direction:column;align-items:center;gap:4px}.mk-day small{font:600 .6rem system-ui,sans-serif;color:#526358}.mk-day small:first-child{color:#b1342b;font-weight:750}.mk-day-ico{font-size:1.3rem}
+.mk-day:last-child{background:#264737;border-color:#264737}.mk-day:last-child small{color:#f1cf86}
+.mk-arch{background:#fff;border:1px solid #e3dac4;border-radius:12px;padding:10px 12px;text-align:left}.mk-search{border:1px solid #cfcfc0;border-radius:999px;padding:7px 12px;margin-bottom:6px;color:#526358;font:.85rem system-ui,sans-serif}
+.mk-arow{display:flex;gap:10px;padding:8px 2px;border-bottom:1px solid #eee6d4}.mk-arow:last-child{border:0}.mk-arow b{font:normal 1rem var(--serif);color:#934530;min-width:40px}.mk-arow span{font:.88rem/1.3 var(--serif)}
+.mk-wrap{display:flex;flex-direction:column;gap:12px}
+.mk-archhead{font:700 .62rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#934530;padding:2px 2px 6px;border-bottom:1px solid #eee6d4}
+.intro-flakes i{animation-name:schnee2}
+@keyframes schnee2{0%{transform:translate(0,-30px) rotate(0)}25%{transform:translate(14px,25vh) rotate(90deg)}50%{transform:translate(-6px,50vh) rotate(180deg)}75%{transform:translate(12px,76vh) rotate(270deg)}100%{transform:translate(-4px,105vh) rotate(360deg)}}
+body.intro-open{overflow:hidden}
+.intro-skip{position:fixed;top:12px;left:12px;z-index:5;background:#ffffff1f;color:#e6eef3;border:1px solid #ffffff44;border-radius:999px;padding:8px 14px;font:600 14px system-ui}
+.intro.touring .intro-skip{display:none}
+.intro-go{cursor:pointer}
+.mk-cam{flex:1;border-radius:14px;background:linear-gradient(#9aa3ab,#6f7880);display:flex;align-items:flex-end;padding:10px;color:#fff;font:600 .72rem system-ui}
+.mk-warn{background:#fff3cf;color:#5a4200;border:1px solid #e9cf7a;border-radius:12px;padding:8px 12px;font:700 .9rem system-ui;text-align:left}
+.mk-bday{background:linear-gradient(135deg,#f6dd8f,#e9be52);color:#3b2a05;border-radius:12px;padding:10px 12px;font:700 .95rem/1.3 system-ui;text-align:left}
+.mk-brief{margin:0;text-align:left;border-left:4px solid #c9a86a;padding-left:10px;font:.95rem/1.45 var(--serif)!important;color:#20352c!important}
+.mk-day small:first-child{color:#526358}
+
 </style>
 
 </head>
@@ -475,6 +550,7 @@ section[aria-labelledby="weather-title"] #history > :not(summary){margin:0 14px 
 </ul>
 <p>Alle Angaben ohne Gewähr. Termine und Geburtstage stammen aus dem Kalender dieses Handys und verlassen es nicht.</p></details></footer>
 <details class="controls"><summary>⚙ Einstellungen</summary>
+<p><button id="intro-again" type="button">Begrüßung noch einmal ansehen</button></p>
 <div class="camera-settings">
 <label for="camera-key">Windy Webcams API-Key</label>
 <input id="camera-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" aria-describedby="camera-storage">
@@ -830,7 +906,99 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) chec
 setInterval(checkDate, 60000);
 
 document.getElementById("weather-test").addEventListener("change", render);
-render();</script><script src="webcams.js"></script><script>
+render();
+// ---- Begrüßung zum Start: Abreißblatt, kurze Tour, Weihnachtsgruß ----
+const SKYLINE=`<svg viewBox="0 0 400 130" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+<g fill="#0b1c30">
+<path d="M0 130V96l14-10 14 10v-6h10V80l16-14 16 14v50z"/>
+<g transform="translate(70 44)"><path d="M6 86 12 22h16l6 64z"/><path d="M10 22 20 10l10 12z"/><g stroke="#0b1c30" stroke-width="3"><path d="M20 12 2-8M20 12l18 20M20 12 38-6M20 12 2 32"/></g><g stroke="#0b1c30" stroke-width="1" fill="none" opacity=".9"><path d="M3-7 8-12M37 31l5-5M37-5l5 5M3 31l-5-5"/></g><circle cx="20" cy="12" r="3"/></g>
+<path d="M104 130V92l18-16 18 16v-4h22V82l13-11 13 11v48z"/>
+<path d="M186 130V88h10V70l8-7 8 7v18h8v42z"/>
+<path d="M236 130V64h6V38h4V8l5-14 5 14v30h4v26h6v66z"/>
+<path d="M268 130V90l16-14 16 14v-6h24V74l14-12 14 12v56z"/>
+<path d="M352 130V94l12-10 12 10v-4h24v40z"/>
+</g>
+<g fill="#ffd98a"><rect x="20" y="104" width="5" height="6"/><rect x="58" y="92" width="5" height="6"/><rect x="118" y="100" width="5" height="6"/><rect x="128" y="100" width="5" height="6"/><rect x="168" y="96" width="5" height="6"/><rect x="200" y="98" width="4" height="6"/><rect x="249" y="72" width="4" height="7" opacity=".8"/><rect x="280" y="102" width="5" height="6"/><rect x="314" y="96" width="5" height="6"/><rect x="336" y="90" width="5" height="6"/><rect x="366" y="104" width="5" height="6"/></g>
+<g fill="#f6fbff"><path d="M0 97 14 87l14 10-2 1-12-8L2 98z"/><path d="M38 81 54 67l16 14-2 1-14-12-14 12z"/><path d="M104 93l18-16 18 16-2 1-16-14-16 14z"/><path d="M162 83l13-11 13 11-2 1-11-9-11 9z"/><path d="M268 91l16-14 16 14-2 1-14-12-14 12z"/><path d="M324 75l14-12 14 12-2 1-12-10-12 10z"/><path d="M352 95l12-10 12 10-2 1-10-8-10 8z"/><path d="M80 66h20l-1 2H81z"/></g>
+<path d="M0 124q50-10 100-2t100-3 100 4 100-6v13H0z" fill="#f3f8fc"/>
+</svg>`;
+function showIntro() {
+  const el = (t, c, txt) => node(t, txt || "", c || "");
+  const page = el("div", "intro");
+  page.setAttribute("role", "dialog");
+  page.setAttribute("aria-label", "Willkommen");
+  const stars = el("div", "intro-stars"); stars.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 26; i++) { const s = el("i"); s.style.left = ((i * 53) % 97) + "%"; s.style.top = ((i * 29) % 42) + "%"; s.style.animationDelay = (-(i % 7)) + "s"; stars.append(s); }
+  const moon = el("div", "intro-moon"); moon.setAttribute("aria-hidden", "true");
+  const flakes = el("div", "intro-flakes"); flakes.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 40; i++) { const f = el("i", "", "❄"); f.style.left = ((i * 37) % 100) + "%"; f.style.fontSize = (8 + (i * 7) % 14) + "px"; f.style.animationDuration = (11 + (i * 5) % 11) + "s"; f.style.animationDelay = (-((i * 3) % 18)) + "s"; f.style.opacity = (.35 + ((i * 13) % 6) / 10).toFixed(2); flakes.append(f); }
+  const town = el("div", "intro-town"); town.setAttribute("aria-hidden", "true"); town.innerHTML = SKYLINE;
+  page.append(stars, moon, flakes, town);
+  // 1. Abreißblatt
+  const brand = el("div", "intro-brand");
+  brand.append(el("span", "ib-small", "Ein Blatt"), el("span", "ib-big", "für heute"), el("span", "ib-line", "Dein Tageskalender für Ochtrup"));
+  const pad = el("div", "tearpad");
+  const mk = (day, week, top) => { const s = el(top ? "button" : "div", "tearsheet" + (top ? "" : " under")); s.append(el("span", "ts-head", "Ein Blatt für heute"), el("span", "ts-month", "Dezember 2026"), el("span", "ts-day", day), el("span", "ts-week", week), el("span", "ts-foot", "Für Annette")); return s; };
+  const under = mk("25", "1. Weihnachtstag", false);
+  const sheet = mk("24", "Heiligabend", true); sheet.type = "button"; sheet.setAttribute("aria-label", "Kalenderblatt abreißen");
+  pad.append(el("div", "ts-nail"), el("div", "ts-ring"), under, sheet);
+  const hint = el("p", "tear-hint", "Blatt abreißen: nach unten wischen oder antippen");
+  const stage1 = el("section", "intro-stage stage-tear"); stage1.append(brand, pad, hint);
+  // 2. Tour mit kleinen Vorschauen
+  const mock = {
+    wetter: () => { const w = el("div", "mk-wrap"); const r = el("div", "mk-row"); const m = el("div", "mk-weather"); m.append(el("small", "", "Ochtrup"), el("b", "", "2 °C"), el("span", "mk-w-ico", "❄︎ Schnee, ab 14 Uhr trocken")); const c = el("div", "mk-cam"); c.append(el("small", "", "Webcam")); r.append(m, c); const warn = el("div", "mk-warn", "⚠️ Glätte möglich"); w.append(r, warn); return w; },
+    tag: () => { const w = el("div", "mk-wrap"); w.append(el("div", "mk-bday", "🎂 Heute hat Tante Hilde Geburtstag."), el("p", "mk-brief", "Bis 15 Uhr bleibt es trocken. Heute im Kalender: 10:30 Uhr Kaffee bei Gisela. Heute Abend kommt der Gelbe Sack an die Straße.")); return w; },
+    ort: () => { const m = el("div", "mk-arch"); m.append(el("div", "mk-archhead", "Aus Ochtrup")); for (const [d, t] of [["🏛️", "Neues aus dem Rathaus"], ["🕯️", "Gedenkportal"], ["🚔", "Polizei, nur wenn es etwas gibt"]]) { const r = el("div", "mk-arow"); r.append(el("b", "", d), el("span", "", t)); m.append(r); } return m; },
+    schoen: () => { const f = el("figure", "mk-photo"); const i = document.createElement("img"); i.src = "natur/rotkehlchen.jpg"; i.alt = ""; f.append(i, el("figcaption", "", "Vogel des Tages, Heute vor …, samstags ein Rätsel")); return f; },
+    alltag: () => { const m = el("div", "mk-week"); for (const [i, t] of [["⛽", "Diesel"], ["🗑️", "Müll"], ["🛒", "Prospekte"], ["🍀", "Lotto"], ["💊", "Notdienst"]]) { const c = el("div", "mk-day"); c.append(el("span", "mk-day-ico", i), el("small", "", t)); m.append(c); } return m; },
+  };
+  const slides = [
+    ["Das Wetter zuerst", "Jeden Morgen das Wetter für Ochtrup, mit Warnungen, Webcam und dem Wetter von früher.", "wetter"],
+    ["Dein Tag auf einen Blick", "Ganz oben steht, was heute wichtig ist: Geburtstage, Termine aus deinem Kalender und die Tonne.", "tag"],
+    ["Neues aus Ochtrup", "Was im Rathaus los ist, das Gedenkportal und wichtige Polizeimeldungen.", "ort"],
+    ["Jeden Tag etwas Schönes", "Eine kleine Geschichte zum Datum und ein Vogel, eine Pflanze oder ein Rätsel.", "schoen"],
+    ["Für den Alltag", "Der günstigste Diesel, Prospekte, Lotto, Müllabfuhr und die Notdienste zum Antippen.", "alltag"],
+  ];
+  const track = el("div", "tour");
+  slides.forEach(([t, s, k], i) => { const sl = el("section", "tour-slide"); const card = el("div", "tour-card"); const top = el("div", "tc-top"); top.append(el("span", "", "Ein Blatt für heute"), el("span", "tc-num", (i + 1) + " / " + slides.length)); const mk2 = el("div", "tc-mock"); mk2.append(mock[k]()); card.append(top, mk2, el("h2", "", t), el("p", "", s)); sl.append(card); track.append(sl); });
+  const last = el("section", "tour-slide tour-final"); const lc = el("div", "tour-end");
+  const go = el("button", "intro-go", "Zum ersten Blatt"); go.type = "button";
+  lc.append(el("p", "te-kicker", "Ein Blatt für heute"), el("h2", "", "Frohe Weihnachten, liebe Mama"), el("p", "intro-sign", "Jeden Morgen wartet hier ein neues Blatt auf dich.\nViel Freude damit!\nDein Michael"), go);
+  last.append(lc); track.append(last);
+  const n = slides.length + 1;
+  const dots = el("div", "tour-dots"); for (let i = 0; i < n; i++) dots.append(el("span"));
+  const next = el("button", "tour-next", "Weiter"); next.type = "button";
+  const nav = el("div", "tour-nav"); nav.append(dots, next);
+  const stage2 = el("section", "intro-stage stage-tour"); stage2.append(track, nav);
+  const idx = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+  const mark = () => { const i = idx(); [...dots.children].forEach((d, j) => d.classList.toggle("on", j === i)); next.hidden = i >= n - 1; };
+  track.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+  next.addEventListener("click", () => track.scrollTo({ left: (idx() + 1) * track.clientWidth, behavior: "smooth" }));
+  page.append(stage1, stage2);
+  const close = () => { page.remove(); document.body.classList.remove("intro-open"); window.scrollTo(0, 0); };
+  go.addEventListener("click", close);
+  const skip = el("button", "intro-skip", "Überspringen"); skip.type = "button"; skip.addEventListener("click", close);
+  page.append(skip);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let done = false;
+  const tear = () => { if (done) return; done = true; sheet.classList.add("torn"); hint.hidden = true; setTimeout(() => { page.classList.add("touring"); mark(); track.scrollLeft = 0; }, reduce ? 50 : 950); };
+  sheet.addEventListener("click", tear);
+  let y0 = null; sheet.addEventListener("pointerdown", e => { y0 = e.clientY; });
+  sheet.addEventListener("pointermove", e => { if (y0 !== null && e.clientY - y0 > 40) { y0 = null; tear(); } });
+  document.body.classList.add("intro-open");
+  document.body.append(page);
+}
+(() => {
+  const today = berlinDate.format(new Date());
+  let seen = null; try { seen = localStorage.getItem("blatt-willkommen"); } catch {}
+  const forced = new URLSearchParams(location.search).has("willkommen");
+  if (forced || (!seen && today >= "2026-12-24")) {
+    if (!forced) try { localStorage.setItem("blatt-willkommen", "1"); } catch {}
+    showIntro();
+  }
+  get("intro-again")?.addEventListener("click", showIntro);
+})();
+</script><script src="webcams.js"></script><script>
 let policeData={"checked": "2026-12-08T09:39:56.433898+00:00", "items": [{"title": "POL-ST: Ibbenbüren, Diebstahl von Kfz-Anhänger", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405855", "pubDate": "Tue, 08 Dec 2026 10:07:04 +0100", "description": "Ibbenbüren (ots) - Im Zeitraum von Freitag (04.12.), 15.00 Uhr und Montag (07.12.), 08.50 Uhr haben unbekannte Täter einen Kfz-Anhänger gestohlen. Dieser stand auf einem Grundstück an der Fuggerstraße. Bei dem Anhänger handelt es sich um einen ..."}, {"title": "POL-ST: Steinfurt, Brand", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405848", "pubDate": "Tue, 08 Dec 2026 10:03:47 +0100", "description": "Steinfurt (ots) - Am Montag (07.12.) sind Polizei und Feuerwehr zum Brand eines Bücherregals an der Straße An der Hohen Schule gerufen worden. Das Bücherregal steht auf dem Vorhof der dortigen Kirche. Eine Zeugin meldete den Brand gegen 19.25 ..."}, {"title": "POL-ST: Rheine, Schockanruf, falsche Polizisten machen Beute", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405790", "pubDate": "Tue, 08 Dec 2026 09:32:38 +0100", "description": "Rheine (ots) - Am Montag (07.12.) haben falsche Polizisten eine Seniorin in Rheine dazu gebracht, Münzen und Bargeld an die Betrüger auszuhändigen. Die Frau erhielt zunächst gegen 13.00 Uhr einen Anruf auf ihrem Festnetztelefon. Dort gab sich ..."}, {"title": "POL-ST: Neuenkirchen, Öffentlichkeitsfahndung, Nachtrag, 13-Jährige wohlbehalten aufgefunden", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405736", "pubDate": "Tue, 08 Dec 2026 09:03:09 +0100", "description": "Neuenkirchen (ots) - Wie berichtet (https://www.presseportal.de/blaulicht/pm/43526/6405585), wurde in Neuenkirchen seit Samstag (05.12.) ein 13-jähriges Mädchen vermisst. Die Jugendliche ist mittlerweile wohlbehalten wieder aufgefunden worden. Die ..."}, {"title": "POL-ST: Neuenkirchen, Öffentlichkeitsfahndung, 13-Jährige vermisst", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405585", "pubDate": "Mon, 07 Dec 2026 17:03:38 +0100", "description": "Neuenkirchen (ots) - Seit Samstag (05.12.) wird in Neuenkirchen ein 13-jähriges Mädchen vermisst. Die Jugendliche wurde am Samstag gegen 16.00 Uhr zum letzten Mal gesehen. Die Polizei sucht im Rahmen einer Öffentlichkeitsfahndung jetzt mit einem ..."}, {"title": "POL-ST: Saerbeck, Polizeieinsatz an der Lindenstraße - Nachtrag", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405543", "pubDate": "Mon, 07 Dec 2026 16:09:28 +0100", "description": "Saerbeck (ots) - Aufgrund eines Zeugenhinweises ist es am Montag (07.12.) in den Mittagsstunden in einem Mehrfamilienhaus an der Lindenstraße zu einem polizeilichen Einsatz gekommen. Die Polizei erhielt Hinweise zu einem möglichen Sprengkörper in ..."}, {"title": "POL-ST: Saerbeck, Sperrung der Lindenstraße - Polizeieinsatz", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405462", "pubDate": "Mon, 07 Dec 2026 15:08:43 +0100", "description": "Saerbeck (ots) - Es kommt aktuell in Saerbeck an der Lindenstraße zu einem Polizeieinsatz mit mehreren Kräften. Ein Mehrfamilienhaus wurde bereits geräumt. Es sind keine Personen unmittelbar betroffen. Es besteht keine Gefahr für die ..."}, {"title": "POL-ST: Wettringen, Diebstahl von Pedelec und Werkzeugen", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405324", "pubDate": "Mon, 07 Dec 2026 13:38:33 +0100", "description": "Wettringen (ots) - Unbekannte Täter haben sich zwischen Sonntag (06.12.), 19.00 Uhr und Montag (07.12.), 06.15 Uhr Zugang zu einer Halle auf einem Hofgelände an der Anschrift Aabauerschaft verschafft. Das Gelände liegt in der Nähe der B 70 beim ..."}, {"title": "POL-ST: Kreis Steinfurt, mehrere Fahrer mit Alkohol am Steuer unterwegs", "link": "https://www.presseportal.de/blaulicht/pm/43526/6405280", "pubDate": "Mon, 07 Dec 2026 13:12:07 +0100", "description": "Kreis Steinfurt (ots) - In den vergangenen Tagen sind im Kreisgebiet mehrere Autofahrerinnen und Autofahrer mit Alkohol am Steuer unterwegs gewesen. Die gemessenen Werte liegen zwischen 1,4 und 3 Promille Alkohol im Blut. In Burgsteinfurt hat es in ..."}, {"title": "POL-ST: Emsdetten, Brand eines Wohnmobils", "link": "https://www.presseportal.de/blaulicht/pm/43526/6404961", "pubDate": "Mon, 07 Dec 2026 10:46:09 +0100", "description": "Emsdetten (ots) - Am Sonntag (06.12.) meldete ein Zeuge gegen 03.25 Uhr den Brand eines Wohnmobils an der Grabenstraße, nahe der Straße Kreuzkamp. Beim Eintreffen der Polizei befand sich das Wohnmobil bereits in Vollbrand. Die Feuerwehr konnte den ..."}, {"title": "POL-ST: Rheine, Einbruch in Museum", "link": "https://www.presseportal.de/blaulicht/pm/43526/6404923", "pubDate": "Mon, 07 Dec 2026 10:23:49 +0100", "description": "Rheine (ots) - In der Nacht von Sonntag (06.12.) auf Montag (07.12.) ist es zu einem Einbruch in ein Museum an der Salinenstraße, Nahe der Saline Gottesgabe am Zoo gekommen. Unbekannte Täter verschafften sich Ermittlungen zufolge gegen 00.00 Uhr ..."}, {"title": "POL-ST: Rheine, Diebstahl von Stromkabel", "link": "https://www.presseportal.de/blaulicht/pm/43526/6404920", "pubDate": "Mon, 07 Dec 2026 10:20:23 +0100", "description": "Rheine (ots) - Im Zeitraum von Donnerstag (03.12.), 12.00 Uhr und Samstag (05.12.), 11.00 Uhr ist es am Kolgeweg in Mesum zu einem Diebstahl gekommen. Unbekannte Täter entwendeten nach ersten Erkenntnissen ein 40 Meter langes Stromkabel samt ..."}, {"title": "POL-ST: Mettingen, Einbruch in Einfamilienhaus", "link": "https://www.presseportal.de/blaulicht/pm/43526/6404913", "pubDate": "Mon, 07 Dec 2026 10:17:07 +0100", "description": "Mettingen (ots) - Unbekannte Täter sind am Samstag (05.12.) in ein Haus an der Westerkappelner Straße eingestiegen, in der Nähe der Straße Westeresch. Nach ersten Ermittlungen gelangten die Täter gegen 18.00 Uhr auf noch unbekannte Art und ..."}, {"title": "POL-ST: Rheine, Kontrollen von E-Scootern - Mehrere Verstöße festgestellt", "link": "https://www.presseportal.de/blaulicht/pm/43526/6403846", "pubDate": "Fri, 04 Dec 2026 11:15:27 +0100", "description": "Rheine (ots) - Am Dienstag (01.12.) hat der Verkehrsdienst der Kreispolizeibehörde Steinfurt gemeinsam mit den Kollegen der Polizeiwache Rheine und des Verkehrsdienstes aus Borken eine Schwerpunktkontrolle im Bereich Rheine von E-Scootern ..."}, {"title": "POL-ST: Westerkappeln, Einbruch in Firma - Täter machen Beute", "link": "https://www.presseportal.de/blaulicht/pm/43526/6403838", "pubDate": "Fri, 04 Dec 2026 11:09:48 +0100", "description": "Westerkappeln (ots) - Unbekannte Täter sind am Freitag (04.12.) im Zeitraum von 01.00 und 06.50 Uhr in eine Firma im Gartenkamp eingestiegen. Das Gebäude befindet sich in einem Industriegebiet am Ende einer Sackgasse. Nach bisherigen Erkenntnissen ..."}]};
 const district=document.getElementById("district");
 const timeLabel=new Intl.DateTimeFormat("de-DE",{timeZone:"Europe/Berlin",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"});
