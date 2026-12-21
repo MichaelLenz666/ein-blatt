@@ -128,23 +128,41 @@
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fbeerige_Mistel_am_Apfelbaum_(Sch%C3%B6ner_aus_Boskoop).jpg"
  },
  "2026-12-30": {
-  "kind": "Tier des Tages",
-  "ico": "🐿️",
-  "title": "Das Eichhörnchen",
-  "alt": "Das Eichhörnchen",
+  "kind": "Aus der Küche",
+  "ico": "🥬",
+  "title": "Grünkohl mit Mettwurst",
+  "alt": "Grünkohl mit Mettwurst",
   "text": [
-   "Einen richtigen Winterschlaf hält das Eichhörnchen nicht. Es bleibt den ganzen Winter wach, nur bei strenger Kälte verkriecht es sich manchmal ein paar Tage in seinem Kobel, einem kugeligen Nest aus Zweigen hoch im Baum.",
-   "Im Herbst hat es überall Nüsse und Samen vergraben. Längst nicht alle findet es wieder, und aus den vergessenen Vorräten wachsen im Frühjahr neue Bäume. So hilft das Eichhörnchen, den Wald zu verjüngen.",
-   "Rot ist es übrigens nicht immer: Das Fell reicht von hellrot bis fast schwarz und wird im Winter oft dunkler."
+   "Wenn es draußen kalt wird, kommt im Münsterland Grünkohl auf den Tisch. In Westfalen kocht man ihn mit Zwiebeln und geräucherter Mettwurst, dazu gibt es Salzkartoffeln.",
+   "Dass der Kohl erst nach dem Frost schmeckt, stimmt übrigens nur halb: Süßer wird er durch die späte Ernte und die kühlen Wochen, nicht durch den Frost selbst."
   ],
-  "fact": "200 bis 400 Gramm leicht · Schwanz fast so lang wie der Körper",
+  "serves": "Zutaten für 4 Personen",
+  "ingredients": [
+   "1 kg frischer Grünkohl (oder 750 g tiefgekühlt)",
+   "2 Zwiebeln",
+   "2 EL Schmalz",
+   "500 ml Fleisch- oder Gemüsebrühe",
+   "4 geräucherte Mettwürstchen",
+   "nach Wunsch 300 g Kassler",
+   "Salz, Pfeffer, etwas Muskat",
+   "1 TL Senf",
+   "1 kg Kartoffeln"
+  ],
+  "steps": [
+   "Die Blätter von den Stielen zupfen, gründlich waschen, 2 Minuten in Salzwasser blanchieren, abtropfen lassen und grob hacken.",
+   "Die Zwiebeln würfeln und im Schmalz glasig dünsten.",
+   "Kohl dazugeben, mit Brühe auffüllen und zugedeckt etwa eine Stunde leise köcheln lassen.",
+   "Mettwürstchen und Kassler für die letzte halbe Stunde obenauf legen.",
+   "Kartoffeln als Salzkartoffeln kochen.",
+   "Den Kohl mit Salz, Pfeffer, Muskat und Senf abschmecken."
+  ],
   "source": {
-   "label": "Wikipedia: Eurasisches Eichhörnchen",
-   "url": "https://de.wikipedia.org/wiki/Eurasisches_Eichhörnchen"
+   "label": "Wikipedia: Grünkohl",
+   "url": "https://de.wikipedia.org/wiki/Grünkohl"
   },
-  "img": "natur/eichhoernchen.jpg",
-  "credit": "Foto: Ray eye, CC BY-SA 2.0 de, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg"
+  "img": "natur/rezept-gruenkohl.jpg",
+  "credit": "Foto: Rasbak, CC BY-SA 3.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Boerenkool.jpg"
  },
  "2026-12-31": {
   "kind": "Vogel des Tages",
@@ -257,23 +275,39 @@
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Illustration_Helleborus_niger0.jpg"
  },
  "2027-01-06": {
-  "kind": "Tier des Tages",
-  "ico": "🦔",
-  "title": "Der Igel",
-  "alt": "Der Igel",
+  "kind": "Aus der Küche",
+  "ico": "🍲",
+  "title": "Pfefferpotthast",
+  "alt": "Pfefferpotthast",
   "text": [
-   "Während wir den Dreikönigstag feiern, schläft der Igel tief und fest, meist von Oktober oder November bis in den April. Seine Körpertemperatur sinkt dabei von 36 auf wenige Grad, das Herz schlägt nur noch etwa fünfmal in der Minute.",
-   "Ein ausgewachsener Igel trägt rund 5.000 Stacheln. Unterwegs ist er in der Dämmerung und nachts, und am liebsten allein.",
-   "Wichtig, falls im Winter einmal einer im Garten auftaucht: Bitte keine Milch hinstellen. Igel vertragen sie nicht und können davon schwer krank werden."
+   "Pfefferpotthast ist eines der ältesten Gerichte Westfalens: Schon 1378 wird er in Dortmund schriftlich erwähnt.",
+   "„Pott“ heißt, dass man nur einen Topf braucht, „Hast“ steht für das Stück Rindfleisch. Fleisch und Zwiebeln kommen in gleicher Menge hinein und köcheln, bis beides zerfällt. Das Besondere: Gebunden wird am Ende mit Paniermehl statt Mehl.",
+   "Im Winter gibt es Gewürzgurken und Rote Bete dazu."
   ],
-  "fact": "Tier des Jahres 2009 und 2024",
+  "serves": "Zutaten für 4 Personen",
+  "ingredients": [
+   "1 kg Rindfleisch (Bug oder Querrippe)",
+   "1 kg Zwiebeln",
+   "2 EL Schmalz",
+   "3 Lorbeerblätter, 4 Nelken",
+   "etwa 750 ml Wasser oder Brühe",
+   "Salz und reichlich Pfeffer",
+   "1 EL Kapern",
+   "Saft einer halben Zitrone",
+   "2 bis 3 EL Paniermehl",
+   "Salzkartoffeln, Gewürzgurken, Rote Bete"
+  ],
+  "steps": [
+   "Das Fleisch in Würfel von etwa 3 cm schneiden, die Zwiebeln in Ringe.",
+   "Das Fleisch im Schmalz kräftig anbraten. Zwiebeln, Lorbeer und Nelken dazugeben, mit Wasser auffüllen und salzen.",
+   "Zugedeckt etwa zwei Stunden köcheln lassen, bis Fleisch und Zwiebeln zerfallen.",
+   "Lorbeer und Nelken herausnehmen. Mit viel Pfeffer, Kapern und Zitronensaft abschmecken.",
+   "Paniermehl einrühren, bis der Potthast schön sämig ist."
+  ],
   "source": {
-   "label": "Wikipedia: Braunbrustigel",
-   "url": "https://de.wikipedia.org/wiki/Braunbrustigel"
-  },
-  "img": "natur/igel.jpg",
-  "credit": "Foto: Jörg Hempel, CC BY-SA 2.0 de, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"
+   "label": "Wikipedia: Pfefferpotthast",
+   "url": "https://de.wikipedia.org/wiki/Pfefferpotthast"
+  }
  },
  "2027-01-07": {
   "kind": "Vogel des Tages",
@@ -389,23 +423,36 @@
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Eibe_Samen_mit_Samenmantel.JPG"
  },
  "2027-01-13": {
-  "kind": "Tier des Tages",
-  "ico": "🦌",
-  "title": "Das Reh",
-  "alt": "Das Reh",
+  "kind": "Aus der Küche",
+  "ico": "🥣",
+  "title": "Töttchen",
+  "alt": "Töttchen",
   "text": [
-   "Das Reh ist die kleinste und häufigste Hirschart Europas. Im Winter trägt es ein graues Fell statt des rotbraunen Sommerkleids und lebt oft in kleinen Gruppen, die Jäger Sprünge nennen.",
-   "Gerade jetzt sind die Böcke mit ihrem neuen Geweih fertig. Das alte haben sie im Oktober oder November abgeworfen, das neue wächst in etwa 60 Tagen nach.",
-   "Erschrickt ein Reh, stellt es die weißen Haare am Hinterteil auf. Dieser Spiegel wird dann mehr als doppelt so groß und warnt die anderen."
+   "Töttchen ist ein süß-saures Ragout aus dem Münsterland. Früher war es ein Arme-Leute-Essen aus Kalbskopf und Innereien.",
+   "Heute kocht man es meist mit Kalbfleisch. Im südlichen Münsterland, etwa um Ascheberg, gehört es zum Frühschoppen beim Schützenfest."
   ],
-  "fact": "Böcke 20 bis 34 kg, Ricken 17 bis 29 kg",
+  "serves": "Zutaten für 4 Personen",
+  "ingredients": [
+   "800 g Kalbfleisch (Schulter oder Brust)",
+   "1 Bund Suppengrün, 1 Lorbeerblatt",
+   "3 Zwiebeln",
+   "2 EL Butter, 2 EL Mehl",
+   "3 EL Essig, 1 TL Zucker",
+   "1 bis 2 EL mittelscharfer Senf",
+   "Salz, Pfeffer",
+   "Schwarzbrot und Gewürzgurken"
+  ],
+  "steps": [
+   "Das Fleisch mit Suppengrün, Lorbeer und Salz knapp mit Wasser bedecken und etwa anderthalb Stunden weich kochen. 600 ml Brühe abmessen.",
+   "Das Fleisch in kleine Würfel schneiden.",
+   "Die Zwiebeln fein würfeln, in der Butter glasig dünsten, das Mehl darüberstäuben und kurz anschwitzen.",
+   "Die Brühe nach und nach einrühren und 10 Minuten köcheln lassen.",
+   "Mit Essig, Zucker, Senf, Salz und Pfeffer süß-sauer abschmecken, das Fleisch hineingeben und heiß werden lassen."
+  ],
   "source": {
-   "label": "Wikipedia: Reh",
-   "url": "https://de.wikipedia.org/wiki/Reh"
-  },
-  "img": "natur/reh.jpg",
-  "credit": "Foto: Sylvouille, CC BY-SA 1.0, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Chevreuil(brocard)-HAYE_sylvain.jpg"
+   "label": "Wikipedia: Töttchen",
+   "url": "https://de.wikipedia.org/wiki/Töttchen"
+  }
  },
  "2027-01-14": {
   "kind": "Vogel des Tages",
@@ -536,23 +583,41 @@
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg"
  },
  "2027-01-20": {
-  "kind": "Tier des Tages",
-  "ico": "🐇",
-  "title": "Der Feldhase",
-  "alt": "Der Feldhase",
+  "kind": "Aus der Küche",
+  "ico": "🫘",
+  "title": "Westfälisches Blindhuhn",
+  "alt": "Westfälisches Blindhuhn",
   "text": [
-   "Der Feldhase gräbt keinen Bau wie das Kaninchen. Er ruht tagsüber in einer flachen Mulde auf dem Feld, der Sasse, und verlässt sich auf seine Tarnung.",
-   "Schon jetzt im Januar beginnt die Paarungszeit. Die Jungen kommen mit Fell und offenen Augen zur Welt. Findet man eines allein, bitte nicht anfassen, die Mutter kommt wieder.",
-   "Wenn es darauf ankommt, ist er schnell: Auf kurzen Strecken schafft er bis zu 70 Kilometer pro Stunde und springt zwei Meter hoch."
+   "Henriette Davidis nannte das Blindhuhn schon Mitte des 19. Jahrhunderts ein „westfälisches Nationalgericht“. Ein Huhn ist trotz des Namens nicht drin.",
+   "Der Name kommt vom Sprichwort „Auch ein blindes Huhn findet mal ein Korn“: In diesem Eintopf findet jeder etwas, das ihm schmeckt. Äpfel, Birnen und ein Schuss Essig geben ihm eine leichte Säure."
   ],
-  "fact": "In Deutschland gefährdet (Rote Liste)",
+  "serves": "Zutaten für 4 Personen",
+  "ingredients": [
+   "200 g weiße Bohnen, über Nacht eingeweicht",
+   "1 l Gemüsebrühe",
+   "150 g durchwachsener Speck",
+   "400 g grüne Bohnen (tiefgekühlt oder aus dem Glas)",
+   "500 g Kartoffeln, 2 Möhren",
+   "1 säuerlicher Apfel, 1 feste Birne",
+   "Salz, Pfeffer, Bohnenkraut",
+   "1 bis 2 EL Apfelessig",
+   "nach Wunsch 4 Mettenden",
+   "Petersilie"
+  ],
+  "steps": [
+   "Die eingeweichten Bohnen in der Brühe etwa 45 Minuten vorkochen.",
+   "Den Speck würfeln und in einem Topf auslassen.",
+   "Grüne Bohnen in Stücke schneiden, Kartoffeln, Möhren, Apfel und Birne würfeln und mit dem Speck zu den weißen Bohnen geben.",
+   "Mit Salz, Pfeffer und Bohnenkraut würzen und etwa 25 Minuten köcheln lassen. Die Mettenden für die letzten 15 Minuten dazugeben.",
+   "Mit Essig abschmecken und mit Petersilie bestreuen."
+  ],
   "source": {
-   "label": "Wikipedia: Feldhase",
-   "url": "https://de.wikipedia.org/wiki/Feldhase"
+   "label": "Wikipedia: Blindhuhn",
+   "url": "https://de.wikipedia.org/wiki/Blindhuhn"
   },
-  "img": "natur/feldhase.jpg",
-  "credit": "Foto: Bengt Nyman from Vaxholm, Sweden, CC BY 2.0, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Lepus_EM115247_(27783674376).jpg"
+  "img": "natur/rezept-blindhuhn.jpg",
+  "credit": "Foto: Raimond Spekking, CC BY-SA 4.0, Wikimedia Commons",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Westf%C3%A4lisches_Blindhuhn_mit_Mettenden_und_Schweinespeck-6650.jpg"
  },
  "2027-01-21": {
   "kind": "Vogel des Tages",
@@ -665,23 +730,33 @@
   "creditUrl": "https://commons.wikimedia.org/wiki/File:2006-12-01Jasminum_nudiflorum13.jpg"
  },
  "2027-01-27": {
-  "kind": "Tier des Tages",
-  "ico": "🦊",
-  "title": "Der Fuchs",
-  "alt": "Der Fuchs",
+  "kind": "Aus der Küche",
+  "ico": "🍮",
+  "title": "Herrencreme",
+  "alt": "Herrencreme",
   "text": [
-   "Wer jetzt nachts ein heiseres Bellen hört, hört vielleicht einen Fuchs. Von Dezember bis Februar ist Ranzzeit, und Füchse rufen sich mit einem drei- bis fünfsilbigen „wau-wau-wau“.",
-   "Mäuse findet der Fuchs mit den Ohren. Dann springt er hoch in die Luft und landet mit den Vorderpfoten auf seiner Beute, bis zu vier Meter weit.",
-   "Längst lebt er nicht nur im Wald: Auch in Berlin, Paris oder Zürich gibt es Stadtfüchse."
+   "Die Herrencreme ist eine Nachspeise aus dem Münsterland und gehörte zu jedem richtigen Hochzeitsessen.",
+   "Ihren Namen bekam sie wohl, um sie von den Speisen des einfachen Volkes abzuheben. Früher rührte man dafür einen aufwendigen Eischaum, heute nimmt man Vanillepudding."
   ],
-  "fact": "5 bis 8 kg schwer",
+  "serves": "Zutaten für 4 Personen",
+  "ingredients": [
+   "1 Päckchen Vanillepuddingpulver",
+   "500 ml Milch, 2 EL Zucker",
+   "200 g Sahne",
+   "50 g Zartbitter- oder Blockschokolade",
+   "2 bis 3 EL Rum (oder einige Tropfen Rumaroma)"
+  ],
+  "steps": [
+   "Den Pudding nach Packung kochen. Frischhaltefolie direkt auf die Oberfläche legen, damit keine Haut entsteht, und ganz abkühlen lassen.",
+   "Die Schokolade fein raspeln.",
+   "Den kalten Pudding glatt rühren und den Rum unterrühren.",
+   "Die Sahne steif schlagen und mit der Schokolade unterheben.",
+   "Kalt stellen und in Schälchen servieren."
+  ],
   "source": {
-   "label": "Wikipedia: Rotfuchs",
-   "url": "https://de.wikipedia.org/wiki/Rotfuchs"
-  },
-  "img": "natur/fuchs.jpg",
-  "credit": "Foto: Martin Mecnarowski, CC BY-SA 3.0, Wikimedia Commons",
-  "creditUrl": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_1_(Martin_Mecnarowski).jpg"
+   "label": "Wikipedia: Herrencreme",
+   "url": "https://de.wikipedia.org/wiki/Herrencreme"
+  }
  },
  "2027-01-28": {
   "kind": "Vogel des Tages",
