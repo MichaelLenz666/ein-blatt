@@ -512,13 +512,25 @@ h1.kicker#greeting{margin:22px 4px 2px;font:500 clamp(18px,5vw,21px)/1.3 var(--s
 .kal-streifen #today-heading .th-week,.kal-streifen #today-heading .th-year{color:#f1d9b8}
 .kal-streifen #today-heading .th-date{color:#fffaf0;font-size:clamp(52px,16vw,68px)}
 .nameday-badge{display:block;text-align:center}
+
+/* Kalenderblatt: Wochentag klein, Tag riesig, Monat + Jahr darunter, Ringbindung oben */
+.kal-streifen{padding:30px 22px 28px;border-top:12px solid #5c1e19}
+.kal-ringe{position:absolute;top:-9px;left:0;right:0;display:flex;justify-content:center;gap:42%;pointer-events:none}
+.kal-ringe i{display:block;width:14px;height:28px;border:3px solid #d8d2c6;border-radius:8px;background:transparent;box-shadow:0 1px 2px #0005}
+.kal-ringe i:before{content:"";display:block;width:6px;height:6px;margin:16px auto 0;border-radius:50%;background:#2a0c0a}
+.kal-streifen h1.kicker#greeting{margin:0 0 10px}
+.kal-streifen #today-heading{display:flex;flex-direction:column;align-items:center;gap:0}
+.kal-streifen #today-heading .th-week:after{content:none}
+.kal-streifen #today-heading .th-week{font:600 clamp(20px,5.6vw,24px)/1.2 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:#f1d9b8}
+.kal-streifen #today-heading .th-date{font:700 clamp(96px,30vw,132px)/.95 var(--serif);letter-spacing:-.04em;color:#fffaf0;margin:2px 0 4px}
+.kal-streifen #today-heading .th-year{font:500 clamp(20px,5.6vw,24px)/1.2 var(--serif);color:#f1d9b8}
 </style>
 
 </head>
 <body><main>
 
 
-<div class="kal-streifen"><h1 id="greeting" class="kicker">Annettes Abreiß-Kalender für:</h1><time id="today-heading"></time></div><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p>
+<div class="kal-streifen"><span class="kal-ringe" aria-hidden="true"><i></i><i></i></span><h1 id="greeting" class="kicker">Annettes Abreiß-Kalender für:</h1><time id="today-heading"></time></div><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p>
 <p class="bday-banner" id="bday-banner" hidden></p>
 <div class="brief" id="brief" hidden><p id="brief-text"></p><p class="brief-note" id="brief-note" hidden></p></div>
 <div id="reading">
@@ -814,7 +826,7 @@ async function forecast(day,today,request) {
   }
 }
 function greet(){const h=+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",hourCycle:"h23",timeZone:"Europe/Berlin"}).format(new Date());brief.hello=h<5?"Gute Nacht, Annette!":h<11?"Guten Morgen, Annette!":h<14?"Schönen Mittag, Annette!":h<18?"Guten Tag, Annette!":"Guten Abend, Annette!";renderBrief();}
-function markToday(){greet();const d=new Date(),tz="Europe/Berlin";const f=o=>new Intl.DateTimeFormat("de-DE",{...o,timeZone:tz}).format(d);const h=get("today-heading");h.setAttribute("datetime",berlinDate.format(d));h.replaceChildren(node("span",f({weekday:"long"}),"th-week"),node("span",f({day:"2-digit",month:"2-digit"}),"th-date"),node("span",f({year:"numeric"}),"th-year"));h.setAttribute("aria-label",f({weekday:"long",day:"numeric",month:"long",year:"numeric"}));}
+function markToday(){greet();const d=new Date(),tz="Europe/Berlin";const f=o=>new Intl.DateTimeFormat("de-DE",{...o,timeZone:tz}).format(d);const h=get("today-heading");h.setAttribute("datetime",berlinDate.format(d));h.replaceChildren(node("span",f({weekday:"long"}),"th-week"),node("span",f({day:"numeric"}),"th-date"),node("span",f({month:"long",year:"numeric"}),"th-year"));h.setAttribute("aria-label",f({weekday:"long",day:"numeric",month:"long",year:"numeric"}));}
 // ---- Morgengruß: das Wichtigste des Tages in ein paar Sätzen ----
 const brief = { hello: "", warn: "", weather: "", appts: "", bins: "" };
 function renderBrief() {
