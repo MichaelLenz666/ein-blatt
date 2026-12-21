@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ein Blatt für heute</title>
+<title>Annettes Abreiß-Kalender</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#242c27;font:17px/1.65 system-ui,sans-serif}main{max-width:660px;margin:auto;padding:28px clamp(20px,6vw,48px) 48px}header{border-bottom:1px solid #ced6cb;padding-bottom:14px;font-weight:650;color:#365445}article{padding-top:32px}time{font-size:14px;color:#365445;font-weight:600}h1,h2,.number{font-family:Georgia,serif}h1{font-size:clamp(38px,8vw,64px);line-height:1.04;letter-spacing:-.04em;margin:12px 0 22px}figure{margin:26px 0;background:#dfe9e3;border-radius:12px;padding:24px;color:#233e34}.number{font-size:clamp(64px,15vw,94px);line-height:.95;letter-spacing:-.06em}.number span{font-size:.52em;letter-spacing:0}figcaption{margin-top:12px}details,aside{border-top:1px solid #ced6cb;padding:10px 0}summary{cursor:pointer;font-weight:650;color:#284f3d;min-height:44px;padding-top:8px}table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #ced6cb;padding:7px 2px}th:first-child{text-align:left}aside{margin-top:18px}h2{font-size:24px;margin:6px 0}a{color:#284f3d;text-underline-offset:3px}
  .daycard{background:#eeeee4;border:1px solid #d5dacd;border-radius:12px;padding:16px 18px;margin:18px 0}.daycard h2{margin:0 0 8px}.daycard p{margin:6px 0}.daycard dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}.daycard dt{font-size:.84rem;color:#365445}.daycard dd{font-weight:650;margin:0}.daycard small{display:block;margin-top:8px} 
@@ -411,7 +411,7 @@ section[aria-labelledby="weather-title"] #history > :not(summary){margin:0 14px 
 .stage-tear{text-align:center;padding:0 20px}
 .intro-brand{display:flex;flex-direction:column;align-items:center;margin:4px 0 26px}
 .ib-small{font:600 .8rem system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#f1cf86}
-.ib-big{font:italic clamp(2.6rem,12vw,3.8rem)/1 var(--serif);letter-spacing:-.02em;color:#fff;text-shadow:0 2px 20px #04101f}
+.ib-big{font:italic clamp(2.2rem,10vw,3.2rem)/1 var(--serif);letter-spacing:-.02em;color:#fff;text-shadow:0 2px 20px #04101f}
 .ib-line{font:.9rem/1.4 var(--serif);color:#d4e1ea;margin-top:10px;padding:5px 14px;border-top:1px solid #f1cf8666;border-bottom:1px solid #f1cf8666}
 .tearpad{position:relative;width:min(230px,62vw);aspect-ratio:4/5;margin:0 auto;perspective:900px}
 .ts-nail{position:absolute;left:50%;top:-34px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#c9b27a;box-shadow:0 1px 3px #000a;z-index:4}
@@ -540,6 +540,10 @@ aside.memorial p,aside.memorial small{color:#b9b3a8!important}
 aside.memorial a{color:#f1dfb8!important}
 aside.memorial li a{color:#fff!important}
 aside.memorial li{border-color:#ffffff22!important}
+
+aside.memorial .memorial-more{margin:4px 0 10px}
+aside.memorial .memorial-more summary{color:#f1dfb8!important}
+aside.memorial .memorial-more ul{margin-top:6px}
 </style>
 
 </head>
@@ -578,7 +582,7 @@ aside.memorial li{border-color:#ffffff22!important}
 <ul id="appointments"></ul><div id="calendar-hint"></div></section>
 <section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
 <ul id="birthday-list"></ul></section>
-<aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
+<aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><details class="bins-more memorial-more" id="memorial-more" hidden><summary>Weitere Gedenkseiten</summary><ul id="memorial-rest"></ul></details><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
 <section class="daycard theme-nature" id="nature" hidden><h2><span class="ico" aria-hidden="true" id="nature-ico">🐦</span><span class="label" id="nature-kind">Natur des Tages</span></h2>
 <div id="nature-body"></div></section>
@@ -1021,9 +1025,9 @@ function showIntro() {
   page.append(stars, moon, flakes, town);
   // 1. Abreißblatt
   const brand = el("div", "intro-brand");
-  brand.append(el("span", "ib-small", "Ein Blatt"), el("span", "ib-big", "für heute"), el("span", "ib-line", "Dein Tageskalender für Ochtrup"));
+  brand.append(el("span", "ib-small", "Annettes"), el("span", "ib-big", "Abreiß-Kalender"), el("span", "ib-line", "Jeden Tag ein neues Blatt aus Ochtrup"));
   const pad = el("div", "tearpad");
-  const mk = (day, week, top) => { const s = el(top ? "button" : "div", "tearsheet" + (top ? "" : " under")); s.append(el("span", "ts-head", "Ein Blatt für heute"), el("span", "ts-month", "Dezember 2026"), el("span", "ts-day", day), el("span", "ts-week", week), el("span", "ts-foot", "Für Annette")); return s; };
+  const mk = (day, week, top) => { const s = el(top ? "button" : "div", "tearsheet" + (top ? "" : " under")); s.append(el("span", "ts-head", "Annettes Abreiß-Kalender"), el("span", "ts-month", "Dezember 2026"), el("span", "ts-day", day), el("span", "ts-week", week), el("span", "ts-foot", "Für Annette")); return s; };
   const under = mk("25", "1. Weihnachtstag", false);
   const sheet = mk("24", "Heiligabend", true); sheet.type = "button"; sheet.setAttribute("aria-label", "Kalenderblatt abreißen");
   pad.append(el("div", "ts-nail"), el("div", "ts-ring"), under, sheet);
@@ -1034,21 +1038,21 @@ function showIntro() {
     wetter: () => { const w = el("div", "mk-wrap"); const r = el("div", "mk-row"); const m = el("div", "mk-weather"); m.append(el("small", "", "Ochtrup"), el("b", "", "2 °C"), el("span", "mk-w-ico", "❄︎ Schnee, ab 14 Uhr trocken")); const c = el("div", "mk-cam"); c.append(el("small", "", "Webcam")); r.append(m, c); const warn = el("div", "mk-warn", "⚠️ Glätte möglich"); w.append(r, warn); return w; },
     tag: () => { const w = el("div", "mk-wrap"); w.append(el("div", "mk-bday", "🎂 Heute hat Tante Hilde Geburtstag."), el("p", "mk-brief", "Bis 15 Uhr bleibt es trocken. Heute im Kalender: 10:30 Uhr Kaffee bei Gisela. Heute Abend kommt der Gelbe Sack an die Straße.")); return w; },
     ort: () => { const m = el("div", "mk-arch"); m.append(el("div", "mk-archhead", "Aus Ochtrup")); for (const [d, t] of [["🕯️", "Gedenkportal"], ["🚔", "Polizei, nur wenn es etwas gibt"]]) { const r = el("div", "mk-arow"); r.append(el("b", "", d), el("span", "", t)); m.append(r); } return m; },
-    schoen: () => { const f = el("figure", "mk-photo"); const i = document.createElement("img"); i.src = "natur/rotkehlchen.jpg"; i.alt = ""; f.append(i, el("figcaption", "", "Vogel des Tages, Heute vor …, samstags ein Rätsel")); return f; },
+    schoen: () => { const f = el("figure", "mk-photo"); const i = document.createElement("img"); i.src = "natur/rotkehlchen.jpg"; i.alt = ""; f.append(i, el("figcaption", "", "Vogel des Tages, mittwochs ein Rezept, samstags ein Rätsel")); return f; },
     alltag: () => { const m = el("div", "mk-week"); for (const [i, t] of [["⛽", "Diesel"], ["🗑️", "Müll"], ["🛒", "Prospekte"], ["🍀", "Lotto"], ["💊", "Notdienst"]]) { const c = el("div", "mk-day"); c.append(el("span", "mk-day-ico", i), el("small", "", t)); m.append(c); } return m; },
   };
   const slides = [
     ["Das Wetter zuerst", "Jeden Morgen das Wetter für Ochtrup, mit Warnungen, Webcam und dem Wetter von früher.", "wetter"],
     ["Dein Tag auf einen Blick", "Ganz oben steht, was heute wichtig ist: Geburtstage, Termine aus deinem Kalender und die Tonne.", "tag"],
-    ["Neues aus Ochtrup", "Das Gedenkportal und aktuelle Polizeimeldungen aus der Nachbarschaft.", "ort"],
-    ["Jeden Tag etwas Schönes", "Eine kleine Geschichte zum Datum und ein Vogel, eine Pflanze oder ein Rätsel.", "schoen"],
+    ["Neues aus Ochtrup", "Die neueste Seite im Gedenkportal und aktuelle Polizeimeldungen aus der Nachbarschaft.", "ort"],
+    ["Jeden Tag etwas Schönes", "Eine kleine Geschichte zum Datum, ein Vogel, eine Pflanze oder ein Rätsel, mittwochs ein Rezept aus dem Münsterland und jeden Tag ein Wort op Platt.", "schoen"],
     ["Für den Alltag", "Der günstigste Diesel, Prospekte, Lotto, Müllabfuhr und die Notdienste zum Antippen.", "alltag"],
   ];
   const track = el("div", "tour");
-  slides.forEach(([t, s, k], i) => { const sl = el("section", "tour-slide"); const card = el("div", "tour-card"); const top = el("div", "tc-top"); top.append(el("span", "", "Ein Blatt für heute"), el("span", "tc-num", (i + 1) + " / " + slides.length)); const mk2 = el("div", "tc-mock"); mk2.append(mock[k]()); card.append(top, mk2, el("h2", "", t), el("p", "", s)); sl.append(card); track.append(sl); });
+  slides.forEach(([t, s, k], i) => { const sl = el("section", "tour-slide"); const card = el("div", "tour-card"); const top = el("div", "tc-top"); top.append(el("span", "", "Annettes Abreiß-Kalender"), el("span", "tc-num", (i + 1) + " / " + slides.length)); const mk2 = el("div", "tc-mock"); mk2.append(mock[k]()); card.append(top, mk2, el("h2", "", t), el("p", "", s)); sl.append(card); track.append(sl); });
   const last = el("section", "tour-slide tour-final"); const lc = el("div", "tour-end");
   const go = el("button", "intro-go", "Zum ersten Blatt"); go.type = "button";
-  lc.append(el("p", "te-kicker", "Ein Blatt für heute"), el("h2", "", "Frohe Weihnachten, liebe Mama"), el("p", "intro-sign", "Jeden Morgen wartet hier ein neues Blatt auf dich.\nViel Freude damit!\nDein Michael"), go);
+  lc.append(el("p", "te-kicker", "Annettes Abreiß-Kalender"), el("h2", "", "Frohe Weihnachten, liebe Mama"), el("p", "intro-sign", "Jeden Morgen wartet hier ein neues Blatt auf dich.\nViel Freude damit!\nDein Michael"), go);
   last.append(lc); track.append(last);
   const n = slides.length + 1;
   const dots = el("div", "tour-dots"); for (let i = 0; i < n; i++) dots.append(el("span"));
@@ -1160,11 +1164,14 @@ async function loadMemorial(){
  const data=await response.json();
  if(!Array.isArray(data.orders))throw Error();
  const list=get("memorial-list");
- const entries=data.orders.filter(x=>x.fullName && /^\/begleiten\/[a-z0-9_%.-]+$/i.test(x.relativeUri)).slice(0,3);
- list.replaceChildren(...entries.map(x=>{
+ const entries=data.orders.filter(x=>x.fullName && /^\/begleiten\/[a-z0-9_%.-]+$/i.test(x.relativeUri)).slice(0,6);
+ const item=x=>{
  const li=document.createElement("li"),a=document.createElement("a");
  a.href="https://gemeinsam-trauern.volkery-bestattungen.de"+x.relativeUri;a.textContent=x.fullName;
- li.append(a);if(x.dateOfDeath)li.append(node("small","Gestorben am "+x.dateOfDeath));return li;}));
+ li.append(a);if(x.dateOfDeath)li.append(node("small","Gestorben am "+x.dateOfDeath));return li;};
+ list.replaceChildren(...entries.slice(0,1).map(item));
+ get("memorial-rest").replaceChildren(...entries.slice(1).map(item));
+ get("memorial-more").hidden=entries.length<2;
  status.textContent=entries.length?"Abruf um "+new Date().toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" Uhr":"Keine Einträge verfügbar.";
  }catch{status.textContent="Abruf derzeit nicht möglich. Die Übersicht findest du bei Volkery.";}
 }

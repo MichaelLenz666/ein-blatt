@@ -43,7 +43,7 @@
   "content/natur.json": "886ada66d516894464decc5635d9433961b7b64be916c657efc585f8a86ad2f1",
   "content/platt.json": "a67c807457b392e59b16f0da9ad5de0b8f490d79627279fd2fce52093818adf1",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "f630f34835bfe9060b5b3f751fdff06ecd09f22b90dc95adea9d1b037258c429",
+  "index.html": "00c8ee641bec3422248a5e9f8cec21a405de92e2a3f46a2f2b27a5441b1f0194",
   "natur/amsel.jpg": "d41bc7f8ed787ea6a2d3f63483dc6eca21a103fed8672f9aeeacff7f6dc45b1d",
   "natur/blaumeise.jpg": "8663331a6a1109e67e500a32fb01adb2ddc611066f61dc95df4bf014e679c5ba",
   "natur/buchfink.jpg": "2bcc25497e3a3385b80d266d550fe1cc7e2c134ef4306a2815c6985f9c853c10",
@@ -82,5 +82,5 @@
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 23
+ "version": 24
 }
