@@ -377,6 +377,15 @@ nav a{padding:0 12px}
 .puzzle-options{list-style:none;padding:0;margin:6px 0 12px;display:flex;flex-wrap:wrap;gap:8px}
 .puzzle-options li{background:#fff;border:2px solid #4a6a1f55;border-radius:999px;padding:6px 14px;font:600 17px system-ui}
 .solution-list{padding-left:24px;margin:8px 0 0;font:700 18px/1.4 system-ui;color:#2d3f14}.solution-list.single{list-style:none;padding-left:0}
+
+/* "Wetter früher" als eigener Knopf, Windy-Hinweis dezenter (muss laut Windy-Bedingungen in der Bildecke bleiben) */
+section[aria-labelledby="weather-title"] #history{margin-top:14px;background:#ffffff14;border:1px solid #ffffff33;border-radius:14px;padding:0}
+section[aria-labelledby="weather-title"] #history summary{padding:12px 14px;font:650 17px/1.3 system-ui;color:#fff;list-style:none;display:flex;align-items:center;gap:8px}
+section[aria-labelledby="weather-title"] #history summary::-webkit-details-marker{display:none}
+section[aria-labelledby="weather-title"] #history summary::after{content:"›";margin-left:auto;font-size:24px;line-height:1;transition:transform .2s}
+section[aria-labelledby="weather-title"] #history[open] summary::after{transform:rotate(90deg)}
+section[aria-labelledby="weather-title"] #history > :not(summary){margin:0 14px 12px}
+#windy-credit{font-size:10px;padding:1px 6px;background:#0d223499;opacity:.85}
 </style>
 
 </head>
@@ -401,7 +410,7 @@ nav a{padding:0 12px}
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
 <p id="moon"></p>
-<details class="weather-disclosure" id="history" hidden><summary>Wetter am selben Tag früher</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
+<details class="weather-disclosure" id="history" hidden><summary><span aria-hidden="true">🕰️</span> Wie war das Wetter heute vor vielen Jahren?</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
 </div>
 </section>
 
@@ -740,8 +749,9 @@ async function render() {
   get("name-source").textContent = day.names ? "mehr ↗" : "Wer hat heute Namenstag? ↗";
   get("name-source").href = "https://namenstage.katholisch.de/namenstage.php?day=" + Number(day.date.slice(-2)) + "&month=" + Number(day.date.slice(5, 7));
   get("story-ico").textContent = day.ico || "📖";
-  get("sun-label").textContent = "Sonnenzeiten am " + dateLabel(day.date);
-  get("sun").replaceChildren(...solar(day));
+  // Sonnenzeiten immer für den echten Tag, nicht für das Datum des Blatts
+  get("sun-label").textContent = "Sonnenzeiten am " + dateLabel(today);
+  get("sun").replaceChildren(...solar({ date: today }));
   get("history").hidden = true;
   get("history").open = false;
   get("story").textContent = "Das Blatt wird geladen …";
