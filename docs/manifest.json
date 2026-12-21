@@ -40,9 +40,10 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/gruesse.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-  "content/natur.json": "c9dc7f91068ac9ece06307f759710bc6b4de2d7264f3fcea4e5eb4988ac83fa6",
+  "content/natur.json": "886ada66d516894464decc5635d9433961b7b64be916c657efc585f8a86ad2f1",
+  "content/platt.json": "a67c807457b392e59b16f0da9ad5de0b8f490d79627279fd2fce52093818adf1",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "3134d30a169c779f183ae8ac4b2f8034d6a139ad3db66133e4b5bc1a60e21f43",
+  "index.html": "64fb412169f8feb0f381f638608cd3133a9927aa63eb1cb20f4dc68036a00dcd",
   "natur/amsel.jpg": "d41bc7f8ed787ea6a2d3f63483dc6eca21a103fed8672f9aeeacff7f6dc45b1d",
   "natur/blaumeise.jpg": "8663331a6a1109e67e500a32fb01adb2ddc611066f61dc95df4bf014e679c5ba",
   "natur/buchfink.jpg": "2bcc25497e3a3385b80d266d550fe1cc7e2c134ef4306a2815c6985f9c853c10",
@@ -66,6 +67,8 @@
   "natur/quadrantiden.jpg": "f9e426654e4572e9fab3a669af81686ce1f048d32fd353d2a6151fcc20b67a3d",
   "natur/raureif.jpg": "a1879208abd78ec471fc06a6ef4fd79fdc98d4d4f865147806a07408f4ca2f72",
   "natur/reh.jpg": "a868c19dd9abf969cdd292d26c3d5eadb2f72c0fb0878f4275974eda80a60ddb",
+  "natur/rezept-blindhuhn.jpg": "11b66485d8a452da71e460cd2634ecb63c5e71bd2fce3955910aff4f3617a832",
+  "natur/rezept-gruenkohl.jpg": "420957d752fffd2aa2fe52df7496fa8c7de29173ccedb5ab6a56ffcaab06dc02",
   "natur/rotkehlchen.jpg": "459a6976574b89f8406171930ab3d4cc91a05292d489c6953b0fd1f311bad8be",
   "natur/salweide.jpg": "bf74dd042c2fa31559b8a51dcf4c3317534b87a40d99e9e5799f192538c3c475",
   "natur/schneegloeckchen.jpg": "2922d699b3624e8f3e5da951d1ae675cfed9ec73e29059ca3a6e3c872fd177ad",
@@ -79,5 +82,5 @@
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 21
+ "version": 22
 }
