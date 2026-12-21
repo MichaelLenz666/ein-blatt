@@ -56,9 +56,9 @@ final class WebUpdater {
         return context.getAssets().open(path);
     }
 
-    /** Prüft höchstens alle drei Stunden auf eine neue Fassung. Liefert true, wenn eine installiert wurde. */
+    /** Prüft beim Öffnen auf eine neue Fassung, höchstens alle zehn Minuten. Liefert true, wenn eine installiert wurde. */
     boolean checkNow(boolean force) {
-        if (running || (!force && System.currentTimeMillis() - lastCheck < 3L * 3600 * 1000)) return false;
+        if (running || (!force && System.currentTimeMillis() - lastCheck < 10L * 60 * 1000)) return false;
         running = true;
         lastCheck = System.currentTimeMillis();
         try {

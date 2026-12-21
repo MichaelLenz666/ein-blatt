@@ -24,6 +24,7 @@ public final class ReaderActivity extends Activity {
     private PhoneCalendar calendar;
     private WebUpdater web;
     private volatile boolean updateReady;
+    private volatile boolean foreground;
     private static final java.util.Map<String, String[]> FEEDS = new java.util.HashMap<>();
     static {
         // lokaler Pfad -> {Quelle, Medientyp}
@@ -205,12 +206,27 @@ public final class ReaderActivity extends Activity {
     private void startUpdate(final boolean force) {
         new Thread(new Runnable() {
             @Override public void run() {
-                if (web.checkNow(force)) updateReady = true;
+                if (!web.checkNow(force)) return;
+                updateReady = true;
+                // Ist die App gerade offen, neue Fassung sofort zeigen statt erst beim nächsten Öffnen.
+                runOnUiThread(new Runnable() {
+                    @Override public void run() {
+                        if (foreground && updateReady && reader != null) {
+                            updateReady = false;
+                            reader.reload();
+                        }
+                    }
+                });
             }
         }, "web-update").start();
     }
+    @Override protected void onPause() {
+        foreground = false;
+        super.onPause();
+    }
     @Override protected void onResume() {
         super.onResume();
+        foreground = true;
         if (updateReady && reader != null) {
             updateReady = false;
             reader.reload();
