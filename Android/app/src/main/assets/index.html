@@ -550,6 +550,22 @@ aside.memorial .memorial-more ul{margin-top:6px}
 #nrw-list .meta{display:flex;justify-content:space-between;gap:10px;font-size:15px;color:var(--muted)}#nrw-list .meta b{color:#6b5a48;font-weight:600}
 #nrw-list a{display:block;font:500 19px/1.35 system-ui;color:var(--ink);text-decoration:none;margin-top:2px}#nrw-list a:after{content:" ›";color:var(--accent)}
 #nrw small{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+
+.kap{margin-top:30px}.kap-heute{margin-top:8px}
+.kapitel{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:9px 14px;border-radius:12px;border-left:6px solid var(--k);background:color-mix(in srgb,var(--k) 11%,#fffdf8);color:var(--k);font:700 15px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.16em;text-transform:uppercase}
+.kap .daycard:not(.weather) h2 .label,.kap .story-label .label{color:var(--k)}
+.kap .daycard:not(.weather) h2 .ico,.kap .story-label .ico{background:color-mix(in srgb,var(--k) 14%,#fffdf8)}
+.kap-heute>.kapitel{display:none}
+.sub-head{font:600 15px/1.3 system-ui;color:var(--muted);margin:16px 0 4px;padding-top:12px;border-top:1px solid var(--line)}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:10px;margin:0 0 24px}
+.glance a{display:block;background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:10px 12px;color:var(--ink);text-decoration:none;min-height:44px}
+.glance small{display:block;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.glance b{display:block;font:700 19px/1.2 system-ui;margin:3px 0 1px}
+.glance span{display:block;font-size:14px;color:var(--muted);line-height:1.3}
+.lesen-kurz:not(.offen) .rest{display:none!important}
+.weiter{display:block;width:100%;margin:14px 0 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--k,#5d6b2f) 8%,#fffdf8);color:var(--k,#5d6b2f);font:600 17px system-ui;cursor:pointer}
+.blatt-ende{text-align:center;margin:34px 0 8px;font:italic 18px/1.5 Georgia,serif;color:var(--muted)}
+.blatt-ende::before{content:"✂ · · · · · · · · · · · ·";display:block;letter-spacing:.2em;font-style:normal;color:#c9bca8;margin-bottom:10px}
 </style>
 
 </head>
@@ -561,7 +577,7 @@ aside.memorial .memorial-more ul{margin-top:6px}
 <div class="brief" id="brief" hidden><p id="brief-text"></p><p class="brief-note" id="brief-note" hidden></p></div>
 <div id="reading">
 <p class="note" id="note" hidden></p>
-
+<div class="kap kap-heute" style="--k:#1f4b6e"><h2 class="kapitel"><span>Heute</span></h2>
 <section class="daycard weather" aria-labelledby="weather-title">
 <div class="weather-body weather-head"><h2 id="weather-title">Ochtrup</h2>
 <div id="warnings" aria-live="polite"></div>
@@ -578,39 +594,37 @@ aside.memorial .memorial-more ul{margin-top:6px}
 <details class="weather-disclosure" id="history" hidden><summary><span aria-hidden="true">🕰️</span> Wie war das Wetter heute vor vielen Jahren?</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
 </div>
 </section>
-
-
-
-
-
-
-
-<section class="daycard theme-lilac dein-tag" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine heute</span></h2>
-<ul id="appointments"></ul><div id="calendar-hint"></div></section>
-<section class="daycard theme-rose dein-tag" aria-labelledby="bday-title"><h2 id="bday-title"><span class="ico" aria-hidden="true">🎂</span><span class="label">Geburtstage</span></h2>
-<ul id="birthday-list"></ul></section>
+<div class="glance" id="glance" hidden></div>
+<section class="daycard theme-lilac dein-tag" id="tag-card" aria-labelledby="tag-title"><h2 id="tag-title"><span class="ico" aria-hidden="true">📅</span><span class="label">Termine &amp; Geburtstage</span></h2>
+<ul id="appointments"></ul><div id="calendar-hint"></div><h3 class="sub-head"><span aria-hidden="true">🎂</span> Geburtstage</h3><ul id="birthday-list"></ul></section>
+</div>
+<div class="kap kap-lesen" style="--k:#5d6b2f"><h2 class="kapitel"><span>Zum Lesen</span></h2>
+<section class="lesen-kurz story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article><button type="button" class="weiter" hidden>Weiterlesen</button></section>
+<section class="lesen-kurz daycard theme-nature" id="nature" hidden><h2><span class="ico" aria-hidden="true" id="nature-ico">🐦</span><span class="label" id="nature-kind">Natur des Tages</span></h2>
+<div id="nature-body"></div><button type="button" class="weiter" hidden>Weiterlesen</button></section>
+</div>
+<div class="kap kap-region" style="--k:#7a2a24"><h2 class="kapitel"><span>Aus der Region</span></h2>
 <aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><details class="bins-more memorial-more" id="memorial-more" hidden><summary>Weitere Gedenkseiten</summary><ul id="memorial-rest"></ul></details><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
-<section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article></section>
-<section class="daycard theme-nature" id="nature" hidden><h2><span class="ico" aria-hidden="true" id="nature-ico">🐦</span><span class="label" id="nature-kind">Natur des Tages</span></h2>
-<div id="nature-body"></div></section>
 <section class="daycard theme-blue" id="police"><h2><span class="ico" aria-hidden="true">🚔</span><span class="label">Polizei aus der Region</span></h2>
 <label>Gebiet <select id="district"><option value="near">Ochtrup und Nachbarorte</option><option value="ochtrup">Nur Ochtrup</option><option value="all">Kreis Steinfurt</option></select></label>
 <ul id="reports"></ul><small id="feed-state"></small><small><a href="https://www.presseportal.de/blaulicht/nr/43526">Alle Meldungen der Polizei Steinfurt ↗</a></small></section>
 <section class="daycard" id="nrw" hidden><h2><span class="ico" aria-hidden="true">📰</span><span class="label">Nachrichten aus NRW</span></h2><ul id="nrw-list"></ul><small id="nrw-state"></small><small><a href="https://www.tagesschau.de/inland/regional/nordrheinwestfalen">Mehr bei tagesschau.de ↗</a></small></section>
-<section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte &amp; Lotto</span></h2>
-<div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a><a class="lotto" href="https://www.lotto.de/lotto-6aus49/lottozahlen">🍀 LOTTO 6aus49<small id="lotto-sub">Gewinnzahlen ansehen ↗</small></a></div></section>
+</div>
+<div class="kap kap-praktisch" style="--k:#8a6a2a"><h2 class="kapitel"><span>Praktisch</span></h2>
 <section class="daycard theme-mint" id="fuel" hidden><h2><span class="ico" aria-hidden="true">⛽</span><span class="label">Dieselpreis in Ochtrup</span></h2>
 <div class="fuel-pick" hidden></div>
 <ul id="fuel-list"></ul><details class="bins-more" id="fuel-more" hidden><summary>Weitere Tankstellen</summary><ul id="fuel-rest"></ul></details><small id="fuel-state"></small></section>
-
-<section class="daycard theme-green" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
+<section class="daycard theme-sand" aria-labelledby="flyer-title"><h2 id="flyer-title"><span class="ico" aria-hidden="true">🛒</span><span class="label">Prospekte &amp; Lotto</span></h2>
+<div class="flyers"><a class="aldi" href="https://www.aldi-nord.de/prospekte.html">ALDI Nord<small>Prospekt öffnen ↗</small></a><a class="lidl" href="https://www.lidl.de/c/online-prospekte/s10005610">Lidl<small>Prospekt öffnen ↗</small></a><a class="lotto" href="https://www.lotto.de/lotto-6aus49/lottozahlen">🍀 LOTTO 6aus49<small id="lotto-sub">Gewinnzahlen ansehen ↗</small></a></div></section>
+<section class="daycard theme-green" id="bins-card" aria-labelledby="bins-title"><h2 id="bins-title"><span class="ico" aria-hidden="true">🗑️</span><span class="label">Müllabfuhr</span></h2>
 <div id="bins-next" class="keyfig"></div><div id="bins-tomorrow" class="tomorrow" hidden></div><p id="bins-note" class="empty" hidden></p><details class="bins-more" id="bins-more" hidden><summary>Weitere Termine</summary><ul id="bins"></ul></details></section>
 <section class="daycard theme-mint apo-card"><details class="apo"><summary><h2 id="apo-title"><span class="ico" aria-hidden="true">💊</span><span class="label">Notdienste</span></h2><span class="apo-sub">Arzt · Apotheke</span><span class="apo-chevron" aria-hidden="true">›</span></summary>
 <div class="call-row"><a class="call" href="tel:116117">📞 Ärztlicher Bereitschaftsdienst <b>116 117</b></a><a class="call urgent" href="tel:112">🚑 Notruf <b>112</b></a></div>
 <h3 class="apo-head">Apotheken-Notdienst</h3>
 <ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
 <small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a></small></details></section>
-
+</div>
+<p class="blatt-ende">Das war dein Blatt für heute.<br>Morgen gibt es ein neues.</p>
 </div><footer class="credits"><details class="credits-more"><summary id="credits-title">Quellen und Hinweise</summary>
 <ul>
 <li><b>Wetter:</b> <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, Darstellung angepasst.</li>
@@ -862,7 +876,7 @@ function markToday(){greet();const d=new Date(),tz="Europe/Berlin";const f=o=>ne
 // ---- Morgengruß: das Wichtigste des Tages in ein paar Sätzen ----
 const brief = { hello: "", warn: "", weather: "", appts: "", bins: "" };
 function renderBrief() {
-  const text = [brief.warn, brief.weather, brief.appts, brief.bins].filter(Boolean).join(" ");
+  const text = [brief.weather, brief.bins].filter(Boolean).join(" ");
   get("brief-text").replaceChildren(...(brief.hello ? [node("b", brief.hello), " "] : []), text);
   get("brief-text").hidden = !text && !brief.hello;
   get("brief").hidden = get("brief-text").hidden && get("brief-note").hidden;
@@ -1676,6 +1690,44 @@ async function refreshNrw() {
 try { paintNrw(JSON.parse(localStorage.getItem("nrwNews"))); } catch {}
 refreshNrw();
 document.addEventListener("visibilitychange", refreshNrw);
+
+// ---- Orientierung: Lesetexte kürzen, Auf-einen-Blick-Kacheln ----
+function kuerzen(card) {
+  const box = card.querySelector("#story, #nature-body"), btn = card.querySelector(".weiter");
+  if (!box || !btn) return;
+  card.classList.remove("offen");
+  const kids = [...box.children]; let seen = false, rest = 0;
+  for (const k of kids) { k.classList.toggle("rest", seen); if (seen) rest++; if (k.tagName === "P") seen = true; }
+  btn.hidden = rest === 0; btn.textContent = "Weiterlesen";
+}
+for (const card of document.querySelectorAll(".lesen-kurz")) {
+  const box = card.querySelector("#story, #nature-body");
+  card.querySelector(".weiter").addEventListener("click", () => {
+    const open = card.classList.toggle("offen");
+    card.querySelector(".weiter").textContent = open ? "Weniger anzeigen" : "Weiterlesen";
+    if (!open) card.scrollIntoView({ block: "start", behavior: "smooth" });
+  });
+  if (box) { new MutationObserver(() => kuerzen(card)).observe(box, { childList: true }); kuerzen(card); }
+}
+function glanceTile(target, label, big, sub) {
+  const a = document.createElement("a"); a.href = "#" + target;
+  a.append(node("small", label), node("b", big)); if (sub) a.append(node("span", sub));
+  a.addEventListener("click", e => { e.preventDefault(); document.getElementById(target)?.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  return a;
+}
+function updateGlance() {
+  const tiles = [];
+  const binDay = document.querySelector("#bins-next .big")?.textContent.trim();
+  if (binDay) tiles.push(glanceTile("bins-card", "🗑️ Müll", binDay, [...document.querySelectorAll("#bins-next .bin")].map(b => b.textContent.trim()).join(", ")));
+  const fuel = document.querySelector("#fuel:not([hidden]) #fuel-list li .when");
+  if (fuel) tiles.push(glanceTile("fuel", "⛽ Diesel", fuel.textContent.replace(/(\d),(\d\d)(\d)$/, "$1,$2$3") + " €", fuel.nextElementSibling?.firstChild?.textContent?.trim() || ""));
+  const appt = document.querySelector("#appointments li.appt");
+  if (appt) tiles.push(glanceTile("tag-card", "📅 Termin", appt.querySelector(".when")?.firstChild?.textContent.trim() || "heute", appt.children[1]?.firstChild?.textContent.trim() || ""));
+  const box = get("glance"); box.replaceChildren(...tiles); box.hidden = !tiles.length;
+}
+{ const obs = new MutationObserver(() => { clearTimeout(updateGlance.t); updateGlance.t = setTimeout(updateGlance, 150); });
+  for (const id of ["bins-next", "fuel", "appointments"]) { const el = get(id); if (el) obs.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"] }); }
+  updateGlance(); }
 function refreshFeeds() { showMoon(); showLotto(); showWarnings(); showPollen(); showPharmacies(); loadCalendar(); }
 refreshDay(true);
 refreshFeeds();
