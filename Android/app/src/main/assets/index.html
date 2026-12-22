@@ -566,13 +566,24 @@ aside.memorial .memorial-more ul{margin-top:6px}
 .weiter{display:block;width:100%;margin:14px 0 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--k,#5d6b2f) 8%,#fffdf8);color:var(--k,#5d6b2f);font:600 17px system-ui;cursor:pointer}
 .blatt-ende{text-align:center;margin:34px 0 8px;font:italic 18px/1.5 Georgia,serif;color:var(--muted)}
 .blatt-ende::before{content:"✂ · · · · · · · · · · · ·";display:block;letter-spacing:.2em;font-style:normal;color:#c9bca8;margin-bottom:10px}
+
+/* kompakter Kopf: Kalenderblatt quer */
+.kal-streifen{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:18px;align-items:center;text-align:left;padding:24px 22px 22px;margin-bottom:12px}
+.kal-streifen #today-heading{display:contents}
+.kal-streifen #today-heading .th-date{grid-column:1;grid-row:1 / span 3;font:700 clamp(76px,23vw,96px)/.9 var(--serif);margin:0;padding-right:16px;border-right:1px solid #fbf3e440}
+.kal-streifen h1.kicker#greeting{grid-column:2;grid-row:1;margin:0 0 4px;font:500 clamp(14px,3.9vw,16px)/1.25 var(--serif);color:#e9c9a3}
+.kal-streifen #today-heading .th-week{grid-column:2;grid-row:2;font:700 clamp(20px,5.8vw,25px)/1.15 var(--serif);letter-spacing:.06em}
+.kal-streifen #today-heading .th-year{grid-column:2;grid-row:3;font:500 clamp(17px,4.8vw,20px)/1.3 var(--serif)}
+.kal-ringe{gap:52%}
+.kopf-zeile{display:flex;flex-direction:column;align-items:center;row-gap:2px;margin:0 4px 12px;text-align:center}
+.kopf-zeile .nameday-badge,.kopf-zeile .platt-line{display:inline;margin:0!important}
 </style>
 
 </head>
 <body><main>
 
 
-<div class="kal-streifen"><span class="kal-ringe" aria-hidden="true"><i></i><i></i></span><h1 id="greeting" class="kicker">Annettes Abreiß-Kalender für:</h1><time id="today-heading"></time></div><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p><p class="platt-line" id="platt" hidden></p>
+<div class="kal-streifen"><span class="kal-ringe" aria-hidden="true"><i></i><i></i></span><h1 id="greeting" class="kicker">Annettes Abreiß-Kalender für:</h1><time id="today-heading"></time></div><div class="kopf-zeile"><p class="nameday-badge" id="nameday"><span aria-hidden="true">🌸</span> <span id="names"></span><a id="name-source">Zum Namenstagskalender</a></p><p class="platt-line" id="platt" hidden></p></div>
 <p class="bday-banner" id="bday-banner" hidden></p>
 <div class="brief" id="brief" hidden><p id="brief-text"></p><p class="brief-note" id="brief-note" hidden></p></div>
 <div id="reading">
