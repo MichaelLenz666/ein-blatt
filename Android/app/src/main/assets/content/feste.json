@@ -1,32 +1,72 @@
 {
  "2026-12-24": {
-  "title": "Heiligabend",
-  "facts": [
-   "Dass das Christkind die Geschenke bringt, geht auf Martin Luther zurück. Er schlug vor, den Nikolaus durch den „Heiligen Christ“ zu ersetzen. Im 17. und 18. Jahrhundert kam das Christkind auch in katholische Gegenden.",
-   "Ein Mainzer Schriftstück von 1527 nennt zum ersten Mal einen „weiennacht baum“. Kerzen daran beschreibt Goethe 1774 im „Werther“. In katholischen Gegenden wurde der Baum erst Ende des 19. Jahrhunderts üblich.",
-   "„Stille Nacht“ erklang zum ersten Mal am 24. Dezember 1818 in Oberndorf bei Salzburg. Den Text schrieb Joseph Mohr, die Melodie Franz Xaver Gruber. Mohr spielte dazu Gitarre."
+  "title": "Baum und Geschenke: älter oder jünger, als man denkt?",
+  "intro": "Tannenbaum und Bescherung gehören für uns fest zu Heiligabend. Manches davon reicht bis zu den Römern zurück, anderes ist erstaunlich jung.",
+  "sections": [
+   [
+    "Der Baum kam aus dem Theater",
+    "Im Mittelalter spielte man am 24. Dezember die Geschichte von Adam und Eva. Dafür brauchte man einen Baum, der im Winter noch grün war, und hängte Äpfel daran. Aus diesem Paradiesbaum wurde nach und nach der Christbaum. Zünfte stellten solche Bäumchen in ihre Häuser, 1527 taucht in Mainz zum ersten Mal ein „weiennacht baum“ auf."
+   ],
+   [
+    "Grün im Winter, schon bei den Römern",
+    "Die Römer schmückten ihre Häuser zum Jahreswechsel mit Lorbeerzweigen, und im Norden hängte man Tannenzweige gegen böse Geister auf. Viele Autoren sehen darin den Ursprung des Weihnachtsbaums, belegt ist diese Linie aber nicht."
+   ],
+   [
+    "Kerzen und Lametta",
+    "Kerzen am Baum beschreibt Goethe 1774 im „Werther“, Lametta kam 1878 aus Nürnberg. Zuerst hatten nur wohlhabende Bürgerfamilien in den Städten einen Baum. In katholischen Gegenden wurde er erst gegen Ende des 19. Jahrhunderts üblich."
+   ],
+   [
+    "Geschenke wie bei den Saturnalien",
+    "Bei den Römern beschenkte man sich zu den Saturnalien Mitte Dezember. Sklaven wurden dann wie Gleichgestellte behandelt. Ob unsere Weihnachtsgeschenke darauf zurückgehen, halten Historiker für Spekulation. Sicher ist: Lange brachte bei uns der Nikolaus die Gaben. Martin Luther wollte ihn durch den „Heiligen Christ“ ersetzen, daraus wurde das Christkind, das am Abend des 24. beschert."
+   ]
+  ],
+  "myth": [
+   "Hat Coca-Cola den Weihnachtsmann rot gemacht?",
+   "Nein. Der Zeichner Thomas Nast malte ihn schon im 19. Jahrhundert rot und weiß, und 1923 warb eine Getränkefirma mit ihm. Die Coca-Cola-Werbung ab 1931 hat dieses Bild nur weltberühmt gemacht."
   ],
   "src": [
-   [
-    "Weihnachten",
-    "https://de.wikipedia.org/wiki/Weihnachten"
-   ],
    [
     "Weihnachtsbaum",
     "https://de.wikipedia.org/wiki/Weihnachtsbaum"
    ],
    [
-    "Stille Nacht",
-    "https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht"
+    "Saturnalien",
+    "https://de.wikipedia.org/wiki/Saturnalien"
+   ],
+   [
+    "Weihnachten",
+    "https://de.wikipedia.org/wiki/Weihnachten"
+   ],
+   [
+    "Weihnachtsmann",
+    "https://de.wikipedia.org/wiki/Weihnachtsmann"
    ]
   ]
  },
  "2026-12-25": {
-  "title": "Erster Weihnachtstag",
-  "facts": [
-   "Der 25. Dezember als Geburtstag Jesu steht zum ersten Mal in einem römischen Kalender von 354. Er stützt sich auf Angaben aus dem Jahr 336.",
-   "Das Wort „Weihnachten“ kommt von „ze wîhen nahten“, in den geweihten Nächten. Aufgeschrieben wurde es zum ersten Mal um 1170.",
-   "Lametta wurde 1878 in Nürnberg erfunden."
+  "title": "Warum ausgerechnet der 25. Dezember?",
+  "intro": "An welchem Tag Jesus geboren wurde, weiß niemand. Wie kam es also zum 25. Dezember?",
+  "sections": [
+   [
+    "Der erste Beleg",
+    "Der 25. Dezember als Geburtstag Jesu steht zum ersten Mal in einem römischen Kalender von 354. Er stützt sich auf Angaben aus dem Jahr 336."
+   ],
+   [
+    "Der Geburtstag der Sonne",
+    "Am 25. Dezember 274 weihte Kaiser Aurelian in Rom einen Tempel für den Sonnengott Sol. Im selben Kalender von 354 steht auch der „Geburtstag der Sonne“ an diesem Tag, kurz nach der Wintersonnenwende, wenn das Licht wieder zunimmt."
+   ],
+   [
+    "Hat die Kirche das Sonnenfest übernommen?",
+    "Das war lange die gängige Erklärung, aufgebracht im 19. Jahrhundert. In den letzten Jahrzehnten haben Forscher aber erhebliche Zweifel daran geäußert. Bis heute ist offen, welches der beiden Feste zuerst auf dem 25. Dezember lag."
+   ],
+   [
+    "Das Wort „Weihnachten“",
+    "Es kommt von „ze wîhen nahten“, in den geweihten Nächten. Aufgeschrieben wurde es zum ersten Mal um 1170."
+   ]
+  ],
+  "myth": [
+   "Ist Weihnachten ein umgetauftes germanisches Julfest?",
+   "Eher nicht. Über das heidnische Julfest weiß man sehr wenig, nicht einmal sein Datum ist sicher. Weihnachten am 25. Dezember gab es in Rom schon im frühen 4. Jahrhundert, also wurde eher Jul später auf Weihnachten verschoben. In der NS-Zeit sollte Weihnachten durch ein „Julfest“ ersetzt werden, der Christbaum hieß dann „Jultanne“."
   ],
   "src": [
    [
@@ -34,35 +74,71 @@
     "https://de.wikipedia.org/wiki/Weihnachten"
    ],
    [
-    "Weihnachtsbaum",
-    "https://de.wikipedia.org/wiki/Weihnachtsbaum"
+    "Sol Invictus",
+    "https://de.wikipedia.org/wiki/Sol_Invictus"
+   ],
+   [
+    "Julfest",
+    "https://de.wikipedia.org/wiki/Julfest"
    ]
   ]
  },
  "2026-12-26": {
-  "title": "Stephanstag",
-  "facts": [
-   "Der zweite Weihnachtstag ist der Gedenktag des heiligen Stephanus. Er war Diakon der ersten Christengemeinde in Jerusalem.",
-   "Die Apostelgeschichte erzählt, wie er gesteinigt wurde. Darum gilt er als erster Märtyrer des Christentums.",
-   "Stephanus ist Schutzpatron der Kutscher, Maurer und Pferdeknechte. Das geht vielleicht auf Bräuche aus vorchristlicher Zeit zurück."
+  "title": "Die Rauhnächte beginnen",
+  "intro": "Die Tage zwischen Weihnachten und Dreikönige galten früher als unheimliche Zeit. Bis heute heißen sie „zwischen den Jahren“.",
+  "sections": [
+   [
+    "Zwölf Nächte außerhalb der Zeit",
+    "Meist zählt man die zwölf Nächte vom 25. Dezember bis zum 6. Januar. Vermutlich stammt die Idee aus einem alten Mondkalender: Zwölf Mondmonate haben nur 354 Tage. Die fehlenden elf Tage, also zwölf Nächte, galten als „tote Tage“ außerhalb des Kalenders."
+   ],
+   [
+    "Rauch oder Fell?",
+    "Woher der Name kommt, ist umstritten. Entweder von „rûch“, haarig, wegen der Gestalten in Fell, die umgehen sollten. Oder vom Räuchern der Häuser und Ställe, das schon 1534 beschrieben wird, gegen „alle Teufel, Gespenster und Zauberei“."
+   ],
+   [
+    "Keine Wäsche auf die Leine",
+    "Weiße Wäsche hängte man nicht auf, denn die Wilde Jagd könnte sie mitnehmen oder sie würde zum Leichentuch. Manche halten sich bis heute daran und waschen zwischen den Jahren nicht."
+   ],
+   [
+    "Und der Stephanstag?",
+    "Der 26. Dezember ist der Gedenktag des heiligen Stephanus, Diakon in Jerusalem und erster Märtyrer des Christentums. Er ist Schutzpatron der Pferdeknechte und Kutscher, was vielleicht auf vorchristliche Bräuche zurückgeht."
+   ]
   ],
   "src": [
    [
-    "Stephanus",
-    "https://de.wikipedia.org/wiki/Stephanus"
+    "Rauhnacht",
+    "https://de.wikipedia.org/wiki/Rauhnacht"
    ],
    [
-    "Weihnachten",
-    "https://de.wikipedia.org/wiki/Weihnachten"
+    "Stephanus",
+    "https://de.wikipedia.org/wiki/Stephanus"
    ]
   ]
  },
  "2026-12-31": {
-  "title": "Silvester",
-  "facts": [
-   "Feuer zum Jahreswechsel gab es schon bei den Germanen. Laute Bräuche wie der Rummelpott sollten nach altem Glauben die Geister vertreiben.",
-   "Bleigießen kannten schon die alten Römer. Seit April 2018 dürfen Sets mit Blei nicht mehr verkauft werden, deshalb gießt man heute Zinn oder Wachs.",
-   "„Dinner for One“ lief im deutschen Fernsehen zuerst 1961. Seit Silvester 1972 kommt der Sketch zu jedem Jahreswechsel. 1988 nannte ihn das Guinness-Buch die am häufigsten wiederholte Fernsehsendung der Welt."
+  "title": "Lärm, Blei und Glücksbringer",
+  "intro": "Kaum ein Abend hat so viele Bräuche wie Silvester. Die meisten sollen Böses vertreiben oder Glück bringen.",
+  "sections": [
+   [
+    "Feuer und Lärm",
+    "Feuer zum Jahreswechsel gab es schon bei den Germanen. Laute Bräuche wie der Rummelpott sollten nach altem Glauben die Geister vertreiben. Heute knallt es teuer: 2023 gaben die Deutschen rund 180 Millionen Euro für Silvesterfeuerwerk aus."
+   ],
+   [
+    "In die Zukunft gießen",
+    "Das Bleigießen kannten schon die alten Römer, als Wahrsagen mit Blei. Seit April 2018 dürfen Sets mit Blei nicht mehr verkauft werden, deshalb gießt man heute Zinn oder Wachs."
+   ],
+   [
+    "Warum gerade diese Glücksbringer?",
+    "Der Schornsteinfeger hielt den Kamin frei, damit geheizt und gekocht werden konnte und kein Feuer ausbrach. Das Schwein stand für Wohlstand. Das Hufeisen schützte das wertvolle Pferd. Und das vierblättrige Kleeblatt soll Eva als Andenken aus dem Paradies mitgenommen haben."
+   ],
+   [
+    "„Dinner for One“",
+    "Der Sketch lief im deutschen Fernsehen zuerst 1961. Seit Silvester 1972 kommt er zu jedem Jahreswechsel. 1988 nannte ihn das Guinness-Buch die am häufigsten wiederholte Fernsehsendung der Welt."
+   ]
+  ],
+  "myth": [
+   "Kommt „Guten Rutsch“ vom jüdischen Neujahr?",
+   "Vielleicht. Eine Erklärung sieht darin das hebräische „Rosch ha-Schana“, über die Gaunersprache ins Deutsche gekommen. Die andere sagt: „Rutsch“ hieß früher Reise, also „gute Reise ins neue Jahr“. Belegt ist der Gruß erst um 1900, verbreitet durch Ansichtskarten. Geklärt ist es bis heute nicht."
   ],
   "src": [
    [
@@ -74,36 +150,84 @@
     "https://de.wikipedia.org/wiki/Bleigie%C3%9Fen"
    ],
    [
+    "Glücksbringer",
+    "https://de.wikipedia.org/wiki/Gl%C3%BCcksbringer"
+   ],
+   [
     "Dinner for One",
     "https://de.wikipedia.org/wiki/Dinner_for_One"
+   ],
+   [
+    "Guten Rutsch",
+    "https://de.wikipedia.org/wiki/Guten_Rutsch"
    ]
   ]
  },
  "2027-01-01": {
-  "title": "Neujahr",
-  "facts": [
-   "Im Jahr 153 vor Christus verlegten die Römer den Beginn des Amtsjahres vom 1. März auf den 1. Januar. Mit Caesars Kalenderreform begann dann auch das Kalenderjahr am 1. Januar.",
-   "Im Mittelalter war das nicht überall so. In Deutschland begann das Jahr bis ins 16. Jahrhundert oft schon am 25. Dezember, in weiten Teilen Europas am 6. Januar.",
-   "Erst 1691 legte Papst Innozenz XII. den 1. Januar als Neujahrstag fest."
+  "title": "Warum beginnt das Jahr im Januar?",
+  "intro": "Dass das neue Jahr am 1. Januar beginnt, war lange nicht selbstverständlich. Ein Rest davon steckt bis heute im Namen „Dezember“.",
+  "sections": [
+   [
+    "Die Römer verlegten das Jahr",
+    "Im Jahr 153 vor Christus verlegten die Römer den Beginn des Amtsjahres vom 1. März auf den 1. Januar. Mit Caesars Kalenderreform begann dann auch das Kalenderjahr am 1. Januar."
+   ],
+   [
+    "Der zehnte Monat ist der zwölfte",
+    "Dezember kommt von lateinisch „decem“, zehn. Im alten römischen Kalender war er der zehnte Monat. Seit der Jahresbeginn zwei Monate früher liegt, stimmen Name und Zahl nicht mehr. Genauso bei September (sieben), Oktober (acht) und November (neun)."
+   ],
+   [
+    "Mal Weihnachten, mal Dreikönige",
+    "Im Mittelalter begann das Jahr nicht überall gleich. In Deutschland oft schon am 25. Dezember, bis ins 13. Jahrhundert auch am 25. März, in weiten Teilen Europas am 6. Januar."
+   ],
+   [
+    "Erst seit 1691 fest",
+    "Endgültig auf den 1. Januar legte Papst Innozenz XII. den Neujahrstag erst im Jahr 1691."
+   ]
   ],
   "src": [
    [
     "Neujahr",
     "https://de.wikipedia.org/wiki/Neujahr"
+   ],
+   [
+    "Dezember",
+    "https://de.wikipedia.org/wiki/Dezember"
    ]
   ]
  },
  "2027-01-06": {
-  "title": "Heilige Drei Könige",
-  "facts": [
-   "In der Bibel sind es weder Könige noch Heilige. Matthäus spricht von Sterndeutern aus dem Osten und nennt keine Zahl.",
-   "Auf drei kam man wegen der drei Geschenke: Gold, Weihrauch und Myrrhe. Die Namen Caspar, Melchior und Balthasar tauchen erst im 6. Jahrhundert auf.",
-   "Am 23. Juli 1164 brachte der Kölner Erzbischof Rainald von Dassel ihre Gebeine nach Köln."
+  "title": "Drei Könige, die keine waren",
+  "intro": "Drei Könige mit Krone und Namen: Davon steht nichts in der Bibel. Und mit dem heutigen Tag enden die Rauhnächte.",
+  "sections": [
+   [
+    "Was in der Bibel steht",
+    "Matthäus erzählt von Sterndeutern aus dem Osten. Im griechischen Text heißen sie „magoi“, Magier. Sie sind weder Könige noch Heilige, und eine Zahl nennt er nicht."
+   ],
+   [
+    "Wie sie zu dritt wurden",
+    "Die Dreizahl kommt von den drei Geschenken: Gold, Weihrauch und Myrrhe. Krone und Königstitel sind spätere Legende. Die Namen Caspar, Melchior und Balthasar tauchen erst im 6. Jahrhundert auf."
+   ],
+   [
+    "Ihr Weg nach Köln",
+    "Am 23. Juli 1164 brachte der Kölner Erzbischof Rainald von Dassel ihre Gebeine nach Köln."
+   ],
+   [
+    "Das Ende der Rauhnächte",
+    "Mit der Nacht zum 6. Januar enden die Rauhnächte, danach ruht nach altem Glauben die Wilde Jagd. Bis 1691 begann in weiten Teilen Europas an diesem Tag sogar das neue Jahr, man nannte ihn „Hochneujahr“."
+   ]
   ],
   "src": [
    [
     "Heilige Drei Könige",
     "https://de.wikipedia.org/wiki/Heilige_Drei_K%C3%B6nige"
+   ],
+   [
+    "Rauhnacht",
+    "https://de.wikipedia.org/wiki/Rauhnacht"
+   ],
+   [
+    "Neujahr",
+    "https://de.wikipedia.org/wiki/Neujahr"
    ]
   ]
  }
