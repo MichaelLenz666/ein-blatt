@@ -581,6 +581,9 @@ aside.memorial .memorial-more ul{margin-top:6px}
 .brief{margin:4px 4px 14px!important}
 .bday-banner{margin:0 4px 10px!important}
 .kopf-zeile{margin:0 4px 16px}
+
+#sky{margin:0 0 14px;padding:12px 14px;border-radius:14px;border:1px solid #e9c97a80;background:#ffffff12;color:#f5e7c4;font:400 16px/1.45 system-ui}
+#sky b{color:#ffe7a8}
 </style>
 
 </head>
@@ -595,7 +598,7 @@ aside.memorial .memorial-more ul{margin-top:6px}
 <div class="kap kap-heute" style="--k:#1f4b6e"><h2 class="kapitel"><span>Heute</span></h2>
 <section class="daycard weather" aria-labelledby="weather-title">
 <div class="weather-body weather-head"><h2 id="weather-title">Ochtrup</h2>
-<div id="warnings" aria-live="polite"></div>
+<div id="warnings" aria-live="polite"></div><p id="sky" hidden></p>
 <div id="forecast" aria-live="polite"></div></div>
 <div class="camera-stage"><a id="cam-layer" hidden></a>
 <div class="cam-head"><label>Ansicht <select id="scene"><option value="burg">Burg Bentheim · Beispiel</option><option value="plain">Ohne Bild</option></select></label></div>
@@ -605,7 +608,6 @@ aside.memorial .memorial-more ul{margin-top:6px}
 <dl id="sun"></dl>
 <p id="pollen" hidden></p>
 <p id="moon"></p>
-<p id="sky" hidden></p>
 <details class="weather-disclosure" id="history" hidden><summary><span aria-hidden="true">🕰️</span> Wie war das Wetter heute vor vielen Jahren?</summary><p id="past"></p><a id="weather-source">DWD-Tageswerte</a></details>
 </div>
 </section>
