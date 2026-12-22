@@ -40,10 +40,11 @@
   "content/25.html": "44d19e9c92e6e516923147dc2e606c7d40c6cac7ed09faa80bdbb5cf365a2f8f",
   "content/26.html": "8b370cae18b24f7fcb73c745ed0319200f7f6e3c3b2f3279e17fb851b16a9e35",
   "content/gruesse.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "content/himmel.json": "ebe0613cbcaecbd6864480471eba12b8f46973b2d40773089b57879797d4d47d",
   "content/natur.json": "886ada66d516894464decc5635d9433961b7b64be916c657efc585f8a86ad2f1",
   "content/platt.json": "a67c807457b392e59b16f0da9ad5de0b8f490d79627279fd2fce52093818adf1",
   "content/wetter.json": "194c2c2ec1a1364edd297cffd5ab7a8d0cfa08d10f50c089e0a040a2df663c0e",
-  "index.html": "00c8ee641bec3422248a5e9f8cec21a405de92e2a3f46a2f2b27a5441b1f0194",
+  "index.html": "7ae45ab8a154ae1a62c41a80c555133fa0086d3573ff6f5dca8df6a6fcfcd014",
   "natur/amsel.jpg": "d41bc7f8ed787ea6a2d3f63483dc6eca21a103fed8672f9aeeacff7f6dc45b1d",
   "natur/blaumeise.jpg": "8663331a6a1109e67e500a32fb01adb2ddc611066f61dc95df4bf014e679c5ba",
   "natur/buchfink.jpg": "2bcc25497e3a3385b80d266d550fe1cc7e2c134ef4306a2815c6985f9c853c10",
@@ -78,9 +79,9 @@
   "natur/winterling.jpg": "a322f3b115af1410e7e5a00d4d88b6619f5fa23362c3a82fa8823584ae279d92",
   "natur/zaubernuss.jpg": "c5226aa92d472aaac31a2082f54583b233312bfa78718bcb5875d4f83aa053e0",
   "natur/zaunkoenig.jpg": "2a86f28bb388883114fba8a201eedaa6e770db2311e8c2328b73cb544c82c19c",
-  "quellen.json": "c65d518adcf699b9f927aa28c8bbdcdecdbf748a76d10f4ddc59cd59488776f8",
+  "quellen.json": "553567593e15c7f612655baf507728c61fdeb3b71b941bdb1738048ceddaa486",
   "webcams.js": "82dc9b2a8025c075295121ce01a9d0ec5e8324039a27aa4f52503a0a06574b7c"
  },
  "minApp": 9,
- "version": 24
+ "version": 25
 }
