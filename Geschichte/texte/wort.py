@@ -49,3 +49,5 @@ W['2027-01-12']=('Wahn war einmal Hoffnung',
 W['2027-01-13']=('König, in Finnland eingefroren',
 '''<p>Der Kaiser kommt von Caesar, der König aus der Familie. Zugrunde liegt germanisch <i>*kunja-</i>, „Geschlecht“, verwandt mit <i>genus</i>. Der König ist der Mann aus vornehmem Geschlecht. Altnordisch heißt er <i>konungr</i>, und <i>konr</i> ist der Edelgeborene.</p>
 <p>Die älteste Form bewahrt eine Sprache, die gar nicht germanisch ist. Die Finnen liehen sich das Wort so früh, dass es bei ihnen noch heute <i>kuningas</i> heißt, mit der alten Endung. Erschlossen ist germanisch <i>*kuningaz</i>.</p>''',P('König'))
+from wort2027 import JAHR
+for _tag,_titel,_text,_wort in JAHR:W[_tag]=(_titel,_text,P(_wort))
