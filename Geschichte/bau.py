@@ -6,6 +6,7 @@ G = Path(__file__).resolve().parent
 sys.path.insert(0, str(G / 'texte')); sys.dont_write_bytecode = True
 T = {}
 for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.import_module(Path(f).stem).T)
+from wort import W
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
 TAGE = 'Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag'.split()
 MONATE = 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember'.split()
@@ -27,9 +28,10 @@ def tag(d, t):
     o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
     f, a, e, b = t['nuss']
     o += f'<section><em>Kleine Nuss</em><div class="q"><p>{f}</p><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}</details></div></section>'
+    if d in W: o += f'<section class="wort"><em>Wortgeschichte</em><h2>{W[d][0]}</h2>{W[d][1]}</section>'
     if t['fund']: o += f'<section><em>Fundstück</em><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}</section>'
     o += f'<section><em>Kaum zu glauben</em><h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}</section>'
-    return o + f'<section><details style="margin:0"><summary>Quellen für die kurzen Teile</summary>{ul(t["q"])}</details></section></article>\n'
+    return o + f'<section><details style="margin:0"><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []))}</details></section></article>\n'
 seite = f'''<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Geschichtskalender</title><link rel="stylesheet" href="stil.css"></head><body>
 <div class="wahl"><button aria-label="Tag zurück">‹</button><select aria-label="Tag wählen"></select><button aria-label="Tag vor">›</button></div>

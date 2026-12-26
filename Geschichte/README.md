@@ -1,8 +1,8 @@
 # Geschichtskalender
 
-Tägliches Kalenderblatt mit Geschichte: „Heute vor …“, Hauptblatt, Kleine Nuss, Fundstück und „Kaum zu glauben“.
+Tägliches Kalenderblatt mit Geschichte: „Heute vor …“, Hauptblatt, Kleine Nuss, Wortgeschichte, Fundstück und „Kaum zu glauben“.
 
-- `texte/`: Inhalte (`woche*.py`) und Bildnachweise (`bilder.json`)
+- `texte/`: Inhalte (`woche*.py`, Wortgeschichten in `wort.py`) und Bildnachweise (`bilder.json`)
 - `assets/`: fertige Seite, wird von `bau.py` erzeugt und in die App gepackt
 - `veroeffentlichen.py --key …`: baut, kopiert nach `docs/geschichte/` und signiert. Danach auf `main` pushen, die App lädt die neue Fassung beim Öffnen.
 - `build-apk.sh`: nur nötig, wenn sich `Android/` ändert
