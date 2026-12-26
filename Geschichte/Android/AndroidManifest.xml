@@ -1,0 +1,8 @@
+<manifest package="de.muensterland.geschichtskalender" xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:label="Geschichtskalender" android:icon="@mipmap/ic_launcher" android:theme="@style/Kalender" android:allowBackup="false" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
+        <activity android:name=".ReaderActivity" android:exported="true" android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+    </application>
+</manifest>

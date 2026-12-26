@@ -34,9 +34,12 @@ old_files = json.loads((docs / "manifest.json").read_text(encoding="utf-8"))["fi
 version = previous if old_files == files else previous + 1
 manifest = json.dumps({"version": version, "minApp": args.min_app, "files": files}, ensure_ascii=True, sort_keys=True, indent=1) + "\n"
 
-if docs.exists():
-    shutil.rmtree(docs)
-docs.mkdir()
+# docs/geschichte/ gehört zum Geschichtskalender (siehe Geschichte/) und bleibt unangetastet.
+docs.mkdir(exist_ok=True)
+for entry in docs.iterdir():
+    if entry.name == "geschichte":
+        continue
+    shutil.rmtree(entry) if entry.is_dir() else entry.unlink()
 for rel in files:
     target = docs / rel
     target.parent.mkdir(parents=True, exist_ok=True)

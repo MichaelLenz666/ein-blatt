@@ -1,0 +1,71 @@
+@font-face{font-family:"Alegreya";font-weight:700;font-display:swap;src:url(schrift/alegreya-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Alegreya";font-weight:700;font-display:swap;src:url(schrift/alegreya-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Alegreya";font-weight:800;font-display:swap;src:url(schrift/alegreya-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Alegreya";font-weight:800;font-display:swap;src:url(schrift/alegreya-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(schrift/alegreya-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(schrift/alegreya-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(schrift/alegreya-sans-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(schrift/alegreya-sans-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(schrift/alegreya-sans-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(schrift/alegreya-sans-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+:root{color-scheme:light;--bg:#dfe5e1;--leaf:#fff;--ink:#17211f;--soft:#52605c;--line:#d3dbd7;--head:#1d4a4c;--red:#b3261e;--tint:#eef3f0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#12201f;--leaf:#1b2c2b;--ink:#ecf1ee;--soft:#a9b8b3;--line:#34494a;--head:#0c3335;--red:#ff8a7d;--tint:#243938}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip;padding:0 16px 56px}
+nav{max-width:760px;margin:auto;display:flex;gap:20px;overflow-x:auto;padding:10px 0}
+nav a{flex:none;color:var(--ink);padding:10px 0;font-weight:500}
+html{scroll-padding-top:12px}
+article{max-width:760px;margin:0 auto 36px;background:var(--leaf);border-radius:4px;overflow:hidden;box-shadow:0 2px 14px #0002}
+header{background:var(--head);color:#fff;padding:18px 28px;display:flex;gap:20px;align-items:center}
+header b{font:800 68px/1 Alegreya,Georgia,serif}
+header p{margin:0;line-height:1.35}header span{opacity:.85;font-size:16px}
+.in{padding:26px 28px 28px}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5.6vw,42px);font-weight:800}
+h3{font-size:22px;margin:28px 0 8px}
+p{margin:12px 0;max-width:66ch}
+.lead{font-size:20px}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.row p{margin:4px 0 0}
+.book{height:92px;border-radius:2px 5px 5px 2px;color:#fff;font:700 19px/1 Alegreya,Georgia,serif;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px;box-shadow:inset 8px 0 0 #0003}
+.row strong{font-size:19px}
+small{font-size:15px;color:var(--soft);display:block}
+table{border-collapse:collapse;width:100%;margin:18px 0 8px;font-size:17px;line-height:1.35}
+th,td{text-align:left;vertical-align:top;padding:11px 12px 11px 0;border-top:1px solid var(--line)}
+thead th{border:0;font-size:16px;color:var(--soft)}tbody th{font-weight:700;width:29%}
+.no{color:var(--red);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.two div{background:var(--tint);padding:14px 18px 16px;border-radius:4px}.two h3{margin:0 0 6px;font-size:20px}.two p{margin:0 0 8px}
+.q{border-top:2px solid var(--red);margin-top:26px;padding-top:14px;font:700 21px/1.35 Alegreya,Georgia,serif}
+em{font-style:normal;font-weight:700;display:block;font-size:16px}svg{display:block;width:100%;height:auto;margin:20px 0 6px}ol.a{margin:14px 0;padding:0;list-style:none}ol.a li{padding:10px 0;border-top:1px solid var(--line)}.q>p{margin:0}.q details{margin:4px 0 0;font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;color:var(--ink)}.q details p{margin:0 0 6px}
+ol.t{list-style:none;margin:18px 0;padding:0}
+ol.t li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+ol.t b{color:var(--red)}
+.bar{display:flex;height:46px;margin:14px 0 6px;border-radius:3px;overflow:hidden;color:#fff;font-weight:700;font-size:16px;line-height:46px}
+.bar i{font-style:normal;padding-left:12px;white-space:nowrap}
+details{margin-top:22px;font-size:16px;line-height:1.45;color:var(--soft)}
+summary{cursor:pointer;padding:10px 0;font-weight:700;color:var(--ink)}
+details li{margin:7px 0;overflow-wrap:anywhere}details ul{padding-left:20px;margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:560px){body{font-size:17px}.in{padding:22px 18px}header{padding:14px 18px}header b{font-size:54px}.two{grid-template-columns:1fr}.row{grid-template-columns:58px minmax(0,1fr);gap:14px}.book{height:78px;font-size:17px}table{font-size:15px}th,td{padding-right:8px;hyphens:auto}ol.t li{grid-template-columns:68px minmax(0,1fr)}.bar{font-size:14px}}
+
+header.top{display:grid;grid-template-columns:auto minmax(0,1fr);padding:24px 28px}header.top b{font-size:104px}header.top h1{font-size:clamp(30px,5.6vw,40px);margin-bottom:6px}
+.day{background:var(--head);color:#fff;padding:0 28px 26px}.day p{margin:0 0 16px;font-size:20px}
+.wx{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wx div{background:#ffffff1c;border-radius:4px;padding:12px 16px}.wx strong{display:block;font:800 34px/1.1 Alegreya,Georgia,serif}.wx span{font-size:16px}
+.warn{background:#ffe3a3;padding:16px 28px}.warn p{margin:2px 0 0}
+section{padding:26px 28px;border-top:10px solid var(--bg)}section>em{color:var(--red);margin-bottom:6px;font-size:17px}
+h4{font:700 20px/1.1 Alegreya,Georgia,serif;margin:0 0 6px}.two h4{margin:0 0 6px}
+blockquote{margin:16px 0;padding:18px 20px;background:var(--tint);font:700 22px/1.4 Alegreya,Georgia,serif}
+.demo{max-width:760px;margin:14px auto;font-size:16px}
+section .q{border:0;margin:0;padding:0}#haupt .q{border-top:2px solid var(--red);margin-top:20px;padding-top:14px}
+@media(max-width:560px){header.top,.day,.warn,section{padding-left:18px;padding-right:18px}header.top b{font-size:76px}.wx strong{font-size:27px}}
+
+[hidden]{display:none!important}
+figure{margin:18px 0}figure img{display:block;width:100%;height:auto;border-radius:3px}figure.hoch img{max-height:520px;width:auto;max-width:100%}
+figcaption{font-size:16px;line-height:1.35;margin-top:8px}figcaption small{font-size:14px;margin-top:2px;overflow-wrap:anywhere}
+.row .yr{color:var(--red)}.row{grid-template-columns:86px minmax(0,1fr)}
+.wahl{position:sticky;top:0;z-index:2;max-width:760px;margin:0 auto 14px;display:grid;grid-template-columns:48px 1fr 48px;gap:8px;padding:10px 0;background:var(--bg)}
+.wahl button,.wahl select{font:500 17px "Alegreya Sans",system-ui,sans-serif;min-height:48px;border:1px solid var(--line);border-radius:4px;background:var(--leaf);color:var(--ink);padding:0 12px;width:100%}
+.wahl button{font-size:24px;padding:0;cursor:pointer}.wahl button:disabled{opacity:.35;cursor:default}
+body{padding-top:10px}.hinweis{max-width:760px;margin:0 auto 10px;font-size:16px}
+@media(max-width:560px){.row{grid-template-columns:70px minmax(0,1fr)}}

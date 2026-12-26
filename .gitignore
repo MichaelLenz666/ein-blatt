@@ -6,3 +6,4 @@ Android/app/src/main/assets/privat.js
 *.apk
 Auslieferung/
 __pycache__/
+Geschichte/assets/privat.js

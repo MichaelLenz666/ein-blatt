@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="petrol">#1D4A4C</color>
+    <style name="Kalender" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">#DFE5E1</item><item name="android:statusBarColor">#DFE5E1</item><item name="android:navigationBarColor">#DFE5E1</item><item name="android:windowLightStatusBar">true</item><item name="android:colorAccent">#1D4A4C</item></style>
+</resources>

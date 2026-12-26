@@ -1,0 +1,40 @@
+"""Baut assets/index.html aus texte/woche*.py. Aufruf: python3 Geschichte/bau.py"""
+import datetime, glob, html, importlib, json, re, sys
+from pathlib import Path
+from PIL import Image
+G = Path(__file__).resolve().parent
+sys.path.insert(0, str(G / 'texte')); sys.dont_write_bytecode = True
+T = {}
+for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.import_module(Path(f).stem).T)
+B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
+TAGE = 'Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag'.split()
+MONATE = 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember'.split()
+def fig(i):
+    b = B[i]; w, h = Image.open(G / f'assets/bilder/{i}.jpg').size
+    lu = (b['lizenz_url'] or '').replace('http://', 'https://')
+    if lu.startswith('//'): lu = 'https:' + lu
+    li = f'<a href="{html.escape(lu)}">{b["lizenz"]}</a>' if lu and b['lizenz'] != 'gemeinfrei' else b['lizenz']
+    u = b['unterschrift']
+    return f'<figure{" class=hoch" if h > w * 1.05 else ""}><img loading="lazy" src="bilder/{i}.jpg" width="{w}" height="{h}" alt="{html.escape(u)}"><figcaption>{u}<small>Bild: {html.escape(b["urheber"])}, {li}, <a href="{html.escape(b["quelle"])}">Wikimedia Commons</a></small></figcaption></figure>'
+im = lambda s: re.sub(r'@([\w-]+)@', lambda m: fig(m[1]), s)
+ul = lambda q: '<ul>' + ''.join(f'<li>{x}</li>' for x in q) + '</ul>'
+def tag(d, t):
+    D = datetime.date.fromisoformat(d)
+    o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p><div class="wx" hidden></div></div><section><em>Heute vor …</em>'
+    for j, ti, tx, b in t['heute']:
+        o += f'<div class="row"><strong class="yr">{D.year-j} Jahren</strong><div><strong>{ti}</strong><p>{j}: {tx}</p>{fig(b) if b else ""}</div></div>'
+    r, h, tx, q = t['haupt']
+    o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
+    f, a, e, b = t['nuss']
+    o += f'<section><em>Kleine Nuss</em><div class="q"><p>{f}</p><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}</details></div></section>'
+    if t['fund']: o += f'<section><em>Fundstück</em><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}</section>'
+    o += f'<section><em>Kaum zu glauben</em><h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}</section>'
+    return o + f'<section><details style="margin:0"><summary>Quellen für die kurzen Teile</summary>{ul(t["q"])}</details></section></article>\n'
+seite = f'''<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Geschichtskalender</title><link rel="stylesheet" href="stil.css"></head><body>
+<div class="wahl"><button aria-label="Tag zurück">‹</button><select aria-label="Tag wählen"></select><button aria-label="Tag vor">›</button></div>
+<p class="hinweis" hidden>Für heute gibt es noch kein Blatt. Das hier ist das letzte.</p>
+{''.join(tag(d, t) for d, t in sorted(T.items()))}<script src="privat.js"></script><script src="lesen.js"></script></body></html>
+'''
+(G / 'assets/index.html').write_text(seite)
+print(len(T), 'Tage,', len(re.findall('<figure', seite)), 'Bilder')
