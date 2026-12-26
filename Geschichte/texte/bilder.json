@@ -680,5 +680,49 @@
   "lizenz_url": "",
   "quelle": "https://commons.wikimedia.org/wiki/File:Anton_von_werner_selbstbildnis_1885.jpg",
   "pruefen": false
+ },
+ {
+  "id": "J0119h",
+  "tag": "01-19",
+  "rubrik": "H",
+  "unterschrift": "Ein Tödde aus Bronze in Mettingen",
+  "urheber": "J.-H. Janßen",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Mettingen_Tueoettenfigur.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0119f",
+  "tag": "01-19",
+  "rubrik": "F",
+  "unterschrift": "Die entschlüsselte Depesche",
+  "urheber": "National Archives",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Zimmermann-telegramm-offen.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0120h",
+  "tag": "01-20",
+  "rubrik": "H",
+  "unterschrift": "Der Studentenkarzer in Heidelberg",
+  "urheber": "Stefan Kühn",
+  "lizenz": "CC BY 3.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by/3.0/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Uni-Heidelberg_Studentenkarzer.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0120k",
+  "tag": "01-20",
+  "rubrik": "K",
+  "unterschrift": "Grenzstein von Neutral-Moresnet",
+  "urheber": "ArthurMcGill",
+  "lizenz": "CC BY 3.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by/3.0/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Grenzstein_Neutral_Moresnet_Nr._60_%281%29.jpg",
+  "pruefen": false
  }
 ]
