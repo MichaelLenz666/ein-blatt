@@ -1,4 +1,4 @@
-"""Baut assets/index.html aus texte/woche*.py. Aufruf: python3 Geschichte/bau.py"""
+"""Baut assets/index.html aus texte/woche*.py und texte/jahr/*.txt. Aufruf: python3 Geschichte/bau.py"""
 import datetime, glob, html, importlib, json, re, sys
 from pathlib import Path
 from PIL import Image
@@ -6,6 +6,8 @@ G = Path(__file__).resolve().parent
 sys.path.insert(0, str(G / 'texte')); sys.dont_write_bytecode = True
 T = {}
 for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.import_module(Path(f).stem).T)
+from jahrestexte import T as JT
+T.update(JT)
 from wort import W
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
 TAGE = 'Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag'.split()

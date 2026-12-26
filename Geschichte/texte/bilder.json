@@ -636,5 +636,38 @@
   "lizenz_url": "",
   "quelle": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_-_Frederick_Augustus_Conrad_Muhlenberg_-_NPG.74.1_-_National_Portrait_Gallery.jpg",
   "pruefen": false
+ },
+ {
+  "id": "J0116h",
+  "tag": "01-16",
+  "rubrik": "H",
+  "unterschrift": "Nordfriesland auf einer alten Karte",
+  "urheber": "Johannes Mejer / Joan Blaeu",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alt-nordstrand_auf_bleau-karte.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0117f",
+  "tag": "01-17",
+  "rubrik": "F",
+  "unterschrift": "Die Arbeitersiedlung Deir el-Medina heute",
+  "urheber": "Olaf Tausch",
+  "lizenz": "CC BY 3.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by/3.0/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina_06.JPG",
+  "pruefen": false
+ },
+ {
+  "id": "J0114f",
+  "tag": "01-14",
+  "rubrik": "F",
+  "unterschrift": "Der Teufel auf Blatt 289",
+  "urheber": "Kungl. biblioteket",
+  "lizenz": "Namensnennung",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Codex_Gigas_devil.jpg",
+  "pruefen": false
  }
 ]

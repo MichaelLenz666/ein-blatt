@@ -58,7 +58,10 @@
   "bilder/3112c-2.jpg": "206d0bef1bc7d69c4ce926bc0c9d64edb77443fb27a7dcab9f5b1df015be2cfb",
   "bilder/3112d-1.jpg": "bc713d485f0d9947aca47fac3845e7464962ff3a4466ccf89fffc3ab89b75003",
   "bilder/3112e-1.jpg": "bb32acb9927d098bb63d273328565bb8bd27b26bb5208ff0bf068cffef0ed29a",
-  "index.html": "772ea42254420cee9d702083b4274819b03ee57206dd5d362a4068143f24b516",
+  "bilder/J0114f.jpg": "6db3b3340e3d8616ea43c86223833a9ed8eea3ee225b55deefc6822f9d641182",
+  "bilder/J0116h.jpg": "b04f876f07b300ff35b0aa243d32dd9e47460cf5be69d23dc1c7c33b2a2c3162",
+  "bilder/J0117f.jpg": "c96b63361502465311c2575ffcda6870f5c1ec0e2bf196b952778df1048f67dc",
+  "index.html": "9cbb6995955cd94c2834962e425dfeed7f8937a5e953c5296d8bb08b854bf158",
   "lesen.js": "f051f8149ec6ec90e366485939de5a9b85a71f7e932b62005792d6ea7011fced",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
@@ -74,5 +77,5 @@
   "stil.css": "32b91ea0971cef7e21bff051c1fd808e7194d52310159bd300e4e508081ff813"
  },
  "minApp": 1,
- "version": 3
+ "version": 4
 }
