@@ -834,5 +834,38 @@
   "lizenz_url": "",
   "quelle": "https://commons.wikimedia.org/wiki/File:Sylvester_I_and_Constantine.jpg",
   "pruefen": false
+ },
+ {
+  "id": "J0129h",
+  "tag": "01-29",
+  "rubrik": "H",
+  "unterschrift": "Entlassungszeugnis einer Volksschule, 1923",
+  "urheber": "Unknown",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1923_Volksschule_Entlassungszeugnis.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0130h",
+  "tag": "01-30",
+  "rubrik": "H",
+  "unterschrift": "Der Schwur im Rathaus von Münster, gemalt von Gerard ter Borch, 1648",
+  "urheber": "Gerard ter Borch (II)",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0131j",
+  "tag": "01-31",
+  "rubrik": "J",
+  "unterschrift": "Paulus in Kriegsgefangenschaft",
+  "urheber": "unknown / probably Georgi Lipskerow (english transcription Lipskerov), 1896-1977",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-F0316-0204-005%2C_Russland%2C_Paulus_in_Kriegsgefangenschaft.jpg",
+  "pruefen": false
  }
 ]
