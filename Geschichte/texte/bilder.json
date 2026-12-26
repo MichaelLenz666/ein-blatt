@@ -642,7 +642,7 @@
   "tag": "01-16",
   "rubrik": "H",
   "unterschrift": "Nordfriesland auf einer alten Karte",
-  "urheber": "Johannes Mejer / Joan Blaeu",
+  "urheber": "wikidata=Q379677; wikidata=Q27571937 wikidata=Q91086",
   "lizenz": "gemeinfrei",
   "lizenz_url": "",
   "quelle": "https://commons.wikimedia.org/wiki/File:Alt-nordstrand_auf_bleau-karte.jpg",
@@ -668,6 +668,17 @@
   "lizenz": "Namensnennung",
   "lizenz_url": "",
   "quelle": "https://commons.wikimedia.org/wiki/File:Codex_Gigas_devil.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0118h",
+  "tag": "01-18",
+  "rubrik": "H",
+  "unterschrift": "Anton von Werner malt sich 1885 bei der Arbeit an der Kaiserproklamation",
+  "urheber": "Anton von Werner",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Anton_von_werner_selbstbildnis_1885.jpg",
   "pruefen": false
  }
 ]
