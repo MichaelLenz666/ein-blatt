@@ -10,6 +10,24 @@ from jahrestexte import T as JT
 T.update(JT)
 from wort import W
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
+def setze(t, ids):
+    """Bilder ohne feste Stelle im Text einsetzen: im Hauptblatt nach dem Vorspann und vor den Kästen, sonst nach dem ersten Absatz."""
+    def nach_absatz(x, i): return x.replace('</p>', f'</p>@{i}@', 1)
+    for i in ids:
+        r = B[i]['rubrik']
+        if r == 'H':
+            a, h, x, q = t['haupt']
+            if '@' not in x: x = nach_absatz(x, i)
+            else:
+                k = x.rfind('<div class="two">'); k = len(x) if k < 0 else k
+                x = f'{x[:k]}@{i}@{x[k:]}'
+            t['haupt'] = (a, h, x, q)
+        elif r == 'F' and t['fund']: t['fund'] = (t['fund'][0], nach_absatz(t['fund'][1], i))
+        elif r == 'K': t['kzg'] = (t['kzg'][0], nach_absatz(t['kzg'][1], i))
+        else: print('Bild ohne Stelle:', i)
+for d, t in JT.items():
+    x = json.dumps(t, ensure_ascii=False)
+    setze(t, [i for i, b in B.items() if b['tag'] == d[5:] and i not in x])
 TAGE = 'Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag'.split()
 MONATE = 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember'.split()
 def fig(i):

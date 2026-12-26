@@ -88,8 +88,10 @@ final class WebUpdater {
         for (Iterator<String> it = files.keys(); it.hasNext(); ) {
             String path = it.next();
             if (!path.matches(PATTERN) || path.contains("..") || "privat.js".equals(path)) return false;
-            byte[] body = download(BASE + path, MAX_FILE);
-            if (!hex(MessageDigest.getInstance("SHA-256").digest(body)).equalsIgnoreCase(files.getString(path))) return false;
+            String hash = files.getString(path);
+            byte[] body = existing(path, hash);
+            if (body == null) body = download(BASE + path, MAX_FILE);
+            if (!matches(body, hash)) return false;
             File target = new File(next, path);
             File parent = target.getParentFile();
             if (parent != null && !parent.isDirectory() && !parent.mkdirs()) return false;
@@ -104,6 +106,26 @@ final class WebUpdater {
         }
         deleteTree(old);
         return true;
+    }
+
+    /** Unveränderte Dateien (vor allem Bilder) werden vom Gerät übernommen statt erneut geladen. */
+    private byte[] existing(String path, String hash) throws Exception {
+        File file = new File(current, path);
+        if (file.isFile()) {
+            try (InputStream in = new FileInputStream(file)) {
+                byte[] body = readAll(in, MAX_FILE);
+                if (matches(body, hash)) return body;
+            } catch (IOException ignored) { }
+        }
+        try (InputStream in = context.getAssets().open(path)) {
+            byte[] body = readAll(in, MAX_FILE);
+            if (matches(body, hash)) return body;
+        } catch (IOException ignored) { }
+        return null;
+    }
+
+    private static boolean matches(byte[] body, String hash) throws Exception {
+        return hex(MessageDigest.getInstance("SHA-256").digest(body)).equalsIgnoreCase(hash);
     }
 
     private int bundledVersion() {
