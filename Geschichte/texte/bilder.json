@@ -724,5 +724,38 @@
   "lizenz_url": "https://creativecommons.org/licenses/by/3.0/deed.de",
   "quelle": "https://commons.wikimedia.org/wiki/File:Grenzstein_Neutral_Moresnet_Nr._60_%281%29.jpg",
   "pruefen": false
+ },
+ {
+  "id": "J0122h",
+  "tag": "01-22",
+  "rubrik": "H",
+  "unterschrift": "Die drei Körbe am Turm von St. Lamberti",
+  "urheber": "Rüdiger Wölk Rüdiger Wölk/ImageStamp",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.5/deed.de",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Muenster_Lamberti_Koerbe_6428.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0122f",
+  "tag": "01-22",
+  "rubrik": "F",
+  "unterschrift": "Schickards Skizze im Brief an Kepler, 1624",
+  "urheber": "Wilhelm Schickard",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:W_Schickard_-_Rechenmaschine_%28Skizze_aus_dem_Brief_an_J._Kepler_25.2.1624_HP191%29.jpg",
+  "pruefen": false
+ },
+ {
+  "id": "J0123h",
+  "tag": "01-23",
+  "rubrik": "H",
+  "unterschrift": "Christian Friedrich Daniel Schubart",
+  "urheber": "August Friedrich Oelenhainz",
+  "lizenz": "gemeinfrei",
+  "lizenz_url": "",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Christian_Friedrich_Daniel_Schubart.jpg",
+  "pruefen": false
  }
 ]

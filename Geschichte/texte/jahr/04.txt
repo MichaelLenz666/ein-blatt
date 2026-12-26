@@ -364,7 +364,7 @@ Vokes schrieb in seinen Erinnerungen offen darüber. Große Reue empfinde er nic
 + Belegt: Wigle fiel in einem regulären Gefecht. Nur wusste man das zu spät, und gefragt hat man auch nicht.
 + Deutung: Kriegsverbrechen begehen auch Armeen, die auf der richtigen Seite stehen. Das macht die richtige Seite nicht falsch.
 QH -: Friesoythe; Christopher Vokes; en:Razing of Friesoythe
-N Welche deutsche Stadt meldete am 14. April 1561 eine Schlacht am Himmel?|Nürnberg.|Mehr dazu steht heute unter „Kaum zu glauben“.
+N Welche Behörde soll Lincoln noch am Tag seiner Ermordung bewilligt haben?|Den Secret Service.|Er sollte Geldfälscher jagen. Präsidenten schützt er erst, seit 1901 der dritte ermordet wurde.
 F Schwarzer Sonntag
 Am 14. April 1935 scheint in Oklahoma nach Wochen endlich die Sonne. Die Leute hängen Wäsche auf und gehen zur Kirche. Am Nachmittag kommen Vögel in Schwärmen von Norden, und hinter ihnen eine schwarze Wand.
 Es ist Erde. In den guten Jahren hatte man das Grasland umgepflügt, bis nach Kansas und Texas hinein. Dann kamen Dürre und Wind, und nichts hielt den Boden mehr fest.
@@ -377,6 +377,7 @@ Vierhundert Jahre später wussten es andere besser. Für Ufo-Freunde ist das Bla
 Wahrscheinlicher ist eine Halo-Erscheinung. Bei Eiskristallen in der Luft bekommt die Sonne Nebensonnen, Kreuze und Bögen. Den Rest besorgten die Angst und der Holzschneider.
 Q Dust Bowl: Dust Bowl
 Q Nürnberg: en:1561 celestial phenomenon over Nuremberg
+Q Nuss: en:United States Secret Service
 
 # 2027-04-15
 S Heute geht es um eine berühmte Schule, über die man lange nur Gutes las.
@@ -646,7 +647,7 @@ Der irische Diplomat Roger Casement hatte in Berlin um Hilfe geworben. Man gab i
 - 20. April: Sie liegt vor Tralee und wartet. Niemand kommt, denn der Termin war verschoben worden, und ein Funkgerät hat sie nicht.
 - 21. April: Die Briten bringen sie auf. Der Kapitän versenkt sie selbst. Casement landet per U-Boot und wird nach Stunden gefasst.
 ## Nach sechs Tagen
-Die Aufständischen ergeben sich, und die Dubliner beschimpfen sie. Dann lässt General Maxwell fünfzehn Anführer erschießen, einen davon auf einen Stuhl gebunden.
+Die Aufständischen ergeben sich, und die Dubliner beschimpfen sie. Dann lässt General Maxwell die Anführer erschießen, einen davon auf einen Stuhl gebunden.
 + Belegt: Erst die Hinrichtungen drehten die Stimmung. Sechs Jahre später war Irland Freistaat.
 + Deutung: Der Aufstand scheiterte militärisch vollständig. Gewonnen hat ihn der Gegner für seine Feinde.
 QH -: Osteraufstand; Roger Casement
@@ -726,7 +727,7 @@ Das Ahauser Schloss sieht aus, als wohne dort noch der Bischof. Tatsächlich war
 Erbaut hat es Fürstbischof Friedrich Christian von Plettenberg ab 1688, nach Plänen eines Kapuzinermönchs. Es war die Sommerresidenz. Nach dem Siebenjährigen Krieg besserte Schlaun die Gartenseite aus.
 ## Vom Fürsten zum Fabrikanten
 - 1803: Die geistlichen Staaten verschwinden. Ahaus fällt an zwei Fürsten Salm, die ihren linksrheinischen Besitz verloren haben.
-- 1810: Napoleon verleibt sich das kleine Fürstentum ein. Es hat ganze acht Jahre bestanden.
+- 1811: Napoleon verleibt sich das kleine Fürstentum ein. Es hat ganze acht Jahre bestanden.
 - 1819: Hermann Oldenkott mietet den Nordflügel und schneidet Tabak. Zehn Jahre später kauft er das Schloss.
 - März 1945: Bomben. Übrig bleiben Mauern.
 - 1950er: Der Kreis baut es wieder auf und steckt die Berufsschule hinein. Sogar ein Schulmuseum gibt es darin.

@@ -24,8 +24,9 @@ ul = lambda q: '<ul>' + ''.join(f'<li>{x}</li>' for x in q) + '</ul>'
 def tag(d, t):
     D = datetime.date.fromisoformat(d)
     o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p><div class="wx" hidden></div></div><section><em>Heute vor …</em>'
-    for j, ti, tx, b in t['heute']:
-        o += f'<div class="row"><strong class="yr">{D.year-j} Jahren</strong><div><strong>{ti}</strong><p>{j}: {tx}</p>{fig(b) if b else ""}</div></div>'
+    for j, ti, tx, b in t['heute']:  # j < 0: Jahr v. Chr. (ein Jahr 0 gibt es nicht)
+        vor, jahr = (D.year - j - 1, f'{-j} v. Chr.') if j < 0 else (D.year - j, j)
+        o += f'<div class="row"><strong class="yr">{vor} Jahren</strong><div><strong>{ti}</strong><p>{jahr}: {tx}</p>{fig(b) if b else ""}</div></div>'
     r, h, tx, q = t['haupt']
     o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
     f, a, e, b = t['nuss']
