@@ -71,8 +71,12 @@
   "bilder/J0123h.jpg": "0d76c3ff886607878108bbfdc0ee4a670c3c4f233ba5e765d3b85e4daf529da6",
   "bilder/J0123k.jpg": "ca0af5c86939d4f39f8ca57aca578024539b9e2c803c6c41295f02a0dc7f2e7d",
   "bilder/J0125h.jpg": "8ea67276dd61ed317622636a61fadcebceb94cd53146ce7136de97c6f4dffb20",
+  "bilder/J0126f.jpg": "0428340acf9f85269baeb0c2277c9b3512de90a07c5f984217e22e8c6263d508",
   "bilder/J0126h.jpg": "c1a5308176caed3d69086e8b20cd2839101a9cbfb3c77c9a598474afbb5f1867",
-  "index.html": "8f8ab46c1976607fc5cef4459fa43d897380a7c1a29e3b871fbce6ac59d4ca7e",
+  "bilder/J0127k.jpg": "ee1de421f7e86c6e3c577b833c32573279cc78f748f0e819a5ff50d5b646d712",
+  "bilder/J0128f.jpg": "3c8978950d95d2b77bfebb25062d818fd41d676abd3b5986f074d648e02260b4",
+  "bilder/J0128h.jpg": "e3dcb46826ef69cb512107102bca68a1c7dc34acca72900a3ad0ff3613ae5d49",
+  "index.html": "3c7b6a781bb0aea6cb918eaeeab4660ead67a544b13fc482f19db34096729c99",
   "lesen.js": "f051f8149ec6ec90e366485939de5a9b85a71f7e932b62005792d6ea7011fced",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
@@ -88,5 +92,5 @@
   "stil.css": "32b91ea0971cef7e21bff051c1fd808e7194d52310159bd300e4e508081ff813"
  },
  "minApp": 1,
- "version": 10
+ "version": 11
 }
