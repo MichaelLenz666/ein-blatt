@@ -79,7 +79,7 @@
   "bilder/J0129h.jpg": "efdb2dd82fe30dc6f57d8a238f1978badff0fa8a2eef255f6a1fbafb5d14e706",
   "bilder/J0130h.jpg": "598a45809f495f69fead48f0150415ae74a6a3b2bff84c968b5816a6936da823",
   "bilder/J0131j.jpg": "b4903f2f75314a1ef6cc232d17ad2c43e2b2d65669838d632610e5418df5b6fc",
-  "index.html": "20a1f403bbf04f04e50a19439dbea5ae9951a03271f6427a77436ba3d4071851",
+  "index.html": "65a7c77ca3ef87195e36a5be5d2e1f441d54216bee4487a196d356fb92387a4e",
   "lesen.js": "f051f8149ec6ec90e366485939de5a9b85a71f7e932b62005792d6ea7011fced",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
@@ -95,5 +95,5 @@
   "stil.css": "32b91ea0971cef7e21bff051c1fd808e7194d52310159bd300e4e508081ff813"
  },
  "minApp": 1,
- "version": 12
+ "version": 13
 }
