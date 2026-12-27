@@ -24,6 +24,8 @@ def setze(t, ids):
             t['haupt'] = (a, h, x, q)
         elif r == 'F' and t['fund']: t['fund'] = (t['fund'][0], nach_absatz(t['fund'][1], i))
         elif r == 'K': t['kzg'] = (t['kzg'][0], nach_absatz(t['kzg'][1], i))
+        elif r[0] == 'J' and any(str(h[0]) == r[1:] for h in t['heute']):  # J1851: unter der Jahreszeile
+            t['heute'] = [(*h[:3], i) if str(h[0]) == r[1:] else h for h in t['heute']]
         else: print('Bild ohne Stelle:', i)
 for d, t in JT.items():
     x = json.dumps(t, ensure_ascii=False)
