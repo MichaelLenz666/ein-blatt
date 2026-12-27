@@ -1,3 +1,4 @@
+@font-face{font-family:UnifrakturCook;font-weight:700;font-display:swap;src:url(schrift/unifrakturcook-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:"Alegreya";font-weight:700;font-display:swap;src:url(schrift/alegreya-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Alegreya";font-weight:700;font-display:swap;src:url(schrift/alegreya-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
 @font-face{font-family:"Alegreya";font-weight:800;font-display:swap;src:url(schrift/alegreya-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
@@ -45,7 +46,7 @@ article{background:var(--papier);overflow:hidden}
 .wx:not([data-stil=schlicht]){background:#f4e0be url(wetterbild/pergament.webp) center/100% auto;color:#2a1a0e}
 .wx .szene{display:grid}.wx .szene>*{grid-area:1/1;min-width:0}.wx .szene .zahl{align-self:start;z-index:1}
 .wx img{display:block;width:100%;height:auto;border:0;border-radius:0;-webkit-mask-image:linear-gradient(#000 calc(100% - 16px),transparent);mask-image:linear-gradient(#000 calc(100% - 16px),transparent)}
-.wx[data-stil=mittelalter] .legende b::first-letter{color:#a8281c;font-size:1.5em}
+.wx .legende i{display:block;font:700 28px/1.15 UnifrakturCook,Alegreya,serif;text-wrap:balance}.wx .legende i::first-letter{color:#a8281c;font-size:1.35em}.wx .legende i+b{margin-top:4px;font:500 18px/1.35 "Alegreya Sans",system-ui,sans-serif}
 /* Schlicht: Linienzeichen auf der Kopffarbe */
 .wx[data-stil=schlicht]{border-top:1px solid color-mix(in srgb,var(--auf) 25%,transparent)}.wx svg{width:58px;height:58px;flex:none;fill:none;stroke:var(--zweit);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .stil{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.stil button{font:500 15px "Alegreya Sans",system-ui,sans-serif;min-height:40px;padding:4px 14px;border:1px solid currentColor;border-radius:20px;background:none;color:inherit;cursor:pointer}
