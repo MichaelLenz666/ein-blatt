@@ -147,7 +147,8 @@ D.forEach(a=>wetter(a.querySelector('.wx'),ALTWETTER[a.dataset.d]||null));
 const wt=heute<A[0].dataset.d?0:h;
 if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
   const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]};
-  wetter(D[wt].querySelector('.wx'),d);if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
+  // Mit ?test bekommt jeder Tag die Vorhersage von heute, damit überall ein Bild zu sehen ist
+  (TEST?D:[D[wt]]).forEach(a=>wetter(a.querySelector('.wx'),d));if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
 // Einführung: beim ersten Start, danach über den Knopf am Ende des Blatts
 const I=document.querySelector('#intro'),IS=I.querySelector('.seiten'),IW=I.querySelector('.weiter'),IP=I.querySelector('.punkte');
 if(PRIV.name)I.querySelector('.fuer').prepend('Für '+PRIV.name+'. ');[...IS.children].forEach(()=>m('i',IP));

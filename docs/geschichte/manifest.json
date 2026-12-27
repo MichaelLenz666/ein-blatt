@@ -820,7 +820,7 @@
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
   "index.html": "af3c9cc60678615b6bb2e50b3492a0ab5141be1a97e048748f91d02372c25b8e",
-  "lesen.js": "a8f2b963c17dff47633572273f1716b2be80a7dae53d568012ef277e1eb7c61f",
+  "lesen.js": "9845eb8a5289892e9ba15cc5047558d23914de3b216af5d42d337da775574ef2",
   "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
@@ -918,5 +918,5 @@
   "ziffer/mittelalter-9.webp": "f8b9a676262f29927d28d6b86ffb96545a24551b86139e3e4779095c9e5cd819"
  },
  "minApp": 1,
- "version": 28
+ "version": 29
 }
