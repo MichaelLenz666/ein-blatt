@@ -129,5 +129,7 @@ function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)
   STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
   if(d)m('small',u,'Wetterdaten: Open-Meteo.com','daten')}
 D.forEach(a=>wetter(a.querySelector('.wx'),null));
-if(h>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
-  const d=j.daily;wetter(D[h].querySelector('.wx'),{code:d.weather_code[0],min:d.temperature_2m_min[0],max:d.temperature_2m_max[0],regen:d.precipitation_probability_max[0],boen:d.wind_gusts_10m_max[0]})}).catch(()=>{});
+// Vor dem ersten Blatt steht das heutige Wetter schon auf dem ersten Blatt.
+const wt=heute<A[0].dataset.d?0:h;
+if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
+  const d=j.daily;wetter(D[wt].querySelector('.wx'),{code:d.weather_code[0],min:d.temperature_2m_min[0],max:d.temperature_2m_max[0],regen:d.precipitation_probability_max[0],boen:d.wind_gusts_10m_max[0]})}).catch(()=>{});

@@ -820,7 +820,7 @@
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
   "index.html": "b7f236d9271d1352d05b88e904d0d93c6f0144c2f8d2e639daf5d08556b3d7f1",
-  "lesen.js": "5882358b20beeb3a59856c7e18d7fd9ea6d7f6afc7ed2629aec3665e1341f60b",
+  "lesen.js": "442439e4003e5296b4179d7f9cf7779b259f5f9fee1c1b4bcbbba357ca2eba43",
   "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
@@ -895,5 +895,5 @@
   "wetterbild/wolken.webp": "84873fc44dda4a2c50221c19e8140814b2a8d545885b0e188ee536ecb9f350f9"
  },
  "minApp": 1,
- "version": 26
+ "version": 27
 }
