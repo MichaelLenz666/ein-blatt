@@ -1,5 +1,6 @@
 {
- "2026-12-31": {"J1929": "Divini illius magistri", "J2002": "Transrapid Shanghai", "J1998": "Norddeich Radio", "H": "Vindolanda-Tafeln", "N": "William Joyce", "K": "Kaffeekrise in der DDR"},
+ "2026-12-30": {"J1777": "Maximilian III. Joseph", "J1922": "Sowjetunion", "H": "Vindolanda-Tafeln", "N": "William Joyce", "K": "Felix Felixowitsch Jussupow"},
+ "2026-12-31": {"J1929": "Divini illius magistri", "J2002": "Transrapid Shanghai", "J1998": "Norddeich Radio", "H": "Neujahr", "N": "Guten Rutsch", "K": "Kaffeekrise in der DDR"},
  "2027-01-01": {"J1945": "Unternehmen Bodenplatte", "H": "Römerwein von Speyer", "N": "Franz Schneider (Ingenieur)", "K": "Freistaat Flaschenhals"},
  "2027-01-02": {"J1820": "Turnsperre", "H": "Oberemsdepartement", "N": "Göttinger Sieben", "K": "Elten", "F": "Lorscher Bienensegen"},
  "2027-01-03": {"J1941": "Normalschrifterlass", "J1896": "Krüger-Depesche", "H": "Maximilien de Robespierre", "N": "Schleswig-Holstein-Frage", "K": "30. Februar", "F": "Peter Hagendorf"},
@@ -362,6 +363,5 @@
  "2027-12-26": {"J1776": "Schlacht von Trenton", "J1825": "Dekabristen", "H": "Stephanus", "N": "Good King Wenceslas", "K": "Tilly Smith"},
  "2027-12-27": {"J1822": "Louis Pasteur", "J1918": "Posener Aufstand (1918–1919)", "H": "Dietmar Sauermann, Weihnachten in Westfalen <https://www.lwl.org/voko-download/BilderNEU/422_006Sauermann.pdf>", "N": "Zwischen den Jahren", "F": "Hafizullah Amin", "K": "Joan Pujol Garcia"},
  "2027-12-28": {"J1908": "Erdbeben von Messina 1908", "J1973": "Der Archipel Gulag", "H": "Kinderbischof", "N": "Narrenfest", "F": "Auguste und Louis Lumière", "K": "Firth-of-Tay-Brücke"},
- "2027-12-29": {"J1890": "Massaker von Wounded Knee", "J1911": "Sun Yat-sen", "H": "Artikel der Münsterschen Zeitung 2012, Universität Münster <https://www.uni-muenster.de/imperia/md/content/expedition_muensterland/presseartikel/2012/mz_msld_080312.pdf>", "N": "Aggregat 4", "F": "Thomas Becket", "K": "Berliner Mauer"},
- "2027-12-30": {"J1777": "Maximilian III. Joseph", "J1922": "Sowjetunion", "H": "Neujahr", "N": "Guten Rutsch", "K": "Felix Felixowitsch Jussupow"}
+ "2027-12-29": {"J1890": "Massaker von Wounded Knee", "J1911": "Sun Yat-sen", "H": "Artikel der Münsterschen Zeitung 2012, Universität Münster <https://www.uni-muenster.de/imperia/md/content/expedition_muensterland/presseartikel/2012/mz_msld_080312.pdf>", "N": "Aggregat 4", "F": "Thomas Becket", "K": "Berliner Mauer"}
 }

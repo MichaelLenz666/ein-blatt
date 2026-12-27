@@ -1,0 +1,29 @@
+# 2026-12-31
+S Heute geht es um die Frage, wann das Jahr anfängt, und um Kaffee aus Erbsen.
+J 1929|Der Papst gegen das Schulmonopol|Pius XI. veröffentlicht die Enzyklika „Divini illius magistri“. Ein staatliches Schulmonopol nennt er unrechtmäßig, wenn es Familien gegen ihr Gewissen in Staatsschulen zwingt. Gemeinsamen Unterricht von Jungen und Mädchen lehnt er ab.|3112a-1
+J 2002|Emsländer Technik in Schanghai|Der Transrapid fährt mit 250 Ehrengästen und kurz mit 431 km/h. Geübt hatte die Magnetbahn im Emsland: Zwischen Lathen und Dörpen lag ihre 31,5 Kilometer lange Teststrecke, bis Ende 2011 die Betriebserlaubnis auslief.|3112b-3
+J 1998|Norddeich Radio verstummt|Die Küstenfunkstelle stellt den Sprechfunk über UKW ein.
+H Fundstück|Wann ist eigentlich Neujahr?
+Heute Nacht wird geknallt, weil am 1. Januar das Jahr beginnt. Selbstverständlich ist das nicht. Im alten Rom war der März der erste Monat. Daher heißen September bis Dezember bis heute der siebte bis zehnte.
+Im Jahr 153 v. Chr. traten die Konsuln ihr Amt zum ersten Mal am 1. Januar an, angeblich wegen eines Krieges in Spanien. Caesars Kalender blieb dabei.
+## Mittelalterliches Durcheinander
+Der Kirche gefiel der heidnische Termin nicht. Also rechnete jeder, wie er wollte.
+- 25. Dezember: So begann das Jahr in vielen Teilen Deutschlands und in der Kanzlei der Kaiser.
+- 25. März: In Florenz zählte man von der Verkündigung an, in England sogar bis 1752.
+- Ostern: Frankreich wechselte das Jahr mit einem beweglichen Fest. Manche Jahre hatten den halben April doppelt.
+- 1. September: In Byzanz und lange in Russland war der Herbst der Anfang.
+## Einigung in Raten
+Im 16. Jahrhundert setzte sich der 1. Januar in den meisten Ländern durch. Der Papst selbst zog 1691 nach.
++ Für Historiker: Eine Urkunde vom 28. Dezember 1300 kann nach unserer Zählung von 1299 sein. Man muss wissen, wo sie geschrieben wurde.
++ Silvester: Der Name kommt von einem Papst, der am 31. Dezember 335 starb. Seine angebliche Taufe Konstantins ist erfunden.
+QH -: Neujahr; Jahresanfang; Silvester I.
+N Warum wünscht man sich einen „guten Rutsch“?|Das ist nicht geklärt.|Oft liest man, es komme vom hebräischen „Rosch“ für Anfang. Sprachforscher halten das für unwahrscheinlich. „Rutsch“ hieß im 19. Jahrhundert einfach eine kleine Reise.
+K Warum die DDR in Vietnam Kaffee pflanzen ließ
+1977 kann sich die DDR nach einer Missernte in Brasilien kaum noch Kaffee leisten. Sie streckt ihn zu 49 Prozent mit Ersatz. Das Erbsenmehl darin verstopft die Maschinen der Gaststätten, und das Volk tauft die Mischung „Erichs Krönung“.
+@3112e-1@
+Also liefert Ost-Berlin Lastwagen, Bewässerung und ein Wasserkraftwerk nach Vietnam. Im Gegenzug soll es 20 Jahre lang die halbe Ernte bekommen. Die erste wird für 1990 erwartet, als es die DDR bald nicht mehr gibt. Vietnam ist heute nach Brasilien der zweitgrößte Kaffeelieferant.
+Q Enzyklika: vatican.va, Abschnitte 48 und 68 <https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html>
+Q Transrapid: taz <https://taz.de/Mehr-Transrapid/!827086/>; en:Emsland test facility
+Q Norddeich: VDE <https://www.vde.com/de/geschichte/karte/niedersachsen/norddeich-radio>
+Q Kaffee: Kaffeekrise in der DDR
+Q Nuss: Guten Rutsch

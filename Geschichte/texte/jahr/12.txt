@@ -813,32 +813,3 @@ Q Nanking: Sun Yat-sen
 Q Canterbury: Thomas Becket
 Q Berlin: Berliner Mauer
 Q Nuss: Aggregat 4
-
-# 2027-12-30
-S Heute geht es um die Frage, wann das Jahr anfängt, und um einen Toten in der Newa.
-J 1777|München|Kurfürst Max III. Joseph von Bayern stirbt vor 250 Jahren an den Pocken, ohne Kinder. Österreich will sein Land haben, und im Sommer ist Krieg.
-J 1922|Moskau|Russland, die Ukraine, Belarus und Transkaukasien gründen die Sowjetunion. Sie besteht fast genau 69 Jahre.
-H Fundstück|Wann ist eigentlich Neujahr?
-Morgen Nacht wird geknallt, weil am 1. Januar das Jahr beginnt. Selbstverständlich ist das nicht. Im alten Rom war der März der erste Monat. Daher heißen September bis Dezember bis heute der siebte bis zehnte.
-Im Jahr 153 v. Chr. traten die Konsuln ihr Amt zum ersten Mal am 1. Januar an, angeblich wegen eines Krieges in Spanien. Caesars Kalender blieb dabei.
-## Mittelalterliches Durcheinander
-Der Kirche gefiel der heidnische Termin nicht. Also rechnete jeder, wie er wollte.
-- 25. Dezember: So begann das Jahr in vielen Teilen Deutschlands und in der Kanzlei der Kaiser.
-- 25. März: In Florenz zählte man von der Verkündigung an, in England sogar bis 1752.
-- Ostern: Frankreich wechselte das Jahr mit einem beweglichen Fest. Manche Jahre hatten den halben April doppelt.
-- 1. September: In Byzanz und lange in Russland war der Herbst der Anfang.
-## Einigung in Raten
-Im 16. Jahrhundert setzte sich der 1. Januar in den meisten Ländern durch. Der Papst selbst zog 1691 nach.
-+ Für Historiker: Eine Urkunde vom 28. Dezember 1300 kann nach unserer Zählung von 1299 sein. Man muss wissen, wo sie geschrieben wurde.
-+ Silvester: Der Name kommt von einem Papst, der am 31. Dezember 335 starb. Seine angebliche Taufe Konstantins ist erfunden.
-QH -: Neujahr; Jahresanfang; Silvester I.
-N Warum wünscht man sich einen „guten Rutsch“?|Das ist nicht geklärt.|Oft liest man, es komme vom hebräischen „Rosch“ für Anfang. Sprachforscher halten das für unwahrscheinlich. „Rutsch“ hieß im 19. Jahrhundert einfach eine kleine Reise.
-K Der Mann, der nicht sterben wollte
-Am 30. Dezember 1916 wird in Petrograd Rasputin ermordet, der Wunderheiler der Zarin. Fürst Jussupow hat es später genau beschrieben. Rasputin habe Kuchen und Wein mit Zyankali verzehrt und nichts gemerkt. Man schoss ihn ins Herz, er stand wieder auf und rannte in den Hof. Dort schoss man weiter und warf ihn in den Fluss, wo er schließlich ertrank.
-Der Gerichtsarzt fand etwas anderes. Von Gift ist im Bericht keine Rede, und Wasser war nicht in der Lunge. Gestorben ist er an einem Schuss in die Stirn, aus der Nähe.
-Jussupow lebte im Exil von der Geschichte. Als Hollywood sie verfilmte, verklagte seine Frau das Studio und gewann.
-Seitdem steht im Abspann, Ähnlichkeiten mit lebenden Personen seien rein zufällig.
-Q München: Maximilian III. Joseph
-Q Moskau: Sowjetunion
-Q Petrograd: Grigori Jefimowitsch Rasputin; Felix Felixowitsch Jussupow
-Q Nuss: Guten Rutsch

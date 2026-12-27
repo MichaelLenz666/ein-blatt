@@ -5,7 +5,7 @@ const A=[...document.querySelectorAll('article')],S=document.querySelector('sele
 const p=n=>String(n).padStart(2,'0');
 const datum=()=>{const n=new Date();return n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())};
 const heute=datum();
-// Testleiste: bis zum Tag vor dem ersten Blatt lassen sich auch in der App alle Tage ansehen. Ab dem 31.12.2026 gilt das nicht mehr
+// Testleiste: bis zum Tag vor dem ersten Blatt lassen sich auch in der App alle Tage ansehen. Ab dem 30.12.2026 gilt das nicht mehr
 const TESTZEIT=TESTSEITE||heute<A[0].dataset.d;let TEST=TESTSEITE;try{TEST=TESTSEITE||TESTZEIT&&localStorage.alletage==='1'}catch(e){}
 A.forEach(a=>{const h=a.querySelector('h1'),g=(PRIV.gruss||{})[a.dataset.d.slice(5)];
   const w=(PRIV.spruch||{})[a.dataset.d.slice(5)],q=a.querySelector('.sdt');if(w&&q){q.querySelector('i').textContent=w[0];q.querySelector('i').className='';q.querySelector('span').textContent='';if(q.querySelector('p'))q.querySelector('p').textContent=w[1]}
@@ -48,7 +48,7 @@ nebel:[['nebel','Aus dem Nebel ragen ein Kopf auf einem Vogelhals, zwei Beine, e
 gewitter:[['gewitter','Ein blauer Dämon mit einem zweiten Gesicht am Bauch wirft Blitze. Ein Ritter und ein Schwein im Nonnenschleier sitzen unter dem Tisch.','Unter dem Tisch ist noch Platz.','Sub mensa adhuc locus est.','Dämon mit zweitem Gesicht am Leib, Handschrift Douce 134, Oxford',MBH]],
 wolken:[['wolken','Ein Fisch mit Hirtenstab treibt Wolken mit Schafsbeinen und mürrischen Gesichtern vor sich her.','Die Herde zieht durch.','Grex transit.'],
 ['wolken-2','Eine mürrische Wolke liegt krank im Bett. Ein Affe als Arzt prüft eine Flasche, in der ein Wölkchen schwebt, ein Storch fühlt den Puls, ein Igel bringt Suppe.','Der Arzt ist sich nicht sicher.','Medicus dubitat.']],
-'12-31':[['fest','Ein gekrönter Hase hebt an der Festtafel den Becher. Mit ihm feiern eine Schnecke mit Männerkopf, ein Affe als Bischof, ein Ritter mit geschlossenem Visier und ein Mann mit dem Gesicht auf der Brust. Ein Fisch auf zwei Beinen bringt die Pastete.','Das Jahr geht, die Gäste bleiben.','Annus abit, convivae manent.']],
+'12-30':[['fest','Ein gekrönter Hase hebt an der Festtafel den Becher. Mit ihm feiern eine Schnecke mit Männerkopf, ein Affe als Bischof, ein Ritter mit geschlossenem Visier und ein Mann mit dem Gesicht auf der Brust. Ein Fisch auf zwei Beinen bringt die Pastete.','Das Jahr geht, die Gäste bleiben.','Annus abit, convivae manent.']],
 '01-01':[['neujahr','Janus mit zwei Gesichtern trinkt aus zwei Bechern zugleich. Links geht das alte Jahr als gebückter Greis, rechts reitet das neue als Kind auf einer Schnecke herein. Unter dem Tisch liegt ein Hase mit verbundenem Kopf.','Janus trinkt doppelt.','Ianus bis bibit.','Janus mit zwei Köpfen an der Tafel, Stundenbuch M.264, Frankreich, um 1400','https://ica.themorgan.org/manuscript/page/1/112428']],
 '01-06':[['dreikoenig','Die Heiligen Drei Könige reiten auf einer Schnecke, einem Strauß und einem Fisch mit vier Beinen. Der Stern geht zu Fuß voraus und winkt ungeduldig.','Der Stern hat es eilig, die Könige nicht.','Stella festinat, reges non item.']]},
 karte:{
@@ -61,7 +61,7 @@ nebel:[['karte-nebel','Die Landkarte löst sich nach rechts in Nebel und leeres 
 gewitter:[['karte-gewitter','Eine zornige Wolke mit Bart schlägt auf zwei Pauken und wirft Blitze. Die Berge laufen auf eigenen Beinen davon, ein Hirte hält seinen am Rockzipfel fest.','Die Berge ziehen lieber um.','']],
 wolken:[['karte-wolken','Drei Windköpfe schlafen in den Wolken. Darunter stützen Bauern mit Heugabeln und Leitern die Wolken ab, damit sie nicht auf die Kirchtürme sinken.','Bitte leise, die Winde schlafen.',''],
 ['karte-wolken-2','Reiter auf Kranichen treiben Wolken wie Vieh über das Land. An der Grenze prüft ein Zöllner mit der Lupe eine Wolke, dahinter stehen die nächsten an.','Die nächste Wolke bitte.','']],
-'12-31':[['karte-fest','Eine Festtafel zieht sich wie eine Straße über die Berge. Schattenfüßler, Ohrenmensch, ein Mann mit dem Gesicht auf der Brust, ein Hundekopf, ein Walross im Zuber und ein gekrönter Löwe feiern. Ein Elefant bringt die Pastete, Windköpfe blasen Trompete, über der Stadt steht ein Feuerwerk.','Heute essen alle an einem Tisch.','']],
+'12-30':[['karte-fest','Eine Festtafel zieht sich wie eine Straße über die Berge. Schattenfüßler, Ohrenmensch, ein Mann mit dem Gesicht auf der Brust, ein Hundekopf, ein Walross im Zuber und ein gekrönter Löwe feiern. Ein Elefant bringt die Pastete, Windköpfe blasen Trompete, über der Stadt steht ein Feuerwerk.','Heute essen alle an einem Tisch.','']],
 '01-01':[['karte-neujahr','Entdecker landen an einer Küste, hinter der die Karte noch leer ist. Der Kartograf hält die Feder bereit, einem Entdecker brummt der Kopf, die Fabelwesen des Landes reichen Eimer und Besen.','Neuland. Eingezeichnet ist noch nichts.','']],
 '01-06':[['karte-dreikoenig','Die Heiligen Drei Könige beugen sich auf Kamel, Pferd und Elefant über eine riesige Karte und zeigen in verschiedene Richtungen. Der Stern über der Stadt gähnt.','Der Stern wartet schon eine ganze Weile.','']]}};
 BILD.karte.sturm=[BILD.karte.regen[0]];
@@ -72,7 +72,7 @@ const STILE=[['mittelalter','Mittelalter'],['karte','Alte Landkarte'],['schlicht
 // An Anlässen (MM-TT) gibt es das Festbild je Wetterlage als eigene Zeichnung: Datei <Festbild>-<Lage>.webp, dazu [Bildbeschreibung, Wettersatz]. Fehlt eine Lage, gilt ERSATZ
 const ERSATZ={gewitter:'sturm',sturm:'regen',nebel:'wolken'};
 const FEST={mittelalter:{
-'12-31':{sonne:['Festtafel vor einer großen Sonne: Der gekrönte Hase trägt einen Strohhut, auf dem Helm des Ritters brät ein Ei, der Käse zerläuft über das Tischtuch.','Auf dem Ritter brät schon ein Ei.'],
+'12-30':{sonne:['Festtafel vor einer großen Sonne: Der gekrönte Hase trägt einen Strohhut, auf dem Helm des Ritters brät ein Ei, der Käse zerläuft über das Tischtuch.','Auf dem Ritter brät schon ein Ei.'],
 wolken:['Festtafel unter müden Wolkengesichtern: Der Ritter rührt mit dem Löffel in einer Wolke, eine kleine Wolke sitzt auf einem Schemel am Tisch und trinkt mit.','Eine Wolke hat sich einfach dazugesetzt.'],
 regen:['Festtafel im Regen: Der Hase sitzt unter einem Baldachin, der Bischofsmütze des Affen läuft das Wasser über, unter dem Tisch schwimmen Enten.','Der Wein wird heute von allein mehr.'],
 schnee:['Verschneite Festtafel voller Eiszapfen: Alle tragen Schals, zwischen Hase und Ritter steht ein Schneemann, der Hund zieht den Schinken auf einem Schlitten.','Der Schneemann hat keine Einladung, aber einen Platz.'],
@@ -87,7 +87,7 @@ wolken:['Die Heiligen Drei Könige reiten durch Wolken und Dunst, der hinterste 
 regen:['Die Heiligen Drei Könige reiten durch den Regen, einer gießt das Wasser aus seinem Goldgefäß. Der Stern trägt eine Kapuze und wringt sich aus, ein Hase zieht die Schatztruhe.','Der Stern ist nass bis auf die Zacken.'],
 schnee:['Die Heiligen Drei Könige reiten in Schals durch den Schnee. Der Stern trägt Handschuhe und Eiszapfen, ein Hase zieht die Schatztruhe auf dem Schlitten.','Der Stern trägt heute Handschuhe.']}},
 karte:{
-'12-31':{sonne:['Festtafel auf der Landkarte vor einer großen Sonne. Die Gäste sitzen unter Hüten und dem eigenen Riesenfuß, der Elefant liegt mit der Pastete auf dem Rücken im Schatten.','Der Elefant macht erst einmal Pause.'],
+'12-30':{sonne:['Festtafel auf der Landkarte vor einer großen Sonne. Die Gäste sitzen unter Hüten und dem eigenen Riesenfuß, der Elefant liegt mit der Pastete auf dem Rücken im Schatten.','Der Elefant macht erst einmal Pause.'],
 wolken:['Festtafel auf der Landkarte unter dicken Wolken, in denen die Windköpfe schlafen. Auf den Hügeln stehen Leute auf Leitern und strecken sich nach den Wolken.','Von der Leiter kommt man fast heran.'],
 regen:['Festtafel auf der Landkarte im Regen: Hinten feiern die Gäste in Booten weiter, der Elefant hält einen Schirm über die Pastete, aus den Trompeten läuft Wasser.','Wer hinten sitzt, braucht heute ein Boot.'],
 schnee:['Verschneite Festtafel auf der Landkarte: Der Elefant bringt die Pastete auf Skiern, vor der Stadt laufen Leute Schlittschuh, das Walross badet im Eis.','Der Elefant ist auf Skiern gekommen.'],
@@ -196,7 +196,7 @@ if(TESTZEIT){const t=m('div',document.body,'','test');document.body.prepend(t);
   if(!TESTSEITE){const b=m('button',t,TEST?'Nur heute zeigen':'Alle Tage ansehen');b.onclick=()=>{try{localStorage.alletage=TEST?'0':'1'}catch(e){}location.reload()}}
   TW=m('select',t);TW.setAttribute('aria-label','Wetter zum Testen');[['Echtes Wetter',''],['Sonne',[0,-4,3,0,10]],['Wolken',[3,1,5,20,15]],['Regen',[63,3,7,90,20]],['Schnee',[73,-3,1,80,20]],['Nebel',[45,-1,3,10,5]],['Sturm',[61,5,9,70,85]],['Gewitter',[95,4,11,80,50]]].forEach(([n,w])=>TW.add(new Option(n,w?JSON.stringify(w):'')));
   TW.onchange=()=>{const w=TW.value&&JSON.parse(TW.value),d=w?{code:w[0],min:w[1],max:w[2],regen:w[3],boen:w[4]}:ECHT;D.forEach(a=>wetter(a.querySelector('.wx'),d))};
-  if(!TESTSEITE)m('small',t,'Testleiste. Sie verschwindet am 31. Dezember von selbst.')}
+  if(!TESTSEITE)m('small',t,'Testleiste. Sie verschwindet am 30. Dezember von selbst.')}
 const wt=heute<A[0].dataset.d?0:h;
 if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
   const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]};

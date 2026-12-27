@@ -2,10 +2,9 @@
 T={}
 def L(u,t):return f'<a href="{u}">{t}</a>'
 def zwei(a,at,b,bt):return f'<div class="two"><div><h4>{a}</h4>{at}</div><div><h4>{b}</h4>{bt}</div></div>'
-T['2026-12-31']=dict(satz='Heute gibt es eine Einladung, die über 1900 Jahre alt ist. Und schlechte Nachrichten vom Bier.',
-heute=[(1929,'Der Papst gegen das Schulmonopol','Pius XI. veröffentlicht die Enzyklika „Divini illius magistri“. Ein staatliches Schulmonopol nennt er unrechtmäßig, wenn es Familien gegen ihr Gewissen in Staatsschulen zwingt. Gemeinsamen Unterricht von Jungen und Mädchen lehnt er ab.','3112a-1'),
-(2002,'Emsländer Technik in Schanghai','Der Transrapid fährt mit 250 Ehrengästen und kurz mit 431 km/h. Geübt hatte die Magnetbahn im Emsland: Zwischen Lathen und Dörpen lag ihre 31,5 Kilometer lange Teststrecke, bis Ende 2011 die Betriebserlaubnis auslief.','3112b-3'),
-(1998,'Norddeich Radio verstummt','Die Küstenfunkstelle stellt den Sprechfunk über UKW ein.',None)],
+T['2026-12-30']=dict(satz='Heute gibt es eine Einladung, die über 1900 Jahre alt ist. Und schlechte Nachrichten vom Bier.',
+heute=[(1777,'Bayern ohne Erben','Kurfürst Max III. Joseph von Bayern stirbt an den Pocken, ohne Kinder. Österreich will sein Land haben, und im Sommer ist Krieg.',None),
+(1922,'Die Sowjetunion entsteht','Russland, die Ukraine, Belarus und Transkaukasien schließen sich in Moskau zusammen. Der neue Staat besteht fast genau 69 Jahre.',None)],
 haupt=('Fundstück','Eine Geburtstagseinladung vom Rand der Welt',
 '''<p class="lead">Um das Jahr 100 schreibt eine Frau in Nordengland an ihre Freundin. Sie feiert am 11. September Geburtstag und möchte sie dabeihaben, denn mit ihr werde der Tag schöner.</p>@3112d-1@
 <p>Die Absenderin heißt Claudia Severa, die Freundin Sulpicia Lepidina. Lepidinas Mann Flavius Cerialis ist Präfekt im Lager Vindolanda, südlich der Linie, an der später der Hadrianswall entsteht. Severa grüßt ihn mit, und auch ihr eigener Mann und ihr kleiner Sohn lassen grüßen.</p>
@@ -15,9 +14,11 @@ haupt=('Fundstück','Eine Geburtstagseinladung vom Rand der Welt',
 [L('https://romaninscriptionsofbritain.org/inscriptions/TabVindol291','Roman Inscriptions of Britain, Tafel 291')+' (Einladung)',L('https://romaninscriptionsofbritain.org/inscriptions/TabVindol628','Tafel 628')+' (Bier)']),
 nuss=('Von einem Sender an der Nordsee lief die englischsprachige NS-Propaganda „Germany calling“. Wie heißt er, und wer wohnt heute dort?','Osterloog bei Norden.','Heute werden dort Seehunde aufgezogen. Das Gebäude heißt inzwischen Waloseum.','3112c-2'),
 fund=None,
-kzg=('Warum die DDR in Vietnam Kaffee pflanzen ließ','''<p>1977 kann sich die DDR nach einer Missernte in Brasilien kaum noch Kaffee leisten. Sie streckt ihn zu 49 Prozent mit Ersatz. Das Erbsenmehl darin verstopft die Maschinen der Gaststätten, und das Volk tauft die Mischung „Erichs Krönung“.</p>@3112e-1@
-<p>Also liefert Ost-Berlin Lastwagen, Bewässerung und ein Wasserkraftwerk nach Vietnam. Im Gegenzug soll es 20 Jahre lang die halbe Ernte bekommen. Die erste wird für 1990 erwartet, als es die DDR bald nicht mehr gibt. Vietnam ist heute nach Brasilien der zweitgrößte Kaffeelieferant.</p>'''),
-q=['Enzyklika: '+L('https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html','vatican.va')+', Abschnitte 48 und 68','Transrapid: '+L('https://taz.de/Mehr-Transrapid/!827086/','taz')+', '+L('https://en.wikipedia.org/wiki/Emsland_test_facility','Wikipedia zur Teststrecke'),'Norddeich und Osterloog: '+L('https://www.vde.com/de/geschichte/karte/niedersachsen/norddeich-radio','VDE'),'Kaffee: '+L('https://de.wikipedia.org/wiki/Kaffeekrise_in_der_DDR','Wikipedia')])
+kzg=('Der Mann, der nicht sterben wollte','''<p>Am 30. Dezember 1916 wird in Petrograd Rasputin ermordet, der Wunderheiler der Zarin. Fürst Jussupow hat es später genau beschrieben. Rasputin habe Kuchen und Wein mit Zyankali verzehrt und nichts gemerkt. Man schoss ihn ins Herz, er stand wieder auf und rannte in den Hof. Dort schoss man weiter und warf ihn in den Fluss, wo er schließlich ertrank.</p>@J1230k1@
+<p>Der Gerichtsarzt fand etwas anderes. Von Gift ist im Bericht keine Rede, und Wasser war nicht in der Lunge. Gestorben ist er an einem Schuss in die Stirn, aus der Nähe.</p>
+<p>Jussupow lebte im Exil von der Geschichte. Als Hollywood sie verfilmte, verklagte seine Frau das Studio und gewann.</p>
+<p>Seitdem steht im Abspann, Ähnlichkeiten mit lebenden Personen seien rein zufällig.</p>'''),
+q=['Bayern: '+L('https://de.wikipedia.org/wiki/Maximilian_III._Joseph','Wikipedia, Maximilian III. Joseph'),'Sowjetunion: '+L('https://de.wikipedia.org/wiki/Sowjetunion','Wikipedia'),'Osterloog: '+L('https://www.vde.com/de/geschichte/karte/niedersachsen/norddeich-radio','VDE'),'Rasputin: '+L('https://de.wikipedia.org/wiki/Grigori_Jefimowitsch_Rasputin','Wikipedia')+', '+L('https://de.wikipedia.org/wiki/Felix_Felixowitsch_Jussupow','Wikipedia, Felix Jussupow')])
 
 T['2027-01-01']=dict(gruss='Frohes neues Jahr',satz='Heute mit einer Flasche Wein, die niemand öffnen will.',
 heute=[(1945,'Die letzte große Rechnung der Luftwaffe','Am Neujahrsmorgen greift sie beim Unternehmen Bodenplatte alliierte Flugplätze an. Sie zerstört wohl etwas mehr Flugzeuge, als sie verliert. Aber sie büßt 213 Piloten ein, darunter drei Geschwaderkommodore, fünf Gruppenkommandeure und 14 Staffelkapitäne. Flugzeuge kann sie ersetzen, diese Männer nicht.','0101a-1')],
