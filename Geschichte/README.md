@@ -17,3 +17,7 @@ Ab dem 14. Januar stehen die Texte als einfache Textdateien in `texte/jahr/MM.tx
 ## „Mehr dazu“
 
 Jede Rubrik und jede Zeile unter „Heute vor …“ endet mit einem Link zu einem Artikel. Die Ziele stehen in `texte/mehr.json` (je Tag: `J` plus Jahr, `H` Hauptblatt, `N` Nuss, `F` Fundstück, `K` Kaum zu glauben), geschrieben wie die Quellen in `texte/jahr/*.txt`. Bei der Nuss steht der Link in der Auflösung. Die Wortgeschichte verlinkt von selbst auf ihren Wörterbucheintrag. Fehlt ein Eintrag, bricht `bau.py` ab.
+
+## Datumszeile
+
+Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskalender. Beides berechnet `texte/kalender.py`, die Tagesnamen stehen in `texte/revolution.txt`. Der Jahresanfang richtet sich nach dem Herbstäquinoktium in Paris und muss für neue Jahre in `NEUJAHR` ergänzt werden.

@@ -9,6 +9,7 @@ for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.impor
 from jahrestexte import T as JT, quelle
 T.update(JT)
 from wort import W
+import kalender
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
 def setze(t, ids):
     """Bilder ohne feste Stelle im Text einsetzen: im Hauptblatt nach dem Vorspann und vor den Kästen, sonst nach dem ersten Absatz."""
@@ -51,9 +52,16 @@ def mehr(d, s):
 def mehr_wort(q):
     url, wort = re.search(r'href="(https://www\.dwds\.de/[^"]+)">([^<]+)', q).groups()
     return link(url, f'„{wort}“ im Etymologischen Wörterbuch')
+def zeile(D):
+    """Das Datum im römischen Kalender und im Revolutionskalender, klein unter dem Tagessatz."""
+    datum, f, n, artikel = kalender.revolution(D)
+    url = re.search('href="([^"]+)', quelle(artikel))[1]
+    notiz = kalender.NOTIZ.get(' '.join(datum.split()[:2]), '')
+    return (f'<dl class="kal"><dt>Bei den Römern</dt><dd>{kalender.rom(D)}</dd><dt>Im Revolutionskalender</dt>'
+            f'<dd><a href="{url}">{datum}</a>, {f if f == n else f"{f} ({n})"}{f"<small>{notiz}</small>" if notiz else ""}</dd></dl>')
 def tag(d, t):
     D = datetime.date.fromisoformat(d)
-    o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p><div class="wx" hidden></div></div><section><em>Heute vor …</em>'
+    o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p>{zeile(D)}<div class="wx" hidden></div></div><section><em>Heute vor …</em>'
     for j, ti, tx, b in t['heute']:  # j < 0: Jahr v. Chr. (ein Jahr 0 gibt es nicht)
         vor, jahr = (D.year - j - 1, f'{-j} v. Chr.') if j < 0 else (D.year - j, j)
         o += f'<div class="row"><strong class="yr">{vor} Jahren</strong><div><strong>{ti}</strong><p>{jahr}: {tx}</p>{fig(b) if b else ""}{mehr(d, f"J{j}")}</div></div>'
