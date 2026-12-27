@@ -53,7 +53,6 @@ def revolution(D):
 
 # Zusätze zu einzelnen Tagen, meist weil das Datum selbst Geschichte gemacht hat
 NOTIZ = {
-    '10. Nivôse': 'Jeder Tag trug dort den Namen einer Pflanze, eines Tiers, eines Stoffs oder eines Geräts.',  # erster Tag des Kalenders, 31.12.
     '1. Vendémiaire': 'Neujahr im Revolutionskalender.',
     '13. Vendémiaire': 'Am 13. Vendémiaire des Jahres IV ließ Bonaparte in Paris auf aufständische Royalisten schießen.',
     '18. Brumaire': 'Am 18. Brumaire des Jahres VIII begann Bonapartes Staatsstreich.',

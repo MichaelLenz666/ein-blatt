@@ -36,36 +36,36 @@ article{background:var(--papier);overflow:hidden}
 .wahl button,.wahl select{font:500 17px "Alegreya Sans",system-ui,sans-serif;min-height:50px;border:0;background:none;color:inherit;text-align:center;text-align-last:center;appearance:none;cursor:pointer}
 .wahl option{color:#111;background:#fff}.wahl button{font-size:28px;line-height:1}.wahl button:disabled{opacity:.35}
 .hinweis{padding:10px 20px;font-size:16px}
-/* Kopf */
-.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--kopf);color:var(--auf);padding:10px 24px 6px}
-.top b{font:800 124px/.8 Alegreya,Georgia,serif;font-variant-numeric:lining-nums;letter-spacing:-.03em;color:var(--zweit);padding-block:10px 14px}
-.top h1{font-size:clamp(33px,6vw,44px)}.top p{display:none}
-.day{background:var(--kopf);color:var(--auf);padding:6px 24px 26px}.day>p{margin:0;font-size:20px;line-height:1.4}
-.wx{margin:20px -24px -26px}.wx strong{display:block;font:800 31px/1.05 Alegreya,Georgia,serif;font-variant-numeric:lining-nums}.wx span{font-size:17px}
-.wx .zahl{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 24px 0}.wx .zahl>div:last-child{margin-left:auto}
-.wx .legende{padding:2px 24px 18px}.wx .legende b{display:block;font:700 24px/1.25 Alegreya,Georgia,serif}.wx .legende small{display:block;margin-top:5px;font-size:14px;line-height:1.4;color:inherit;opacity:.85}.wx .legende a{color:inherit}
-/* Bildstile: Zahlen, Bild und Text stehen auf demselben Blatt */
-.wx:not([data-stil=schlicht]){background:#f4e0be url(wetterbild/pergament.webp) center/100% auto;color:#2a1a0e}
-.wx[data-stil=karte]{background-image:url(wetterbild/karte.webp);background-color:#f0dbb7}.wx.ohne img{aspect-ratio:1063/560;object-fit:cover;object-position:bottom}.wx.ohne .legende{padding-top:8px}
-.wx .szene{display:grid}.wx .szene>*{grid-area:1/1;min-width:0}.wx .szene .zahl{align-self:start;z-index:1}
-.wx img{display:block;width:100%;height:auto;border:0;border-radius:0;-webkit-mask-image:linear-gradient(#000 calc(100% - 16px),transparent);mask-image:linear-gradient(#000 calc(100% - 16px),transparent)}
-.wx .legende p{margin:6px 0 0;font-size:18px;line-height:1.35}
-.wx .legende b{text-wrap:balance}.wx .legende i{display:block;font:700 28px/1.15 UnifrakturCook,Alegreya,serif;text-wrap:balance}.wx .legende i::first-letter{color:#a8281c;font-size:1.35em}.wx .legende i+b{margin-top:4px;font:500 18px/1.35 "Alegreya Sans",system-ui,sans-serif}
-.wx[data-stil=mittelalter] .zahl strong{font:700 31px/1.05 UnifrakturCook,Alegreya,serif}
+/* Datums- und Wetterblock: Zahl, Gruß, Wetter, Bild und die beiden alten Kalender auf einem Blatt */
+:root{--blatt:#f4e0be;--tinte:#2a1a0e}[data-stil=karte]{--blatt:#f0dbb7}[data-stil=schlicht]{--blatt:var(--kopf);--tinte:var(--auf)}
+.blatt{background-color:var(--blatt);color:var(--tinte)}[data-stil=mittelalter] .blatt{background-image:url(wetterbild/pergament.webp);background-size:100% auto}[data-stil=karte] .blatt{background-image:url(wetterbild/karte.webp);background-size:100% auto}
+.wahl{background:var(--blatt);color:var(--tinte)}
+.top{display:flex;gap:16px;align-items:center;padding:8px 24px 6px}.top p{display:none}
+.top b{flex:none;display:flex;gap:4px;font:800 124px/.8 Alegreya,Georgia,serif;font-variant-numeric:lining-nums;letter-spacing:-.03em;color:var(--zweit)}
+.top b img{display:block;height:clamp(92px,27vw,132px);width:auto;mix-blend-mode:multiply}[data-stil=schlicht] .top b{padding-block:10px 14px}
+.top h1{flex:1;min-width:0;font-size:clamp(31px,6vw,44px)}[data-stil=mittelalter] .top h1{font:700 clamp(27px,7.6vw,44px)/1.08 UnifrakturCook,Alegreya,serif}[data-stil=karte] .top h1{font:400 clamp(26px,7.2vw,42px)/1.05 "IM Fell",Georgia,serif}
+.wx strong{display:block;font:800 31px/1.05 Alegreya,Georgia,serif;font-variant-numeric:lining-nums}.wx span{font-size:17px}
+.wx .zahl{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 24px 0}.wx .zahl>div:last-child{margin-left:auto}
+.wx .szene{display:grid}.wx .szene>*{grid-area:1/1;min-width:0}.wx .szene .zahl{align-self:start;z-index:1;pointer-events:none}
+.wx .szene>img{display:block;width:100%;height:auto;cursor:pointer;-webkit-mask-image:linear-gradient(transparent,#000 60px calc(100% - 16px),transparent);mask-image:linear-gradient(transparent,#000 60px calc(100% - 16px),transparent)}
+.wx.ohne .szene>img{aspect-ratio:1063/560;object-fit:cover;object-position:bottom}
+.legende{padding:2px 24px 0}.spruch{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.spruch>i,.spruch>b{font:700 28px/1.15 UnifrakturCook,Alegreya,serif;text-wrap:balance}.spruch>i::first-letter{color:#a8281c;font-size:1.35em}.spruch>b{font:700 24px/1.25 Alegreya,Georgia,serif}[data-stil=karte] .spruch>b{font:400 26px/1.2 "IM Fell",Georgia,serif}
+.spruch .i{flex:none;position:relative;width:30px;height:30px;border:1px solid;border-radius:50%;background:none;color:inherit;font:italic 19px/1 "IM Fell",Georgia,serif;opacity:.7;cursor:pointer;padding:0}.spruch .i::after{content:"";position:absolute;inset:-9px}.spruch .i[aria-expanded=true]{background:var(--tinte);color:var(--blatt);opacity:1}
+.info{padding:6px 0 4px}.info b{display:block;font:500 18px/1.35 "Alegreya Sans",system-ui,sans-serif}.info p{margin:3px 0 0;font-size:18px;line-height:1.35}.info small{display:block;margin-top:6px;font-size:15px;line-height:1.4;color:inherit}.info a{color:inherit}
+[data-stil=mittelalter] .zahl strong{font:700 31px/1.05 UnifrakturCook,Alegreya,serif}
 /* Landkarte: Maßstab mit Stechzirkel links, Kartusche rechts, Druckschrift des 17. Jahrhunderts */
 .wx[data-stil=karte] .zahl{align-items:stretch;gap:12px;padding:12px 16px 0 20px}.wx[data-stil=karte] .szene{padding-top:50px;grid-template-rows:auto}.wx[data-stil=karte] .szene .zahl{margin-top:-50px}
 .wx .mass{flex:0 1 190px;min-width:0;text-align:center}.wx .mass svg{display:block;width:100%;height:auto;overflow:visible}.wx .mass svg *{stroke-width:.9}.wx .mass text{font:14px "IM Fell",Georgia,serif;fill:currentColor;stroke:none}
 .wx .mass strong{font:400 clamp(18px,6.1vw,27px)/1.1 "IM Fell",Georgia,serif;white-space:nowrap}.wx .mass span{display:block;font:italic 15px/1.2 "IM Fell",Georgia,serif}
 .wx .kartusche{position:relative;align-self:center;flex:0 1 178px;min-width:0;padding:0 2px 1px;text-align:center;border:17px solid transparent;border-image:url(data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2778%27%20height=%2778%27%20fill=%27none%27%20stroke=%27%232a1a0e%27%20stroke-width=%271.3%27%20stroke-linecap=%27round%27%3E%3Cpath%20fill=%27%23f7ead0%27%20stroke=%27none%27%20d=%27M12%2012H66V66H12z%27/%3E%3Cpath%20fill=%27%23e3bd7c%27%20stroke=%27none%27%20d=%27M26%207H52V12H26zM26%2066H52V71H26zM7%2026H12V52H7zM66%2026H71V52H66z%27/%3E%3Cpath%20d=%27M26%207H52M26%2012H52M26%2066H52M26%2071H52M7%2026V52M12%2026V52M66%2026V52M71%2026V52%27/%3E%3Cpath%20fill=%27%23e3bd7c%27%20d=%27M26%207H15C8%207%204%203%207%201.500S14%203%2012%207C11%2011%207%2012%203%2011S1.500%204%205%204.500%207%209%207%2015V26H12V17C12%2014%2014%2012%2017%2012H26z%27/%3E%3Cg%20transform=%27translate%2878%200%29%20scale%28-1%201%29%27%3E%3Cpath%20fill=%27%23e3bd7c%27%20d=%27M26%207H15C8%207%204%203%207%201.500S14%203%2012%207C11%2011%207%2012%203%2011S1.500%204%205%204.500%207%209%207%2015V26H12V17C12%2014%2014%2012%2017%2012H26z%27/%3E%3C/g%3E%3Cg%20transform=%27translate%280%2078%29%20scale%281%20-1%29%27%3E%3Cpath%20fill=%27%23e3bd7c%27%20d=%27M26%207H15C8%207%204%203%207%201.500S14%203%2012%207C11%2011%207%2012%203%2011S1.500%204%205%204.500%207%209%207%2015V26H12V17C12%2014%2014%2012%2017%2012H26z%27/%3E%3C/g%3E%3Cg%20transform=%27translate%2878%2078%29%20scale%28-1%20-1%29%27%3E%3Cpath%20fill=%27%23e3bd7c%27%20d=%27M26%207H15C8%207%204%203%207%201.500S14%203%2012%207C11%2011%207%2012%203%2011S1.500%204%205%204.500%207%209%207%2015V26H12V17C12%2014%2014%2012%2017%2012H26z%27/%3E%3C/g%3E%3C/svg%3E) 26 fill/22px/0 stretch;margin:0}
 .wx .kartusche strong{font:400 clamp(18px,5.9vw,23px)/1.05 "IM Fell",Georgia,serif;text-wrap:balance}.wx .kartusche span{display:block;font:italic clamp(13px,4.05vw,16px)/1.25 "IM Fell",Georgia,serif}.wx .kartusche strong+span{margin-bottom:3px}
-.wx[data-stil=karte] .legende b{font:400 26px/1.2 "IM Fell",Georgia,serif}.wx[data-stil=karte] .legende p{font:italic 20px/1.3 "IM Fell",Georgia,serif}
 /* Schlicht: Linienzeichen auf der Kopffarbe */
-.wx[data-stil=schlicht]{border-top:1px solid color-mix(in srgb,var(--auf) 25%,transparent)}.wx svg{width:58px;height:58px;flex:none;fill:none;stroke:var(--zweit);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
-.stil{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.stil button{font:500 15px "Alegreya Sans",system-ui,sans-serif;min-height:40px;padding:4px 14px;border:1px solid currentColor;border-radius:20px;background:none;color:inherit;cursor:pointer}
+.wx svg{width:58px;height:58px;flex:none;fill:none;stroke:var(--zweit);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.stil{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.stil button{font:500 16px "Alegreya Sans",system-ui,sans-serif;min-height:42px;padding:4px 14px;border:1px solid currentColor;border-radius:22px;background:none;color:inherit;cursor:pointer}
 .stil button[aria-pressed=true]{background:#2a1a0e;border-color:#2a1a0e;color:#f9ecd2}.wx[data-stil=schlicht] .stil button[aria-pressed=true]{background:var(--zweit);border-color:var(--zweit);color:#1b1b1b}
-.datum{padding:14px 24px 22px}
-.kal{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 20px;grid-auto-flow:column;grid-template-rows:auto auto;font-size:17px;line-height:1.35}
-.kal dt{color:var(--soft);font-size:15px}.kal dd{margin:0}.kal small{display:block;margin-top:4px}
+.kal{margin:0;padding:14px 24px 22px;display:grid;grid-template-columns:5fr 7fr;gap:0 16px;grid-auto-flow:column;grid-template-rows:auto auto;font-size:18px;line-height:1.25}
+.kal dt{font-size:15px;opacity:.78}.kal dd{margin:0}.kal small{display:block;margin-top:4px;color:inherit}[data-stil=mittelalter] .kal dd{font:700 20px/1.2 UnifrakturCook,Alegreya,serif}[data-stil=karte] .kal dd{font:italic 20px/1.2 "IM Fell",Georgia,serif}[data-stil=karte] .kal dt{font:16px/1.4 "IM Fell",Georgia,serif}.kal small,[data-stil] .kal small{font:16px/1.35 "Alegreya Sans",system-ui,sans-serif}
 /* Rubriken */
 section{padding:30px 24px 34px;border-top:1px solid var(--line);position:relative}
 section>header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
@@ -104,14 +104,24 @@ figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figure.hoch
 .haupt>figure:not(.hoch){margin-inline:-24px}.haupt>figure:not(.hoch) figcaption{padding-inline:24px}
 figcaption{font-size:16px;line-height:1.35;margin-top:8px}figcaption small{display:block;font-size:14px;margin-top:2px;overflow-wrap:anywhere}
 .mehr,.row p.mehr{margin:6px 0 0;font:500 16px/1.35 "Alegreya Sans",system-ui,sans-serif}.mehr a{display:inline-block;padding:9px 0;color:var(--soft);text-decoration:none}.mehr span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.mehr a::after{content:" ›";color:var(--druck);font-weight:700}
+/* Einführung */
+#intro{width:min(100vw,480px);height:100vh;height:100dvh;max-width:none;max-height:none;margin:0 auto;padding:0;border:0;background:#f4e0be url(wetterbild/pergament.webp) center/cover;color:#2a1a0e}#intro[open]{display:flex;flex-direction:column}#intro::backdrop{background:#2a1a0e}
+.seiten{outline:0;flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.seiten::-webkit-scrollbar{display:none}.seiten>div{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;box-sizing:border-box;overflow-y:auto;padding:max(28px,env(safe-area-inset-top)) 24px 16px;display:flex;flex-direction:column}.seiten>div::before,.seiten>div::after{content:"";margin:auto}
+#intro h2{font:700 clamp(31px,9vw,40px)/1.1 UnifrakturCook,Alegreya,serif}#intro p{margin:12px 0 0;font-size:19px;line-height:1.4}#intro .titel{text-align:center}#intro .z365{display:flex;justify-content:center;gap:8px;margin:0 0 20px}.z365 img{height:min(34vw,150px);mix-blend-mode:multiply}#intro .breit{width:calc(100% + 48px);margin:18px -24px 0;aspect-ratio:1063/600;object-fit:cover;object-position:bottom;-webkit-mask-image:linear-gradient(transparent,#000 12% 94%,transparent);mask-image:linear-gradient(transparent,#000 12% 94%,transparent)}
+#intro ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:11px}#intro li{display:flex;gap:14px;align-items:center;font-size:17px;line-height:1.3}#intro li b{display:block;font:700 20px/1.15 Alegreya,Georgia,serif}#intro .ic{width:46px;height:46px;background:none;fill:#2a1a0e;padding:2px}#intro .frage{font-weight:700}
+.stil.gross{gap:10px;flex-wrap:nowrap}.stil.gross button{flex:1;min-width:0;padding:0 0 9px;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;line-height:1.1}.stil.gross img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:78% bottom}.stil.gross button[data-k=schlicht]::before{content:"31";display:grid;place-items:center;aspect-ratio:1;background:#143a5e;color:#e9b44c;font:800 52px/1 Alegreya,serif;font-variant-numeric:lining-nums}
+.fuss{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 20px calc(16px + env(safe-area-inset-bottom,0px))}.fuss button{font:500 18px "Alegreya Sans",system-ui,sans-serif;min-height:48px;padding:0 8px;border:0;background:none;color:inherit;cursor:pointer}.fuss .weiter{background:#2a1a0e;color:#f9ecd2;border-radius:4px;padding:0 22px;min-width:118px}.punkte{display:flex;gap:8px}.punkte i{width:9px;height:9px;border:1px solid #2a1a0e;border-radius:50%}.punkte .an{background:#2a1a0e}
+@media(max-width:360px){.fuss{padding-inline:12px}.fuss button{font-size:17px;padding:0 4px}.fuss .weiter{padding:0 14px;min-width:92px}.punkte{gap:6px}}
 /* Farbwahl und Leiste unten */
-.farben{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:var(--feld);padding:0 20px 34px}
+.unten{max-width:760px;margin-inline:auto;box-sizing:border-box;background:var(--feld);padding:0 20px 30px;text-align:center}.unten .stil{justify-content:center;margin:0 0 18px}.unten p{margin:0 auto;font-size:16px;color:var(--soft)}.einf{font:500 16px "Alegreya Sans",system-ui,sans-serif;min-height:44px;border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;display:block;margin:0 auto}
+.farben{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:var(--feld);padding:0 20px 18px}
 .farben button{font:500 16px "Alegreya Sans",system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;min-height:44px;padding:0 16px 0 10px;display:flex;align-items:center;gap:8px;cursor:pointer}
 .farben button::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--f)}.farben [aria-pressed=true]{border:2px solid var(--druck)}
 [data-f=blau]{--f:#143a5e}[data-f=gruen]{--f:#1d4b3c}[data-f=rot]{--f:#7a1f1c}[data-f=schwarz]{--f:#1a1a1a}
 .register{position:fixed;inset:auto 0 0;z-index:4;margin:auto;max-width:760px;display:flex;justify-content:space-around;background:var(--papier);border-top:1px solid var(--line);padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px))}
 .register button{flex:1;max-width:72px;height:50px;border:0;background:none;border-radius:4px;padding:8px;cursor:pointer}.register svg{display:block;width:34px;height:34px;margin:auto;fill:var(--soft)}
 .register [aria-current=true]{background:var(--kopf)}.register [aria-current=true] svg{fill:var(--zweit)}
-@media(max-width:560px){body{font-size:17px}.top,.day,.datum,section{padding-inline:20px}.top b{font-size:104px}.haupt>figure:not(.hoch){margin-inline:-20px}.haupt>figure:not(.hoch) figcaption{padding-inline:20px}.two{grid-template-columns:1fr}.row{grid-template-columns:88px minmax(0,1fr)}.row::before{left:92px}.row::after{left:87px}table{font-size:15px}th,td{padding-right:8px;hyphens:auto}.bar{font-size:14px}}
+@media(max-width:560px){body{font-size:17px}.top,section,.kal,.legende{padding-inline:20px}.wx .zahl{padding-inline:20px}.top b{font-size:104px}.haupt>figure:not(.hoch){margin-inline:-20px}.haupt>figure:not(.hoch) figcaption{padding-inline:20px}.two{grid-template-columns:1fr}.row{grid-template-columns:88px minmax(0,1fr)}.row::before{left:92px}.row::after{left:87px}table{font-size:15px}th,td{padding-right:8px;hyphens:auto}.bar{font-size:14px}}
 /* Wetter macht Geschichte */
 .wetter .neben{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.neben .ic{grid-row:1/4;background:none;fill:var(--soft);padding:0;width:44px;height:44px}.neben b{font-weight:500;font-size:15px;color:var(--soft);line-height:1.2}.neben h3{font-size:21px}.neben p{margin:0}
+article p{overflow-wrap:anywhere}

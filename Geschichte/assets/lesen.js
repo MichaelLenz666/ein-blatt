@@ -5,9 +5,8 @@ const A=[...document.querySelectorAll('article')],S=document.querySelector('sele
 const p=n=>String(n).padStart(2,'0');
 const datum=()=>{const n=new Date();return n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())};
 const heute=datum();
-A.forEach(a=>{const h=a.querySelector('h1'),g=(PRIV.gruss||{})[a.dataset.d.slice(5)],s=(PRIV.satz||{})[a.dataset.d];
-  if(g)h.textContent=g;else if(PRIV.name)h.textContent+=', '+PRIV.name;
-  if(s)a.querySelector('.day p').textContent=s});
+A.forEach(a=>{const h=a.querySelector('h1'),g=(PRIV.gruss||{})[a.dataset.d.slice(5)];
+  if(g)h.textContent=g;else if(PRIV.name)h.textContent+=', '+PRIV.name});
 // Leiste unten: ein Symbol je Rubrik des sichtbaren Blatts
 const R=document.querySelector('.register'),SVG='http://www.w3.org/2000/svg';
 function register(a){R.replaceChildren(...[...a.querySelectorAll('section[data-i]')].map(s=>{const b=document.createElement('button'),v=document.createElementNS(SVG,'svg'),u=document.createElementNS(SVG,'use');
@@ -15,7 +14,7 @@ function register(a){R.replaceChildren(...[...a.querySelectorAll('section[data-i
 function markiere(){let n=null;for(const b of R.children)if(b.s.getBoundingClientRect().top<innerHeight*.45)n=b;for(const b of R.children)b.setAttribute('aria-current',b===n)}
 addEventListener('scroll',markiere,{passive:true});
 // Der App die Farben für die Systemleisten melden (ReaderActivity.onConsoleMessage).
-function leisten(){const s=getComputedStyle(document.documentElement),f=n=>s.getPropertyValue(n).trim().replace(/^#(.)(.)(.)$/,'#$1$1$2$2$3$3');console.log('leisten '+f('--kopf')+' '+f('--papier'))}
+function leisten(){const s=getComputedStyle(document.documentElement),f=n=>s.getPropertyValue(n).trim().replace(/^#(.)(.)(.)$/,'#$1$1$2$2$3$3');console.log('leisten '+(document.documentElement.dataset.stil==='schlicht'?f('--kopf'):f('--blatt'))+' '+f('--papier'))}
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',leisten);
 const F=[...document.querySelectorAll('.farben button')],farbe=f=>{document.documentElement.dataset.farbe=f;F.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));try{localStorage.farbe=f}catch(e){}leisten()};
 F.forEach(b=>b.onclick=()=>farbe(b.dataset.f));farbe(document.documentElement.dataset.farbe||'blau');
@@ -109,27 +108,52 @@ function massstab(min,max){const B=180,mitte=(min+max)/2,halb=Math.max(8,(max-mi
   e('rect',{x:li,y:49,width:re-li,height:7,fill:'none',stroke:'currentColor','stroke-width':1});e('rect',{x:a,y:49,width:Math.max(b-a,1.5),height:7,fill:'#a8281c',opacity:.62});
   for(const z of[a,b]){const r=z===a?-1:1;e('path',{d:`M90 9L${90+r*4} 13L${z} 49L${90-r*1} 15z`,fill:'#c79a45',stroke:'currentColor','stroke-width':.9,'stroke-linejoin':'round'})}
   e('circle',{cx:90,cy:9,r:5.5,fill:'#c79a45',stroke:'currentColor','stroke-width':.9});e('circle',{cx:90,cy:9,r:1.6,fill:'currentColor'});return s}
-function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=d&&LAGE(d.code,d.boen);
-  const tag=x.closest('article').dataset.d,mt=tag.slice(5),stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter',B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
-  x.d=d;x.hidden=!d&&!BILD.mittelalter[mt];if(x.hidden)return;
-  x.dataset.stil=stil;x.classList.toggle('ohne',!d);x.replaceChildren();const o=m('div',x,'','szene'),u=m('div',x,'','legende');
-  if(d){const z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z);
-    const G=Math.round,lo=G(d.min),hi=G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−');
+const Q=p=>p; // Bildpfad (die Vorschau setzt hier eingebettete Bilder ein)
+const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n};
+// Tageszahl aus Figuren (assets/ziffer), im Stil Schlicht als normale Zahl. Bei 11 und 22 ist die zweite Figur eine andere, wenn es sie gibt
+function ziffern(b,stil){const z=b.dataset.z||(b.dataset.z=b.textContent);b.replaceChildren();if(stil==='schlicht'){b.textContent=z;b.removeAttribute('role');return}
+  b.setAttribute('role','img');b.setAttribute('aria-label',z);[...z].forEach((c,i)=>{const n=i&&z[0]===c&&(c==='1'||stil==='karte')?c+'b':c,g=m('img',b);g.src=Q('ziffer/'+stil+'-'+n+'.webp');g.alt=''})}
+function stilwahl(s,bild){s.setAttribute('role','group');s.setAttribute('aria-label','Stil von Datum und Wetter');s.replaceChildren();
+  STILE.forEach(([k,n])=>{const t=m('button',s,bild?'':n);if(bild){if(k!=='schlicht'){const g=m('img',t);g.src=Q('wetterbild/'+(k==='karte'?'karte-':'')+'sonne.webp');g.alt=''}m('span',t,n)}t.dataset.k=k;t.setAttribute('aria-pressed',k===STIL);t.onclick=()=>stilSetzen(k)})}
+function stilSetzen(k){STIL=k;try{localStorage.wetterstil=k}catch(e){}document.documentElement.dataset.stil=k;leisten();
+  D.forEach(a=>{const y=a.querySelector('.wx'),auf=!!y.querySelector('.info:not([hidden])');wetter(y,y.d||null);if(auf)y.querySelector('.i').click()});
+  document.querySelectorAll('.stil button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'),tag=blatt.dataset.d,mt=tag.slice(5),stil=STIL,B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
+  ziffern(blatt.querySelector('.top b'),stil);
+  x.d=d;x.hidden=!d&&!B;if(x.hidden)return;
+  x.dataset.stil=stil;x.classList.toggle('ohne',!d);x.replaceChildren();const o=m('div',x,'','szene');
+  if(d){const z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z),G=Math.round,lo=G(d.min),hi=G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−');
     if(stil==='karte'){a.className='mass';b.className='kartusche';a.append(massstab(lo,hi));m('strong',a,minus((lo<hi?lo+' biß '+hi:''+hi)+' Grad'));m('span',a,'nach Celsius, geb. 1701');
       m('strong',b,ALT(d));m('span',b,'zu Greven');m('span',b,(lage==='schnee'?'Schnee':'Regen')+' vermuethlich:');m('span',b,d.regen+' von 100')}
     else{m('strong',a,minus(lo+' bis '+hi+' °C'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
-    m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');}
+      m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen')}
     if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
+  if(!B)return;
   const F=d&&FEST[stil]&&FEST[stil][mt];let fl=lage;while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
-  if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp';i.alt=fest?fest[0]:alt;
-    const la=g?g[0]:latein;if(la)m('i',u,la).lang='la';m('b',u,g?g[1]:spruch);
-    if(fest)m('p',u,fest[1]);
-    const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
-  const s=m('div',u,'','stil');s.setAttribute('role','group');s.setAttribute('aria-label','Stil des Wetterbilds');
-  STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
-  if(d)m('small',u,'Wetterdaten: Open-Meteo.com','daten')}
-D.forEach(a=>wetter(a.querySelector('.wx'),null));
+  const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt],la=g?g[0]:latein;i.src=Q('wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp');i.alt=fest?fest[0]:alt;
+  // Unter dem Bild steht nur eine Zeile. Alles Weitere klappt der Tipp aufs Bild oder auf das i auf
+  const u=m('div',x,'','legende'),zl=m('div',u,'','spruch');if(la)m('i',zl,la).lang='la';else m('b',zl,spruch);
+  const k=m('button',zl,'i','i'),f=m('div',u,'','info');k.setAttribute('aria-label','Was das Bild zeigt');k.setAttribute('aria-expanded',false);f.hidden=true;
+  k.onclick=i.onclick=()=>{f.hidden=!f.hidden;k.setAttribute('aria-expanded',!f.hidden)};
+  if(la)m('b',f,g?g[1]:spruch);if(fest)m('p',f,fest[1]);
+  const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}
+  stilwahl(m('div',f,'','stil'))}
+if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';document.documentElement.dataset.stil=STIL;leisten();
+stilwahl(document.querySelector('.unten .stil'));stilwahl(document.querySelector('#intro .stil'),1);
+// Das Wetter der letzten Wochen bleibt auf dem Gerät, damit ältere Blätter ihr Bild behalten
+let ALTWETTER={};try{ALTWETTER=JSON.parse(localStorage.wetter||'{}')}catch(e){}
+D.forEach(a=>wetter(a.querySelector('.wx'),ALTWETTER[a.dataset.d]||null));
 // Vor dem ersten Blatt steht das heutige Wetter schon auf dem ersten Blatt.
 const wt=heute<A[0].dataset.d?0:h;
 if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
-  const d=j.daily;wetter(D[wt].querySelector('.wx'),{code:d.weather_code[0],min:d.temperature_2m_min[0],max:d.temperature_2m_max[0],regen:d.precipitation_probability_max[0],boen:d.wind_gusts_10m_max[0]})}).catch(()=>{});
+  const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]};
+  wetter(D[wt].querySelector('.wx'),d);if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
+// Einführung: beim ersten Start, danach über den Knopf am Ende des Blatts
+const I=document.querySelector('#intro'),IS=I.querySelector('.seiten'),IW=I.querySelector('.weiter'),IP=I.querySelector('.punkte');
+if(PRIV.name)I.querySelector('.fuer').prepend('Für '+PRIV.name+'. ');[...IS.children].forEach(()=>m('i',IP));
+const seite=()=>Math.round(IS.scrollLeft/IS.clientWidth),punkt=()=>{const n=seite();[...IP.children].forEach((p,i)=>p.className=i===n?'an':'');IW.textContent=n<IS.children.length-1?'Weiter':'Los geht’s';I.querySelector('.zu').style.visibility=n<IS.children.length-1?'':'hidden'};
+const intro=()=>{I.showModal();IS.scrollLeft=0;punkt()},introZu=()=>{I.close()};
+I.addEventListener('close',()=>{try{localStorage.intro='1'}catch(e){}});IS.addEventListener('scroll',punkt,{passive:true});
+IW.onclick=()=>{const n=seite();n<IS.children.length-1?IS.scrollTo({left:(n+1)*IS.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}):introZu()};I.querySelector('.zu').onclick=introZu;
+document.querySelector('.einf').onclick=intro;
+let gesehen=1;try{gesehen=localStorage.intro}catch(e){}if(!gesehen&&!TEST)intro();
