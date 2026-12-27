@@ -819,8 +819,8 @@
   "bilder/J1229h1.jpg": "08854ed927df69f75d8d62e0463629b647af3c1d41858c6dd66d944f9cc68e09",
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
-  "index.html": "088f7e3dd885212229d364a46e31cdee20a1fb3491488806730ab21988825f23",
-  "lesen.js": "5601e05dc5ece752d0e6eb5c2c8511663a8e84965d0801abaabc1482de07722b",
+  "index.html": "8a263ee7ac4fa228ec75b82a2da9b93fdb7de8a9f0682f919837140fb3b21354",
+  "lesen.js": "7cd8f8d8bb0796d70cbd66f0fb753789c31647af7fb27e9c686eb5077c93a8c1",
   "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
@@ -912,5 +912,5 @@
   "ziffer/mittelalter-9.webp": "f8b9a676262f29927d28d6b86ffb96545a24551b86139e3e4779095c9e5cd819"
  },
  "minApp": 1,
- "version": 33
+ "version": 34
 }
