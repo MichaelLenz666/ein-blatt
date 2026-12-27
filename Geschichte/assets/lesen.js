@@ -1,10 +1,12 @@
 'use strict';
 // PRIVAT (Name, Grüße) steckt nur in der App, nie auf der veröffentlichten Seite.
-const PRIV=window.PRIVAT||{},TEST=new URLSearchParams(location.search).has('test');
+const PRIV=window.PRIVAT||{},TESTSEITE=new URLSearchParams(location.search).has('test');
 const A=[...document.querySelectorAll('article')],S=document.querySelector('select'),[Z,V]=document.querySelectorAll('.wahl button');
 const p=n=>String(n).padStart(2,'0');
 const datum=()=>{const n=new Date();return n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())};
 const heute=datum();
+// Testleiste: bis zum Tag vor dem ersten Blatt lassen sich auch in der App alle Tage ansehen. Ab dem 31.12.2026 gilt das nicht mehr
+const TESTZEIT=TESTSEITE||heute<A[0].dataset.d;let TEST=TESTSEITE;try{TEST=TESTSEITE||TESTZEIT&&localStorage.alletage==='1'}catch(e){}
 A.forEach(a=>{const h=a.querySelector('h1'),g=(PRIV.gruss||{})[a.dataset.d.slice(5)];
   if(g)h.textContent=g;else if(PRIV.name)h.textContent+=', '+PRIV.name});
 // Leiste unten: ein Symbol je Rubrik des sichtbaren Blatts
@@ -19,7 +21,7 @@ matchMedia('(prefers-color-scheme:dark)').addEventListener('change',leisten);
 const F=[...document.querySelectorAll('.farben button')],farbe=f=>{document.documentElement.dataset.farbe=f;F.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));try{localStorage.farbe=f}catch(e){}leisten()};
 F.forEach(b=>b.onclick=()=>farbe(b.dataset.f));farbe(document.documentElement.dataset.farbe||'blau');
 const D=A.filter(a=>TEST||a.dataset.d<=heute);if(!D.length)D.push(A[0]);
-D.forEach(a=>S.add(new Option(a.querySelector('header p').textContent,a.dataset.d)));
+D.forEach(a=>{const t=a.querySelector('header p').textContent;S.add(new Option(innerWidth<400?t.replace(/^(\S\S)\S*,/,'$1.,'):t,a.dataset.d))});
 function zeig(i,o){A.forEach(a=>{a.hidden=a!==D[i]});S.selectedIndex=i;register(D[i]);Z.disabled=!i;V.disabled=i===D.length-1;if(o)scrollTo(0,0)}
 S.onchange=()=>zeig(S.selectedIndex,1);Z.onclick=()=>zeig(S.selectedIndex-1,1);V.onclick=()=>zeig(S.selectedIndex+1,1);
 const h=D.findIndex(a=>a.dataset.d===heute);
@@ -136,19 +138,27 @@ function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'
   const k=m('button',zl,'i','i'),f=m('div',u,'','info');k.setAttribute('aria-label','Was das Bild zeigt');k.setAttribute('aria-expanded',false);f.hidden=true;
   k.onclick=i.onclick=()=>{f.hidden=!f.hidden;k.setAttribute('aria-expanded',!f.hidden)};
   if(la)m('b',f,g?g[1]:spruch);if(fest)m('p',f,fest[1]);
-  const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}
-  stilwahl(m('div',f,'','stil'))}
+  const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
 if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';document.documentElement.dataset.stil=STIL;leisten();
 stilwahl(document.querySelector('.unten .stil'));stilwahl(document.querySelector('#intro .stil'),1);
+const SK=document.querySelector('.stilknopf'),SF=document.querySelector('.stilfeld'),feld=z=>{SF.hidden=!z;SK.setAttribute('aria-expanded',z)};stilwahl(SF.querySelector('.stil'),1);
+SK.onclick=()=>feld(SF.hidden);SF.addEventListener('click',e=>{if(e.target.closest('button'))feld(false)});document.addEventListener('click',e=>{if(!e.target.closest('.wahl'))feld(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')feld(false)});
 // Das Wetter der letzten Wochen bleibt auf dem Gerät, damit ältere Blätter ihr Bild behalten
 let ALTWETTER={};try{ALTWETTER=JSON.parse(localStorage.wetter||'{}')}catch(e){}
 D.forEach(a=>wetter(a.querySelector('.wx'),ALTWETTER[a.dataset.d]||null));
 // Vor dem ersten Blatt steht das heutige Wetter schon auf dem ersten Blatt.
+// Testleiste oben, nur in der Testzeit und auf der Testseite
+let ECHT=null,TW=null;
+if(TESTZEIT){const t=m('div',document.body,'','test');document.body.prepend(t);
+  if(!TESTSEITE){const b=m('button',t,TEST?'Nur heute zeigen':'Alle Tage ansehen');b.onclick=()=>{try{localStorage.alletage=TEST?'0':'1'}catch(e){}location.reload()}}
+  TW=m('select',t);TW.setAttribute('aria-label','Wetter zum Testen');[['Echtes Wetter',''],['Sonne',[0,-4,3,0,10]],['Wolken',[3,1,5,20,15]],['Regen',[63,3,7,90,20]],['Schnee',[73,-3,1,80,20]],['Nebel',[45,-1,3,10,5]],['Sturm',[61,5,9,70,85]],['Gewitter',[95,4,11,80,50]]].forEach(([n,w])=>TW.add(new Option(n,w?JSON.stringify(w):'')));
+  TW.onchange=()=>{const w=TW.value&&JSON.parse(TW.value),d=w?{code:w[0],min:w[1],max:w[2],regen:w[3],boen:w[4]}:ECHT;D.forEach(a=>wetter(a.querySelector('.wx'),d))};
+  if(!TESTSEITE)m('small',t,'Testleiste. Sie verschwindet am 31. Dezember von selbst.')}
 const wt=heute<A[0].dataset.d?0:h;
 if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
   const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]};
   // Mit ?test bekommt jeder Tag die Vorhersage von heute, damit überall ein Bild zu sehen ist
-  (TEST?D:[D[wt]]).forEach(a=>wetter(a.querySelector('.wx'),d));if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
+  ECHT=d;if(!TW||!TW.value)(TEST?D:[D[wt]]).forEach(a=>wetter(a.querySelector('.wx'),d));if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
 // Einführung: beim ersten Start, danach über den Knopf am Ende des Blatts
 const I=document.querySelector('#intro'),IS=I.querySelector('.seiten'),IW=I.querySelector('.weiter'),IP=I.querySelector('.punkte');
 if(PRIV.name)I.querySelector('.fuer').prepend('Für '+PRIV.name+'. ');[...IS.children].forEach(()=>m('i',IP));

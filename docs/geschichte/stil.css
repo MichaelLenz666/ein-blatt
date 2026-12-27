@@ -32,7 +32,7 @@ article,.wahl,.hinweis,.farben{max-width:760px;margin-inline:auto}
 article{background:var(--papier);overflow:hidden}
 .ic{display:block;width:50px;height:50px;padding:6px;border-radius:4px;background:var(--druck);fill:var(--papier);flex:none}
 /* Tag wählen */
-.wahl{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:52px 1fr 52px;background:var(--kopf);color:var(--auf)}
+.wahl{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:44px 1fr 44px 50px;background:var(--kopf);color:var(--auf)}
 .wahl button,.wahl select{font:500 17px "Alegreya Sans",system-ui,sans-serif;min-height:50px;border:0;background:none;color:inherit;text-align:center;text-align-last:center;appearance:none;cursor:pointer}
 .wahl option{color:#111;background:#fff}.wahl button{font-size:28px;line-height:1}.wahl button:disabled{opacity:.35}
 .hinweis{padding:10px 20px;font-size:16px}
@@ -66,6 +66,9 @@ article{background:var(--papier);overflow:hidden}
 .stil button[aria-pressed=true]{background:#2a1a0e;border-color:#2a1a0e;color:#f9ecd2}.wx[data-stil=schlicht] .stil button[aria-pressed=true]{background:var(--zweit);border-color:var(--zweit);color:#1b1b1b}
 .kal{margin:0;padding:14px 24px 22px;display:grid;grid-template-columns:5fr 7fr;gap:0 16px;grid-auto-flow:column;grid-template-rows:auto auto;font-size:18px;line-height:1.25}
 .kal dt{font-size:15px;opacity:.78}.kal dd{margin:0}.kal small{display:block;margin-top:4px;color:inherit}[data-stil=mittelalter] .kal dd{font:700 20px/1.2 UnifrakturCook,Alegreya,serif}[data-stil=karte] .kal dd{font:italic 20px/1.2 "IM Fell",Georgia,serif}[data-stil=karte] .kal dt{font:16px/1.4 "IM Fell",Georgia,serif}.kal small,[data-stil] .kal small{font:16px/1.35 "Alegreya Sans",system-ui,sans-serif}
+.stilknopf{border-left:1px solid color-mix(in srgb,currentColor 22%,transparent)!important}.stilknopf svg{display:block;width:24px;height:24px;margin:auto;fill:currentColor}
+.stilfeld{position:absolute;top:100%;left:0;right:0;padding:12px 20px 20px;background:var(--blatt);box-shadow:0 14px 22px -12px #0007}.stilfeld p{margin:0;font-weight:700;font-size:18px}.wahl .stil button{font:500 16px/1.1 "Alegreya Sans",system-ui,sans-serif;border:1px solid currentColor;min-height:42px}.wahl .stil button[aria-pressed=true]{background:#2a1a0e}
+.test{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:9px 16px;background:#fff;color:#1b1b1b;border-bottom:1px solid #1b1b1b}.test button,.test select{font:500 16px "Alegreya Sans",system-ui,sans-serif;min-height:42px;padding:4px 12px;border:1px solid #1b1b1b;border-radius:4px;background:#fff;color:#1b1b1b}.test small{flex:1 0 100%;text-align:center;font-size:14px}
 /* Rubriken */
 section{padding:30px 24px 34px;border-top:1px solid var(--line);position:relative}
 section>header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
