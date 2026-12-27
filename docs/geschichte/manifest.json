@@ -820,7 +820,7 @@
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
   "index.html": "b7f236d9271d1352d05b88e904d0d93c6f0144c2f8d2e639daf5d08556b3d7f1",
-  "lesen.js": "ae867a37bd8cef9209ccc15ea51408946c2cceddd45dfc886e6add5f0fe7ff16",
+  "lesen.js": "39307bd44aecb9f857eb24ddf0a9c83d41d047590e0ee113e045fe3f3f653f9a",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
   "schrift/alegreya-latin-800-normal.woff2": "25b3753f7fa97d371c0e09b6b66c6d7c12b2adbffec8f84325757975ca02fabe",
@@ -832,8 +832,16 @@
   "schrift/alegreya-sans-latin-ext-400-normal.woff2": "cb0696b11e44e6c955c093b69b9d6ae1d660a04cc64cf55d100f5c89987b156c",
   "schrift/alegreya-sans-latin-ext-500-normal.woff2": "8beb0dda8b574d7296b2ee84a891483940d7c26a90f56fe7d5cd2cd19c4d71a6",
   "schrift/alegreya-sans-latin-ext-700-normal.woff2": "1214c1f4747fe6c08dfe6e592967af267fa540427da9d4b185857f38dfe522b3",
-  "stil.css": "7bc8e655c3314eb14910823a97836391c4f2d1910e8d339f620623909d8920e6"
+  "stil.css": "30e09a803bdd869738af1f49ef345fb1185d44542a286766842c96ac63c03155",
+  "wetterbild/gewitter.webp": "e2cba1289b62238bce1f498c7dc8cd5c21aaac87b5df6ed5648e51674ed42a61",
+  "wetterbild/nebel.webp": "e73e1f974726b6ac0bbf3707f5118c399ae85189cc27517d0217d1160cc3b886",
+  "wetterbild/pergament.webp": "06ebf20b5a055321de5c7ca45ac87e9a7f44e6cb9cec4facf7297791db8b13b4",
+  "wetterbild/regen.webp": "842ca743499b050279ea7bbbf583d1888abd49225c7dd0bd7ffaac44b207b1f0",
+  "wetterbild/schnee.webp": "f81d02cdff39085e608e1c0739fbc11d02ac6ecf1ca5986db66d325e542b83c3",
+  "wetterbild/sonne.webp": "29aa7439ab11731e8cf388ab38dae3cc6407a84297dbef46f453049a2262bd9f",
+  "wetterbild/sturm.webp": "93a962be36105a13ad314249858ae58603e7e9b71e11ead137ba2bc787b7a76e",
+  "wetterbild/wolken.webp": "84873fc44dda4a2c50221c19e8140814b2a8d545885b0e188ee536ecb9f350f9"
  },
  "minApp": 1,
- "version": 20
+ "version": 21
 }
