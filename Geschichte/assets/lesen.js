@@ -67,9 +67,38 @@ BILD.karte.sturm=[BILD.karte.regen[0]];
 const WOLKE='M18 44a10 10 0 0 1 1-20 14 14 0 0 1 27-2 11 11 0 0 1 1 22z',ZEICHEN={sonne:'M32 20a12 12 0 1 0 .1 0zM32 6v7M32 51v7M6 32h7M51 32h7M14 14l5 5M45 45l5 5M14 50l5-5M45 19l5-5',wolken:WOLKE,regen:WOLKE+'M22 50l-3 8M33 50l-3 8M44 50l-3 8',schnee:WOLKE+'M21 53v.1M32 53v.1M43 53v.1M26 60v.1M38 60v.1',gewitter:WOLKE+'M34 46l-6 8h8l-6 8',nebel:'M12 22h30M20 32h32M10 42h34M24 52h22',sturm:'M8 26h30a7 7 0 1 0-7-7M8 36h42a7 7 0 1 1-7 7M8 46h20a6 6 0 1 1-6 6'};
 const STILE=[['mittelalter','Mittelalter'],['karte','Alte Landkarte'],['schlicht','Schlicht']];let STIL='mittelalter';try{STIL=localStorage.wetterstil||STIL}catch(e){}
 // d: Vorhersage oder null. Ohne Vorhersage zeigt der Kasten nur an Anlässen ein Bild.
-// An Anlässen (MM-TT) bleibt das Festbild, das Wetter kommt als Gast dazu: [Datei, Satz, Breite in Prozent]; Regen, Schnee und Nebel liegen zusätzlich über dem Bild (stil.css, .fall)
-const GAST={mittelalter:{sonne:['gast-sonne','Die Sonne ist da, hält sich aber die Ohren zu.',23],wolken:['gast-wolken','Ein Wolkenschaf hat die Herde verloren.',26],regen:['gast-wolken','Das Wolkenschaf ist leider undicht.',26],schnee:['gast-schnee','Der Mann im Schneeball war nicht eingeladen.',19],nebel:['gast-nebel','Im Nebel steht noch ein Ritter.',24],sturm:['gast-sturm','Fisch und Gans kommen mit dem Wind.',27],gewitter:['gast-gewitter','Der Donner hat seine eigene Trommel dabei.',30]},
-karte:{sonne:['gast-karte-sonne','Die Sonne ist bester Laune.',30],wolken:['gast-karte-wolken','Der Himmel schläft heute aus.',32],regen:['gast-karte-regen','Diese Wolke ist undicht.',30],schnee:['gast-karte-schnee','Der Eisbär war nicht eingeladen.',27],nebel:['gast-karte-nebel','Im Nebel steht noch eine Giraffe.',34],sturm:['gast-karte-sturm','Der Wind hat heute dicke Backen.',36],gewitter:['gast-karte-gewitter','Da oben trommelt jemand mit.',37]}};
+// An Anlässen (MM-TT) gibt es das Festbild je Wetterlage als eigene Zeichnung: Datei <Festbild>-<Lage>.webp, dazu [Bildbeschreibung, Wettersatz]. Fehlt eine Lage, gilt ERSATZ
+const ERSATZ={gewitter:'sturm',sturm:'regen',nebel:'wolken'};
+const FEST={mittelalter:{
+'12-31':{sonne:['Festtafel vor einer großen Sonne: Der gekrönte Hase trägt einen Strohhut, auf dem Helm des Ritters brät ein Ei, der Käse zerläuft über das Tischtuch.','Auf dem Ritter brät schon ein Ei.'],
+wolken:['Festtafel unter müden Wolkengesichtern: Der Ritter rührt mit dem Löffel in einer Wolke, eine kleine Wolke sitzt auf einem Schemel am Tisch und trinkt mit.','Eine Wolke hat sich einfach dazugesetzt.'],
+regen:['Festtafel im Regen: Der Hase sitzt unter einem Baldachin, der Bischofsmütze des Affen läuft das Wasser über, unter dem Tisch schwimmen Enten.','Der Wein wird heute von allein mehr.'],
+schnee:['Verschneite Festtafel voller Eiszapfen: Alle tragen Schals, zwischen Hase und Ritter steht ein Schneemann, der Hund zieht den Schinken auf einem Schlitten.','Der Schneemann hat keine Einladung, aber einen Platz.'],
+nebel:['Festtafel im Nebel: Nur die Gäste ragen heraus, zwischen den Tellern fährt ein kleines Segelschiff, der Ritter hält eine Laterne hoch.','Zwischen den Tellern kommt ein Schiff durch.'],
+sturm:['Festtafel im Sturm: Braten, Brot, Käse und Bischofsmütze fliegen davon, der Ritter hält sich waagerecht am Tisch fest.','Der Braten ist schon unterwegs.']},
+'01-01':{sonne:['Janus trinkt mit beiden Gesichtern vor einer Sonne, die ebenfalls zwei Gesichter hat. Das alte Jahr geht gebückt zur Tür hinaus, das neue reitet als kleiner König auf einer Schnecke herein.','Auch die Sonne hat heute zwei Gesichter.'],
+wolken:['Janus trinkt unter Wolken mit Gesichtern. Ein Affe steht auf der Leiter und fegt die Wolken, das neue Jahr reitet mit einer Rakete auf der Schnecke herein.','Der Affe fegt schon einmal den Himmel.'],
+regen:['Janus trinkt im Regen, ein Affe hält ihm ein großes Blatt über die Köpfe. Der Hund sitzt im Waschzuber, das neue Jahr reitet mit Schirm auf der Schnecke durchs Wasser.','Das neue Jahr hat an den Schirm gedacht.'],
+schnee:['Janus sitzt im Schnee, beide Köpfe teilen sich einen Schal. Unter dem Tisch steht ein Schneemann mit zwei Gesichtern, die Schnecke trägt Mütze und Stiefel.','Ein Schal reicht für beide Gesichter.']},
+'01-06':{sonne:['Die Heiligen Drei Könige reiten auf Schnecke, Strauß und Fisch mit Beinen und halten die Hand vor die Augen. Eine riesige Sonne schielt auf den Stern, der mit verschränkten Armen vorangeht.','Der Stern hat heute Konkurrenz.'],
+wolken:['Die Heiligen Drei Könige reiten durch Wolken und Dunst, einer verschwindet mit dem Arm darin. Der Stern geht mit einer Laterne voran.','Heute braucht sogar der Stern eine Laterne.'],
+regen:['Die Heiligen Drei Könige reiten durch den Regen, einer gießt das Wasser aus seinem Goldgefäß. Der Stern trägt eine Kapuze und wringt sich aus, ein Hase zieht die Schatztruhe.','Der Stern ist nass bis auf die Zacken.'],
+schnee:['Die Heiligen Drei Könige reiten in Schals durch den Schnee. Der Stern trägt Handschuhe und Eiszapfen, ein Hase zieht die Schatztruhe auf dem Schlitten.','Der Stern trägt heute Handschuhe.']}},
+karte:{
+'12-31':{sonne:['Festtafel auf der Landkarte vor einer großen Sonne. Die Gäste sitzen unter Hüten und dem eigenen Riesenfuß, der Elefant liegt mit der Pastete auf dem Rücken im Schatten.','Der Elefant macht erst einmal Pause.'],
+wolken:['Festtafel auf der Landkarte unter dicken Wolken, in denen die Windköpfe schlafen. Auf den Hügeln stehen Leute auf Leitern und strecken sich nach den Wolken.','Von der Leiter kommt man fast heran.'],
+regen:['Festtafel auf der Landkarte im Regen: Hinten feiern die Gäste in Booten weiter, der Elefant hält einen Schirm über die Pastete, aus den Trompeten läuft Wasser.','Wer hinten sitzt, braucht heute ein Boot.'],
+schnee:['Verschneite Festtafel auf der Landkarte: Der Elefant bringt die Pastete auf Skiern, vor der Stadt laufen Leute Schlittschuh, das Walross badet im Eis.','Der Elefant ist auf Skiern gekommen.'],
+nebel:['Festtafel auf der Landkarte im Nebel: Vom Walross sind nur die Stoßzähne zu sehen, dahinter ragen Pastete, Türme und eine Giraffe heraus.','Vom Walross sieht man nur noch die Zähne.'],
+sturm:['Festtafel auf der Landkarte im Gewittersturm: Der Elefant mit der Pastete und ein Mann mit riesigen Ohren heben ab, der Löwe hat eine wehende Mähne und keine Krone mehr.','Der Elefant ist abgehoben, die Pastete hält.']},
+'01-01':{sonne:['Entdecker landen bei Sonnenschein an einer Küste, hinter der die Karte noch leer ist. Ein Mann mit riesigen Ohren fächelt ihnen Luft zu, ein anderer liegt im Schatten seines Fußes.','Mit großen Ohren kann man auch fächeln.'],
+wolken:['Entdecker landen unter tief hängenden Wolken. Die Bewohner heben die Wolkendecke mit Händen und Fuß an, einer der Entdecker schaut durchs Fernrohr.','Einer hebt schon einmal die Wolken an.'],
+regen:['Entdecker landen im strömenden Regen, der Kartograf zeichnet trotzdem. Ein Mann mit riesigen Ohren hat sie sich als Dach über den Kopf geklappt.','Große Ohren halten den Kopf trocken.'],
+schnee:['Entdecker landen in einer verschneiten Gegend. Neben dem Kartografen steht ein Schneemann, die Bewohner haben sich in Ohren und Strickzeug gewickelt.','Der Schneemann war zuerst da.']},
+'01-06':{sonne:['Die Heiligen Drei Könige beugen sich auf Kamel, Pferd und Elefant über eine riesige Karte. Hinter ihnen lacht eine große Sonne, daneben schmollt der Stern.','Die Sonne strahlt, der Stern ist beleidigt.'],
+wolken:['Die Heiligen Drei Könige suchen mit einer Laterne auf ihrer riesigen Karte. Der Stern steckt halb in den Wolken, ein Begleiter hält mit dem Fernrohr nach ihm Ausschau.','Der Stern steckt in den Wolken fest.'],
+regen:['Die Heiligen Drei Könige streiten im Regen über der durchnässten Karte. Der Elefant hält den Schirm lieber über den Begleiter, der seinen Stiefel ausleert.','Die Karte läuft aus, die Könige zeigen weiter.'],
+schnee:['Die Heiligen Drei Könige fegen den Schnee von ihrer riesigen Karte. Der Elefant trägt Ohrenschützer, das Kamel Stiefel, am Weg steht ein Schneemann.','Der Schneemann kennt den Weg auch nicht.']}}};
 function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=d&&LAGE(d.code,d.boen);
   const tag=x.closest('article').dataset.d,mt=tag.slice(5),stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter',B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
   x.d=d;x.hidden=!d&&!BILD.mittelalter[mt];if(x.hidden)return;
@@ -78,10 +107,10 @@ function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)
     m('strong',a,(Math.round(d.min)+' bis '+Math.round(d.max)+' °C').replace(/-(?=\d)/g,'−'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
     m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');
     if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
-  if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+datei+'.webp';i.alt=alt;
-    const gast=d&&BILD[stil][mt]&&GAST[stil][lage];if(gast){if(gast[0]){const f=m('img',o,'','gast');f.src='wetterbild/'+gast[0]+'.webp';f.alt='';f.style.width=gast[2]+'%'}if(/regen|schnee|nebel/.test(lage))m('div',o,'','fall '+lage)}
+  const F=d&&FEST[stil]&&FEST[stil][mt];let fl=lage;while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
+  if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp';i.alt=fest?fest[0]:alt;
     const la=g?g[0]:latein;if(la)m('i',u,la).lang='la';m('b',u,g?g[1]:spruch);
-    if(gast)m('p',u,gast[1]);
+    if(fest)m('p',u,fest[1]);
     const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url}
   const s=m('div',u,'','stil');s.setAttribute('role','group');s.setAttribute('aria-label','Stil des Wetterbilds');
   STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
