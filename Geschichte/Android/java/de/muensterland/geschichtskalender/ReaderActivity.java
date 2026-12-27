@@ -3,10 +3,14 @@ package de.muensterland.geschichtskalender;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
+import android.webkit.ConsoleMessage;
+import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
@@ -20,19 +24,20 @@ import java.util.Locale;
 
 public final class ReaderActivity extends Activity {
     private static final String HOST = "geschichtskalender.invalid";
+    // Hintergrund hinter den Systemleisten: oben Kopffarbe, unten Farbe der Symbolleiste.
+    private final GradientDrawable rand = new GradientDrawable();
     private WebView reader;
     private WebUpdater web;
     private volatile boolean updateReady;
     private volatile boolean foreground;
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        getWindow().getDecorView().setSystemUiVisibility(
-                View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+        leisten(0xFF143A5E, 0xFFFFFFFF);
         reader = new WebView(this);
         if (Build.VERSION.SDK_INT >= 30) {
             getWindow().setDecorFitsSystemWindows(false);
             FrameLayout safeContent = new FrameLayout(this);
-            safeContent.setBackgroundColor(0xFFDFE5E1);
+            safeContent.setBackground(rand);
             safeContent.addView(reader, new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
             // Anonyme Klasse statt Lambda: kein invoke-custom im Dex nötig.
@@ -56,6 +61,15 @@ public final class ReaderActivity extends Activity {
         reader.getSettings().setBuiltInZoomControls(true);
         reader.getSettings().setDisplayZoomControls(false);
         web = new WebUpdater(this);
+        // Die Seite meldet ihre Farben („leisten #143a5e #ffffff“), damit die Systemleisten zum Farbthema passen.
+        reader.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onConsoleMessage(ConsoleMessage message) {
+                String text = message.message();
+                if (text == null || !text.matches("leisten #[0-9a-fA-F]{6} #[0-9a-fA-F]{6}")) return false;
+                leisten(Color.parseColor(text.substring(8, 15)), Color.parseColor(text.substring(16)));
+                return true;
+            }
+        });
         reader.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
@@ -92,6 +106,17 @@ public final class ReaderActivity extends Activity {
             reader.loadUrl("https://" + HOST + "/index.html");
         startUpdate(true);
     }
+    @SuppressWarnings("deprecation")
+    private void leisten(int oben, int unten) {
+        getWindow().setStatusBarColor(oben);
+        getWindow().setNavigationBarColor(unten);
+        rand.setColors(new int[] {oben, oben, unten, unten});
+        getWindow().getDecorView().setSystemUiVisibility((hell(oben) ? View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR : 0)
+                | (hell(unten) ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0));
+    }
+    private static boolean hell(int farbe) {
+        return Color.red(farbe) * 299 + Color.green(farbe) * 587 + Color.blue(farbe) * 114 > 150000;
+    }
     private static boolean isLocal(Uri uri) {
         return "https".equals(uri.getScheme()) && HOST.equals(uri.getHost()) && uri.getPort() == -1;
     }
@@ -102,6 +127,7 @@ public final class ReaderActivity extends Activity {
         if (p.endsWith(".css")) return "text/css";
         if (p.endsWith(".jpg") || p.endsWith(".jpeg")) return "image/jpeg";
         if (p.endsWith(".png")) return "image/png";
+        if (p.endsWith(".webp")) return "image/webp";
         if (p.endsWith(".woff2")) return "font/woff2";
         return "text/html";
     }

@@ -14,7 +14,10 @@ function register(a){R.replaceChildren(...[...a.querySelectorAll('section[data-i
   u.setAttribute('href','#i-'+s.dataset.i);v.append(u);b.append(v);b.setAttribute('aria-label',s.dataset.t);b.title=s.dataset.t;b.onclick=()=>s.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});b.s=s;return b}));markiere()}
 function markiere(){let n=null;for(const b of R.children)if(b.s.getBoundingClientRect().top<innerHeight*.45)n=b;for(const b of R.children)b.setAttribute('aria-current',b===n)}
 addEventListener('scroll',markiere,{passive:true});
-const F=[...document.querySelectorAll('.farben button')],farbe=f=>{document.documentElement.dataset.farbe=f;F.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));try{localStorage.farbe=f}catch(e){}};
+// Der App die Farben für die Systemleisten melden (ReaderActivity.onConsoleMessage).
+function leisten(){const s=getComputedStyle(document.documentElement),f=n=>s.getPropertyValue(n).trim().replace(/^#(.)(.)(.)$/,'#$1$1$2$2$3$3');console.log('leisten '+f('--kopf')+' '+f('--papier'))}
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',leisten);
+const F=[...document.querySelectorAll('.farben button')],farbe=f=>{document.documentElement.dataset.farbe=f;F.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));try{localStorage.farbe=f}catch(e){}leisten()};
 F.forEach(b=>b.onclick=()=>farbe(b.dataset.f));farbe(document.documentElement.dataset.farbe||'blau');
 const D=A.filter(a=>TEST||a.dataset.d<=heute);if(!D.length)D.push(A[0]);
 D.forEach(a=>S.add(new Option(a.querySelector('header p').textContent,a.dataset.d)));

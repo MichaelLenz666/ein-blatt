@@ -820,7 +820,7 @@
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
   "index.html": "b7f236d9271d1352d05b88e904d0d93c6f0144c2f8d2e639daf5d08556b3d7f1",
-  "lesen.js": "9e7a9e854bb2cfbcbaf3d90ed005af7390f6a4b3dea895eadaf8d924c7a2e327",
+  "lesen.js": "ae867a37bd8cef9209ccc15ea51408946c2cceddd45dfc886e6add5f0fe7ff16",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
   "schrift/alegreya-latin-800-normal.woff2": "25b3753f7fa97d371c0e09b6b66c6d7c12b2adbffec8f84325757975ca02fabe",
@@ -835,5 +835,5 @@
   "stil.css": "7bc8e655c3314eb14910823a97836391c4f2d1910e8d339f620623909d8920e6"
  },
  "minApp": 1,
- "version": 19
+ "version": 20
 }
