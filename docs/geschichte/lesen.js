@@ -32,30 +32,55 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)tagPruefen
 const W=c=>c<1?'sonnig':c<2?'meist sonnig':c<3?'teils bewölkt':c<4?'bedeckt':c<50?'neblig':c===56||c===57||c===66||c===67?'gefrierender Regen':c<68?'Regen':c<78?'Schnee':c<83?'Schauer':c<87?'Schneeschauer':'Gewitter';
 // Wetterbild nach Wettercode und Böen (km/h)
 const LAGE=(c,b)=>c>94?'gewitter':c>70&&c<78||c===85||c===86?'schnee':b>=60?'sturm':c>50?'regen':c>44?'nebel':c>1?'wolken':'sonne';
-const VB='Mit KI gezeichnet. Echtes Vorbild: ',MBH='https://weirdmedievalguys.substack.com/p/how-to-interpret-medieval-marginalia';
-// [Bildbeschreibung, Spruch, echtes Vorbild, Link]
-const BILD={
-regen:['Ein Hase mit Lanze reitet auf einer Schnecke mit Männerkopf gegen einen Kopf auf zwei Beinen. Es regnet Frösche.','Der Hase ist im Vorteil.','Reiter auf einer Schnecke mit Männerkopf, Brevier des Renaud de Bar, Metz, um 1302',MBH],
-sturm:['Ein Tier mit Bischofskopf bläst mit dem Hinterteil Trompete. Ein Mönch klammert sich an einen Baum, ein Fisch mit Beinen fliegt davon.','Der Wind kommt heute von hinten.','Trompete am Hinterteil, Maastrichter Stundenbuch, Lüttich, frühes 14. Jahrhundert',MBH],
-schnee:['Ein Hasengericht verurteilt einen Jäger, der in einem riesigen Schneeball steckt.','Das Urteil lautet: noch eine Stunde.','Hasen richten einen Jäger, Smithfield-Dekretalen, London, um 1340','https://www.bl.uk/stories/blogs/posts/medieval-killer-rabbits-when-bunnies-strike-back'],
-sonne:['Ein Mann mit dem Gesicht auf der Brust fächelt sich Luft zu, die Sonne geht zu Fuß, ein Affe im Bischofsgewand reitet auf einem Strauß.','Wer keinen Kopf hat, braucht keinen Hut.','Affe auf einem Strauß, Rutland-Psalter, England, um 1260','https://smarthistory.org/rutland-psalter'],
-nebel:['Aus dem Nebel ragen ein Kopf auf einem Vogelhals, zwei Beine, ein Ritterhelm und eine Katze mit Laterne.','Die Katze hat auch keine Ahnung.'],
-gewitter:['Ein blauer Dämon mit einem zweiten Gesicht am Bauch wirft Blitze. Ein Ritter und ein Schwein im Nonnenschleier sitzen unter dem Tisch.','Unter dem Tisch ist noch Platz.','Dämon mit zweitem Gesicht am Leib, Handschrift Douce 134, Oxford',MBH],
-wolken:['Ein Fisch mit Hirtenstab treibt Wolken mit Schafsbeinen und mürrischen Gesichtern vor sich her.','Die Herde zieht durch.']};
-// Überschrift im Mittelalterstil, der Spruch aus BILD steht als Übersetzung darunter
-const LATEIN={regen:'Lepus praevalet.',sturm:'Ventus hodie a tergo flat.',schnee:'Sententia: adhuc una hora.',sonne:'Cui caput deest, petaso non eget.',nebel:'Ne feles quidem scit.',gewitter:'Sub mensa adhuc locus est.',wolken:'Grex transit.'};
+const MBH='https://weirdmedievalguys.substack.com/p/how-to-interpret-medieval-marginalia',WIKI='https://de.wikipedia.org/wiki/';
+// Bilder je Stil. Schlüssel: Wetterlage oder Anlass (MM-TT, geht vor). Mehrere Bilder wechseln sich täglich ab.
+// [Datei, Bildbeschreibung, Spruch, lateinische Überschrift, echtes Vorbild, Link]
+const BILD={mittelalter:{
+regen:[['regen','Ein Hase mit Lanze reitet auf einer Schnecke mit Männerkopf gegen einen Kopf auf zwei Beinen. Es regnet Frösche.','Der Hase ist im Vorteil.','Lepus praevalet.','Reiter auf einer Schnecke mit Männerkopf, Brevier des Renaud de Bar, Metz, um 1302',MBH],
+['regen-2','Ein Fuchs im Bischofsgewand predigt von einer trockenen Kanzel. Die Gänse stehen im Regen, eine hält sich ein Buch über den Kopf. Ein Affe sammelt ihre Federn ein.','Der Fuchs predigt, die Gänse werden nass.','Vulpes praedicat, anseres madent.','Fuchs als Bischof predigt den Vögeln, Smithfield-Dekretalen, London, um 1340','https://talesoftimesforgotten.com/2019/12/02/whats-up-with-all-those-weird-doodles-in-the-smithfield-decretals/']],
+sturm:[['sturm','Ein Tier mit Bischofskopf bläst mit dem Hinterteil Trompete. Ein Mönch klammert sich an einen Baum, ein Fisch mit Beinen fliegt davon.','Der Wind kommt heute von hinten.','Ventus hodie a tergo flat.','Trompete am Hinterteil, Maastrichter Stundenbuch, Lüttich, frühes 14. Jahrhundert',MBH]],
+schnee:[['schnee','Ein Hasengericht verurteilt einen Jäger, der in einem riesigen Schneeball steckt.','Das Urteil lautet: noch eine Stunde.','Sententia: adhuc una hora.','Hasen richten einen Jäger, Smithfield-Dekretalen, London, um 1340','https://www.bl.uk/stories/blogs/posts/medieval-killer-rabbits-when-bunnies-strike-back']],
+sonne:[['sonne','Ein Mann mit dem Gesicht auf der Brust fächelt sich Luft zu, die Sonne geht zu Fuß, ein Affe im Bischofsgewand reitet auf einem Strauß.','Wer keinen Kopf hat, braucht keinen Hut.','Cui caput deest, petaso non eget.','Affe auf einem Strauß, Rutland-Psalter, England, um 1260','https://smarthistory.org/rutland-psalter'],
+['sonne-2','Ein Esel singt zur Harfe, ein Schwein spielt Dudelsack, eine Katze Orgel, ein Mönch bläst in eine Gans. Eine Schnecke klatscht, die Sonne hält sich die Ohren zu.','Der Esel singt, die Sonne bleibt trotzdem.','Asinus canit, sol tamen manet.','Musizierender Esel, Stundenbuch W.102, England, spätes 13. Jahrhundert','https://publicdomainreview.org/collection/music-in-the-margins-the-funeral-of-reynard-the-fox-13th-century/']],
+nebel:[['nebel','Aus dem Nebel ragen ein Kopf auf einem Vogelhals, zwei Beine, ein Ritterhelm und eine Katze mit Laterne.','Die Katze hat auch keine Ahnung.','Ne feles quidem scit.']],
+gewitter:[['gewitter','Ein blauer Dämon mit einem zweiten Gesicht am Bauch wirft Blitze. Ein Ritter und ein Schwein im Nonnenschleier sitzen unter dem Tisch.','Unter dem Tisch ist noch Platz.','Sub mensa adhuc locus est.','Dämon mit zweitem Gesicht am Leib, Handschrift Douce 134, Oxford',MBH]],
+wolken:[['wolken','Ein Fisch mit Hirtenstab treibt Wolken mit Schafsbeinen und mürrischen Gesichtern vor sich her.','Die Herde zieht durch.','Grex transit.'],
+['wolken-2','Eine mürrische Wolke liegt krank im Bett. Ein Affe als Arzt prüft eine Flasche, in der ein Wölkchen schwebt, ein Storch fühlt den Puls, ein Igel bringt Suppe.','Der Arzt ist sich nicht sicher.','Medicus dubitat.']],
+'12-31':[['fest','Ein gekrönter Hase hebt an der Festtafel den Becher. Mit ihm feiern eine Schnecke mit Männerkopf, ein Affe als Bischof, ein Ritter mit geschlossenem Visier und ein Mann mit dem Gesicht auf der Brust. Ein Fisch auf zwei Beinen bringt die Pastete.','Das Jahr geht, die Gäste bleiben.','Annus abit, convivae manent.']],
+'01-01':[['neujahr','Janus mit zwei Gesichtern trinkt aus zwei Bechern zugleich. Links geht das alte Jahr als gebückter Greis, rechts reitet das neue als Kind auf einer Schnecke herein. Unter dem Tisch liegt ein Hase mit verbundenem Kopf.','Janus trinkt doppelt.','Ianus bis bibit.','Janus mit zwei Köpfen an der Tafel, Stundenbuch M.264, Frankreich, um 1400','https://ica.themorgan.org/manuscript/page/1/112428']],
+'01-06':[['dreikoenig','Die Heiligen Drei Könige reiten auf einer Schnecke, einem Strauß und einem Fisch mit vier Beinen. Der Stern geht zu Fuß voraus und winkt ungeduldig.','Der Stern hat es eilig, die Könige nicht.','Stella festinat, reges non item.']]},
+karte:{
+regen:[['karte-sturm','Alte Seekarte: Zwei Windköpfe pusten sich gegenseitig an, dazwischen kämpft ein Schiff. Im Meer ein Schwein mit Fischschwanz, das seinen Hut festhält, ein Wal mit Löwenpranken, ein Riesenhummer mit einem Schwimmer in der Schere und ein lesender Meermönch.','Der Meermönch liest erst noch das Kapitel zu Ende.','','Islandkarte von Abraham Ortelius, Ausgabe 1612','https://blogs.loc.gov/maps/2022/05/mapping-the-land-of-fire-and-ice/'],
+['karte-regen-2','Das Land steht unter Wasser. Auf dem höchsten Berg liest Noah vor der Arche seine Liste vor, Giraffen, Schnecken, Einhörner und Schweine stehen an. Ein Mann mit Hundekopf rudert im Zuber vorbei.','Drei Schweine? Noah zählt lieber noch einmal nach.','']],
+schnee:[['karte-schnee','Verschneite Landkarte: Männer mit riesigen Ohren wickeln sich in ihre Ohren ein, einer segelt mit ihnen auf Knochen über das Eis. Ein Herr fährt Ski hinter einem Rentier, ein Eisbär soll am Stadttor seine Papiere zeigen.','Große Ohren sind im Winter viel wert.','','Ohrenmensch in Schedels Weltchronik, 1493',WIKI+'Panotier']],
+sonne:[['karte-sonne','Auf der Landkarte liegen Menschen mit nur einem Bein auf dem Rücken und halten ihren riesigen Fuß als Sonnenschirm über sich. Ein Kamel nimmt ein Fußbad, die Sonne lächelt.','Den Schatten macht hier jeder selbst.','','Schattenfüßler in Schedels Weltchronik, 1493',WIKI+'Skiapoden'],
+['karte-sonne-2','Ein Kartograf zeichnet auf einer Leiter einen Elefanten fertig, der einen Trompetenrüssel, winzige Ohren und eine Burg auf dem Rücken hat. Ein Nashorn in Ritterrüstung wartet als Nächstes.','Der Zeichner hat noch nie einen gesehen.','','Rhinocerus von Albrecht Dürer, 1515',WIKI+'Rhinocerus']],
+nebel:[['karte-nebel','Die Landkarte löst sich nach rechts in Nebel und leeres Papier auf. Der Kartograf kratzt sich am Kopf, drei Wanderer gehen ins Ungewisse, vom letzten sind nur Hut und Stiefel gezeichnet.','Weiter ist der Kartograf noch nicht gekommen.','','Terra incognita auf alten Weltkarten',WIKI+'Terra_incognita']],
+gewitter:[['karte-gewitter','Eine zornige Wolke mit Bart schlägt auf zwei Pauken und wirft Blitze. Die Berge laufen auf eigenen Beinen davon, ein Hirte hält seinen am Rockzipfel fest.','Die Berge ziehen lieber um.','']],
+wolken:[['karte-wolken','Drei Windköpfe schlafen in den Wolken. Darunter stützen Bauern mit Heugabeln und Leitern die Wolken ab, damit sie nicht auf die Kirchtürme sinken.','Bitte leise, die Winde schlafen.',''],
+['karte-wolken-2','Reiter auf Kranichen treiben Wolken wie Vieh über das Land. An der Grenze prüft ein Zöllner mit der Lupe eine Wolke, dahinter stehen die nächsten an.','Die nächste Wolke bitte.','']],
+'12-31':[['karte-fest','Eine Festtafel zieht sich wie eine Straße über die Berge. Schattenfüßler, Ohrenmensch, ein Mann mit dem Gesicht auf der Brust, ein Hundekopf, ein Walross im Zuber und ein gekrönter Löwe feiern. Ein Elefant bringt die Pastete, Windköpfe blasen Trompete, über der Stadt steht ein Feuerwerk.','Heute essen alle an einem Tisch.','']],
+'01-01':[['karte-neujahr','Entdecker landen an einer Küste, hinter der die Karte noch leer ist. Der Kartograf hält die Feder bereit, einem Entdecker brummt der Kopf, die Fabelwesen des Landes reichen Eimer und Besen.','Neuland. Eingezeichnet ist noch nichts.','']],
+'01-06':[['karte-dreikoenig','Die Heiligen Drei Könige beugen sich auf Kamel, Pferd und Elefant über eine riesige Karte und zeigen in verschiedene Richtungen. Der Stern über der Stadt gähnt.','Der Stern wartet schon eine ganze Weile.','']]}};
+BILD.karte.sturm=[BILD.karte.regen[0]];
 // Schlichte Wetterzeichen, 64 × 64
 const WOLKE='M18 44a10 10 0 0 1 1-20 14 14 0 0 1 27-2 11 11 0 0 1 1 22z',ZEICHEN={sonne:'M32 20a12 12 0 1 0 .1 0zM32 6v7M32 51v7M6 32h7M51 32h7M14 14l5 5M45 45l5 5M14 50l5-5M45 19l5-5',wolken:WOLKE,regen:WOLKE+'M22 50l-3 8M33 50l-3 8M44 50l-3 8',schnee:WOLKE+'M21 53v.1M32 53v.1M43 53v.1M26 60v.1M38 60v.1',gewitter:WOLKE+'M34 46l-6 8h8l-6 8',nebel:'M12 22h30M20 32h32M10 42h34M24 52h22',sturm:'M8 26h30a7 7 0 1 0-7-7M8 36h42a7 7 0 1 1-7 7M8 46h20a6 6 0 1 1-6 6'};
-const STILE=[['mittelalter','Mittelalter'],['schlicht','Schlicht']];let STIL='mittelalter';try{STIL=localStorage.wetterstil||STIL}catch(e){}
-function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=LAGE(d.code,d.boen);
-  const stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter';
-  x.dataset.stil=stil;x.replaceChildren();const o=m('div',x,'','szene'),z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z);
-  m('strong',a,(Math.round(d.min)+' bis '+Math.round(d.max)+' °C').replace(/-(?=\d)/g,'−'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
-  m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');const u=m('div',x,'','legende');
-  if(stil==='schlicht'){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}
-  else{const [alt,spruch,vor,url]=BILD[lage],i=m('img',o);i.src='wetterbild/'+lage+'.webp';i.alt=alt;if(stil==='mittelalter')m('i',u,LATEIN[lage]).lang='la';m('b',u,spruch);const q=m('small',u,url?VB:'Mit KI gezeichnet, frei nach gotischen Randfiguren.');if(url)m('a',q,vor).href=url}
+const STILE=[['mittelalter','Mittelalter'],['karte','Alte Landkarte'],['schlicht','Schlicht']];let STIL='mittelalter';try{STIL=localStorage.wetterstil||STIL}catch(e){}
+// d: Vorhersage oder null. Ohne Vorhersage zeigt der Kasten nur an Anlässen ein Bild.
+function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=d&&LAGE(d.code,d.boen);
+  const tag=x.closest('article').dataset.d,mt=tag.slice(5),stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter',B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
+  x.d=d;x.hidden=!d&&!BILD.mittelalter[mt];if(x.hidden)return;
+  x.dataset.stil=stil;x.classList.toggle('ohne',!d);x.replaceChildren();const o=m('div',x,'','szene'),u=m('div',x,'','legende');
+  if(d){const z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z);
+    m('strong',a,(Math.round(d.min)+' bis '+Math.round(d.max)+' °C').replace(/-(?=\d)/g,'−'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
+    m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');
+    if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
+  if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+datei+'.webp';i.alt=alt;
+    const la=g?g[0]:latein;if(la)m('i',u,la).lang='la';m('b',u,g?g[1]:spruch);
+    const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url}
   const s=m('div',u,'','stil');s.setAttribute('role','group');s.setAttribute('aria-label','Stil des Wetterbilds');
-  STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
-  m('small',u,'Wetterdaten: Open-Meteo.com','daten');x.d=d;x.hidden=false}
+  STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
+  if(d)m('small',u,'Wetterdaten: Open-Meteo.com','daten')}
+D.forEach(a=>wetter(a.querySelector('.wx'),null));
 if(h>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
   const d=j.daily;wetter(D[h].querySelector('.wx'),{code:d.weather_code[0],min:d.temperature_2m_min[0],max:d.temperature_2m_max[0],regen:d.precipitation_probability_max[0],boen:d.wind_gusts_10m_max[0]})}).catch(()=>{});

@@ -27,4 +27,6 @@ Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskal
 - Die Rubriken-Icons liegen als SVG-Symbole in `texte/kunst.svg` (`i-heute`, `i-nuss` …), `bau.py` bettet sie in die Seite ein.
 - `assets/stil.css` enthält vier Farbthemen (`data-farbe` am html-Element: blau, gruen, rot, schwarz), jeweils hell und dunkel. Standard ist blau. Die Wahl am Ende der Seite wird auf dem Gerät gemerkt.
 - Das Layout davor ist der Stand b894164.
-- Wetter: `LAGE()` in `assets/lesen.js` wählt aus Wettercode und Böen eine von sieben Lagen, dazu Bild (`assets/wetterbild/`), Spruch und Vorbild in `BILD`. Stile stehen in `STILE`, die Wahl merkt sich das Gerät. Die Bilder sind mit GPT Image 2.6 (über Recraft) erzeugt, das steht auch auf der Seite. Im Mittelalterstil steht die Überschrift auf Latein (`LATEIN`, Schrift UnifrakturCook), der Spruch darunter ist die Übersetzung.
+- Wetterbild: `LAGE()` in `assets/lesen.js` wählt aus Wettercode und Böen eine von sieben Lagen. `BILD` hält je Stil (Mittelalter, Alte Landkarte) die Bilder aus `assets/wetterbild/` mit Beschreibung, Spruch, lateinischer Überschrift und echtem Vorbild. Mehrere Bilder einer Lage wechseln sich täglich ab.
+- Anlässe: Ein Schlüssel `MM-TT` in `BILD` geht vor und erscheint auch ohne Vorhersage. Ein eigener Spruch für einen Tag kommt aus `privat.js` (`spruch`), also nur in der App. Bewegliche Feste gibt es noch nicht.
+- Die Bilder sind mit GPT Image 2.6 (über Recraft) erzeugt, das steht auch auf der Seite.
