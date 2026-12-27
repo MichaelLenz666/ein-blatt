@@ -820,7 +820,8 @@
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
   "index.html": "b7f236d9271d1352d05b88e904d0d93c6f0144c2f8d2e639daf5d08556b3d7f1",
-  "lesen.js": "2bd50ce64e6d39e7658f6766d0cba96874c5a632a7cd3a091f2ab56253e1e6a3",
+  "lesen.js": "5882358b20beeb3a59856c7e18d7fd9ea6d7f6afc7ed2629aec3665e1341f60b",
+  "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
@@ -833,8 +834,10 @@
   "schrift/alegreya-sans-latin-ext-400-normal.woff2": "cb0696b11e44e6c955c093b69b9d6ae1d660a04cc64cf55d100f5c89987b156c",
   "schrift/alegreya-sans-latin-ext-500-normal.woff2": "8beb0dda8b574d7296b2ee84a891483940d7c26a90f56fe7d5cd2cd19c4d71a6",
   "schrift/alegreya-sans-latin-ext-700-normal.woff2": "1214c1f4747fe6c08dfe6e592967af267fa540427da9d4b185857f38dfe522b3",
+  "schrift/im-fell-double-pica-latin-400-italic.woff2": "183167928fea165097ebf1e8579654881cfa99e7be0746f815bc8e229bf99bab",
+  "schrift/im-fell-double-pica-latin-400-normal.woff2": "bca4d422a885a5d968bdf4831252810f73deb237fd3141b5821b2a0f838790fd",
   "schrift/unifrakturcook-latin-700-normal.woff2": "ff0cd7b4edd854691c8df41a75bc0ea68bb379e19a5d6802b49bf684873b795f",
-  "stil.css": "5304061b2df1004f77e45496531ecc7beaaf9eeb4b60d6945b1c5ca8f6240581",
+  "stil.css": "d0d735a1c502621d39a538a69142ba0a1c35c6fda5a8be7e394ad2a8bfebb09c",
   "wetterbild/dreikoenig-regen.webp": "a1b5458f731ed8c532af2dec3724d7dcf318f6b69aca5a7bfd592a6c001b8a5f",
   "wetterbild/dreikoenig-schnee.webp": "32d390c194c251ce0c9725c1a42c153c3b3ca0c13f63874f973818202d500e62",
   "wetterbild/dreikoenig-sonne.webp": "856aea041dce73173710b914721b473c6a5510a609c5245be06bdf986ab53698",
@@ -892,5 +895,5 @@
   "wetterbild/wolken.webp": "84873fc44dda4a2c50221c19e8140814b2a8d545885b0e188ee536ecb9f350f9"
  },
  "minApp": 1,
- "version": 25
+ "version": 26
 }

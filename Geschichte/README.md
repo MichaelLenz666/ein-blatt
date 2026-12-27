@@ -29,5 +29,6 @@ Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskal
 - Das Layout davor ist der Stand b894164.
 - Wetterbild: `LAGE()` in `assets/lesen.js` wählt aus Wettercode und Böen eine von sieben Lagen. `BILD` hält je Stil (Mittelalter, Alte Landkarte) die Bilder aus `assets/wetterbild/` mit Beschreibung, Spruch, lateinischer Überschrift und echtem Vorbild. Mehrere Bilder einer Lage wechseln sich täglich ab.
 - Anlässe: Ein Schlüssel `MM-TT` in `BILD` geht vor und erscheint auch ohne Vorhersage. Ein eigener Spruch für einen Tag kommt aus `privat.js` (`spruch`), also nur in der App. Bewegliche Feste gibt es noch nicht.
+- Wetterdaten im Stil Alte Landkarte: `massstab()` zeichnet die Temperatur als Kartenmaßstab mit Stechzirkel, `ALT()` wählt die Wetterwörter. Sie stehen so in Johannes Keplers Prognostica auf 1604 und 1624 (Ausgabe W. v. Dyck, Abh. Bayer. Akad. 25, 1910, bei zobodat.at). Schrift: IM Fell Double Pica (SIL OFL).
 - Wetter an Anlässen: Zu jedem Festbild gibt es je Wetterlage eine eigene Zeichnung `wetterbild/<Festbild>-<Lage>.webp`. Bildbeschreibung und Wettersatz stehen in `FEST` in `lesen.js`, fehlende Lagen regelt `ERSATZ`. Ohne Eintrag in `FEST` oder ohne Vorhersage erscheint das Festbild selbst.
 - Die Bilder sind mit GPT Image 2.6 (über Recraft) erzeugt, das steht auch auf der Seite.

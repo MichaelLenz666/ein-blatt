@@ -99,19 +99,32 @@ schnee:['Entdecker landen in einer verschneiten Gegend. Neben dem Kartografen st
 wolken:['Die Heiligen Drei Könige suchen mit einer Laterne auf ihrer riesigen Karte. Der Stern steckt halb in den Wolken, ein Begleiter hält mit dem Fernrohr nach ihm Ausschau.','Der Stern steckt in den Wolken fest.'],
 regen:['Die Heiligen Drei Könige streiten im Regen über der durchnässten Karte. Der Elefant hält den Schirm lieber über den Begleiter, der seinen Stiefel ausleert.','Die Karte läuft aus, die Könige zeigen weiter.'],
 schnee:['Die Heiligen Drei Könige fegen den Schnee von ihrer riesigen Karte. Der Elefant trägt Ohrenschützer, das Kamel Stiefel, am Weg steht ein Schneemann.','Der Schneemann kennt den Weg auch nicht.']}}};
+// Landkarte: Wetterwörter aus Johannes Keplers Prognosticum auf 1604 und 1624 (Schreibweise dort), Temperatur als Kartenmaßstab mit Stechzirkel
+const KEPLER='https://www.zobodat.at/pdf/Abhandlungen-Akademie-Bayern_25_0001-0061.pdf#page=24';
+const ALT=d=>{const c=d.code,l=LAGE(c,d.boen);return l==='gewitter'?'Donner vnd platzregen':l==='sturm'?d.regen<50?'Sturmwind':'Sturmwind vnd regen':c<2?d.max>=25?'Schön heiß':d.max>=15?'Schön vnd warm':d.max>5?'Schön vnd trucken':'Schön kalt vnd trucken':c<3?'Ein gewülck':c<4?'Trüeb wetter':c<50?'Nüblich wetter':c<56?'Ein wenig regen':c===56||c===57||c===66||c===67?'Regen vnd gefror':c<68?'Regenwetter':c<78?'Schnee':c<83?'Platzregen':'Ein frischer Schnee'};
+function massstab(min,max){const B=180,mitte=(min+max)/2,halb=Math.max(8,(max-min)*.85),X=t=>+(B/2+(t-mitte)/halb*(B/2-7)).toFixed(1),schritt=halb>14?2:1,s=document.createElementNS(SVG,'svg'),e=(n,a,t)=>{const k=document.createElementNS(SVG,n);for(const i in a)k.setAttribute(i,a[i]);if(t)k.textContent=t;s.append(k)};
+  s.setAttribute('viewBox','0 0 180 74');s.setAttribute('aria-hidden','true');const a=X(min),b=X(max),li=X(mitte-halb),re=X(mitte+halb);
+  e('rect',{x:li,y:49,width:re-li,height:7,fill:'#f7ead0'});
+  for(let t=Math.ceil((mitte-halb)/schritt)*schritt;t<mitte+halb;t+=schritt){const u=X(t),v=Math.min(X(t+schritt),re);if(t/schritt%2===0)e('rect',{x:u,y:49,width:v-u,height:7,fill:'currentColor'});if(t%5===0){e('path',{d:`M${u} 46v12`,stroke:'currentColor','stroke-width':1});e('text',{x:u,y:71,'text-anchor':'middle'},String(t).replace('-','−'))}}
+  e('rect',{x:li,y:49,width:re-li,height:7,fill:'none',stroke:'currentColor','stroke-width':1});e('rect',{x:a,y:49,width:Math.max(b-a,1.5),height:7,fill:'#a8281c',opacity:.62});
+  for(const z of[a,b]){const r=z===a?-1:1;e('path',{d:`M90 9L${90+r*4} 13L${z} 49L${90-r*1} 15z`,fill:'#c79a45',stroke:'currentColor','stroke-width':.9,'stroke-linejoin':'round'})}
+  e('circle',{cx:90,cy:9,r:5.5,fill:'#c79a45',stroke:'currentColor','stroke-width':.9});e('circle',{cx:90,cy:9,r:1.6,fill:'currentColor'});return s}
 function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=d&&LAGE(d.code,d.boen);
   const tag=x.closest('article').dataset.d,mt=tag.slice(5),stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter',B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
   x.d=d;x.hidden=!d&&!BILD.mittelalter[mt];if(x.hidden)return;
   x.dataset.stil=stil;x.classList.toggle('ohne',!d);x.replaceChildren();const o=m('div',x,'','szene'),u=m('div',x,'','legende');
   if(d){const z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z);
-    m('strong',a,(Math.round(d.min)+' bis '+Math.round(d.max)+' °C').replace(/-(?=\d)/g,'−'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
-    m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');
+    const G=Math.round,lo=G(d.min),hi=G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−');
+    if(stil==='karte'){a.className='mass';b.className='kartusche';a.append(massstab(lo,hi));m('strong',a,minus((lo<hi?lo+' biß '+hi:''+hi)+' Grad'));m('span',a,'nach Celsius, geb. 1701');
+      m('strong',b,ALT(d));m('span',b,'zu Greven');m('span',b,(lage==='schnee'?'Schnee':'Regen')+' vermuethlich:');m('span',b,d.regen+' von 100')}
+    else{m('strong',a,minus(lo+' bis '+hi+' °C'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
+    m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');}
     if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
   const F=d&&FEST[stil]&&FEST[stil][mt];let fl=lage;while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
   if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp';i.alt=fest?fest[0]:alt;
     const la=g?g[0]:latein;if(la)m('i',u,la).lang='la';m('b',u,g?g[1]:spruch);
     if(fest)m('p',u,fest[1]);
-    const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url}
+    const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
   const s=m('div',u,'','stil');s.setAttribute('role','group');s.setAttribute('aria-label','Stil des Wetterbilds');
   STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
   if(d)m('small',u,'Wetterdaten: Open-Meteo.com','daten')}
