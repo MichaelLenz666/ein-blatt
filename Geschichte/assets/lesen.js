@@ -23,7 +23,10 @@ const F=[...document.querySelectorAll('.farben button')],farbe=f=>{document.docu
 F.forEach(b=>b.onclick=()=>farbe(b.dataset.f));farbe(document.documentElement.dataset.farbe||'blau');
 const D=A.filter(a=>TEST||a.dataset.d<=heute);if(!D.length)D.push(A[0]);
 D.forEach(a=>{const t=a.querySelector('header p').textContent;S.add(new Option(innerWidth<400?t.replace(/^(\S\S)\S*,/,'$1.,'):t,a.dataset.d))});
-function zeig(i,o){A.forEach(a=>{a.hidden=a!==D[i]});S.selectedIndex=i;register(D[i]);Z.disabled=!i;V.disabled=i===D.length-1;if(o)scrollTo(0,0)}
+// Ernste Tage zeigen immer den schlichten Kopf ohne Bild. Zum Ändern hier Datum ergänzen oder streichen
+const ERNST=new Set(['2027-01-20','2027-01-27','2027-02-13','2027-02-22','2027-04-11','2027-06-10','2027-07-11','2027-07-20','2027-08-09','2027-10-10','2027-11-09','2027-11-14','2027-11-21']);
+function kopf(){const a=D.find(a=>!a.hidden),e=!!a&&ERNST.has(a.dataset.d),h=document.documentElement,k=e?'schlicht':window.stilWahl||'mittelalter';document.querySelector('.stilfeld .ernst').hidden=!e;if(h.dataset.stil!==k){h.dataset.stil=k;leisten()}}
+function zeig(i,o){A.forEach(a=>{a.hidden=a!==D[i]});S.selectedIndex=i;register(D[i]);Z.disabled=!i;V.disabled=i===D.length-1;kopf();if(o)scrollTo(0,0)}
 S.onchange=()=>zeig(S.selectedIndex,1);Z.onclick=()=>zeig(S.selectedIndex-1,1);V.onclick=()=>zeig(S.selectedIndex+1,1);
 const h=D.findIndex(a=>a.dataset.d===heute);
 zeig(h>=0?h:TEST?0:D.length-1);
@@ -111,7 +114,7 @@ function ziffern(b,stil){const z=b.dataset.z||(b.dataset.z=b.textContent);b.repl
   b.setAttribute('role','img');b.setAttribute('aria-label',z);[...z].forEach((c,i)=>{const n=i&&z[0]===c&&(c==='1'||stil==='karte')?c+'b':c,g=m('img',b);g.src=Q('ziffer/'+stil+'-'+n+'.webp');g.alt=''})}
 function stilwahl(s,bild){s.setAttribute('role','group');s.setAttribute('aria-label','Stil von Datum und Wetter');s.replaceChildren();
   STILE.forEach(([k,n])=>{const t=m('button',s,bild?'':n);if(bild){if(k!=='schlicht'){const g=m('img',t);g.src=Q('wetterbild/'+(k==='karte'?'karte-':'')+'sonne.webp');g.alt=''}m('span',t,n)}t.dataset.k=k;t.setAttribute('aria-pressed',k===STIL);t.onclick=()=>stilSetzen(k)})}
-function stilSetzen(k){STIL=k;try{localStorage.wetterstil=k}catch(e){}document.documentElement.dataset.stil=k;leisten();
+function stilSetzen(k){STIL=k;try{localStorage.wetterstil=k}catch(e){}window.stilWahl=k;kopf();
   D.forEach(a=>{const y=a.querySelector('.wx'),auf=!!y.querySelector('.info:not([hidden])');wetter(y,y.d||null);if(auf)y.querySelector('.i').click()});
   document.querySelectorAll('.stil button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
 // Lage der mitgemalten leeren Felder je Bild in Prozent: Zahlentafel [links, oben, Breite, Höhe], Wetterband [links, oben, Breite, Höhe]
@@ -162,7 +165,7 @@ const FELD={'dreikoenig-regen':[4.2,2.2,32.5,18.5,13.5,28.8,72.5,7.0],
   'sturm':[4.5,2.7,39.0,19.5,16.2,26.2,65.2,6.5],
   'wolken':[4.5,2.7,38.5,20.3,13.0,27.0,72.5,7.8],
   'wolken-2':[4.0,2.3,34.2,19.3,15.2,28.0,69.0,9.2]};
-function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'),tag=blatt.dataset.d,mt=tag.slice(5),stil=STIL,B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]),bl=x.closest('.blatt');
+function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'),tag=blatt.dataset.d,mt=tag.slice(5),stil=ERNST.has(tag)?'schlicht':STIL,B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]),bl=x.closest('.blatt');
   ziffern(blatt.querySelector('.top b'),stil);bl.classList.toggle('gross',!!B);bl.classList.toggle('lang',bl.querySelector('h1').textContent.length>22);
   x.d=d;x.hidden=!d&&!B;if(x.hidden)return;
   x.dataset.stil=stil;x.replaceChildren();const o=m('div',x,'','szene'),G=Math.round,lo=d&&G(d.min),hi=d&&G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−'),nass=lage==='schnee'?'Schnee':'Regen';
@@ -182,7 +185,7 @@ function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'
   k.onclick=i.onclick=()=>{f.hidden=!f.hidden;k.setAttribute('aria-expanded',!f.hidden)};
   if(la)m('i',f,la).lang='la';m('b',f,spruch);if(fest&&d)m('p',f,fest[1]);
   const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Temperatur nach Celsius (geb. 1701), Wetterwörter nach ':' Temperatur nach Celsius (geb. 1701), Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
-if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';document.documentElement.dataset.stil=STIL;leisten();
+if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';window.stilWahl=STIL;kopf();leisten();
 stilwahl(document.querySelector('#intro .stil'),1);
 const SK=document.querySelector('.stilknopf'),SF=document.querySelector('.stilfeld'),feld=z=>{SF.hidden=!z;SK.setAttribute('aria-expanded',z)};stilwahl(SF.querySelector('.stil'),1);
 SK.onclick=()=>feld(SF.hidden);SF.addEventListener('click',e=>{if(e.target.closest('.stil button'))feld(false)});document.addEventListener('click',e=>{if(!e.target.closest('.wahl'))feld(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')feld(false)});
