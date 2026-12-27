@@ -819,8 +819,8 @@
   "bilder/J1229h1.jpg": "08854ed927df69f75d8d62e0463629b647af3c1d41858c6dd66d944f9cc68e09",
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
-  "index.html": "b207545e4720781ab57d21de70c5c12184564ed17d534143028a07fd9b513863",
-  "lesen.js": "f051f8149ec6ec90e366485939de5a9b85a71f7e932b62005792d6ea7011fced",
+  "index.html": "b7f236d9271d1352d05b88e904d0d93c6f0144c2f8d2e639daf5d08556b3d7f1",
+  "lesen.js": "9e7a9e854bb2cfbcbaf3d90ed005af7390f6a4b3dea895eadaf8d924c7a2e327",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
   "schrift/alegreya-latin-700-normal.woff2": "0618d7aaa635a845103320d1c66107900784b5bb3cf0e36a8c937d7e18ac86fb",
   "schrift/alegreya-latin-800-normal.woff2": "25b3753f7fa97d371c0e09b6b66c6d7c12b2adbffec8f84325757975ca02fabe",
@@ -832,8 +832,8 @@
   "schrift/alegreya-sans-latin-ext-400-normal.woff2": "cb0696b11e44e6c955c093b69b9d6ae1d660a04cc64cf55d100f5c89987b156c",
   "schrift/alegreya-sans-latin-ext-500-normal.woff2": "8beb0dda8b574d7296b2ee84a891483940d7c26a90f56fe7d5cd2cd19c4d71a6",
   "schrift/alegreya-sans-latin-ext-700-normal.woff2": "1214c1f4747fe6c08dfe6e592967af267fa540427da9d4b185857f38dfe522b3",
-  "stil.css": "a91c052c627d3de583946a9e12c166cade3d4ee1315e6ae08a84a10c6caa1512"
+  "stil.css": "7bc8e655c3314eb14910823a97836391c4f2d1910e8d339f620623909d8920e6"
  },
  "minApp": 1,
- "version": 18
+ "version": 19
 }

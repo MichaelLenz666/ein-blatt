@@ -21,3 +21,9 @@ Jede Rubrik und jede Zeile unter „Heute vor …“ endet mit einem Link zu ein
 ## Datumszeile
 
 Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskalender. Beides berechnet `texte/kalender.py`, die Tagesnamen stehen in `texte/revolution.txt`. Der Jahresanfang richtet sich nach dem Herbstäquinoktium in Paris und muss für neue Jahre in `NEUJAHR` ergänzt werden.
+
+## Gestaltung
+
+- Die Rubriken-Icons liegen als SVG-Symbole in `texte/kunst.svg` (`i-heute`, `i-nuss` …), `bau.py` bettet sie in die Seite ein.
+- `assets/stil.css` enthält vier Farbthemen (`data-farbe` am html-Element: blau, gruen, rot, schwarz), jeweils hell und dunkel. Standard ist blau. Die Wahl am Ende der Seite wird auf dem Gerät gemerkt.
+- Das Layout davor ist der Stand b894164.

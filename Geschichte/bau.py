@@ -59,25 +59,32 @@ def zeile(D):
     notiz = kalender.NOTIZ.get(' '.join(datum.split()[:2]), '')
     return (f'<dl class="kal"><dt>Bei den Römern</dt><dd>{kalender.rom(D)}</dd><dt>Im Revolutionskalender</dt>'
             f'<dd><a href="{url}">{datum}</a>, {f if f == n else f"{f} ({n})"}{f"<small>{notiz}</small>" if notiz else ""}</dd></dl>')
+ICON = {'Schule damals': 'schule-damals', 'Schule heute': 'schule-heute', 'Vor der Haustür': 'haustuer'}
+KUNST = (G / 'texte/kunst.svg').read_text()  # Holzschnitt-Icons als SVG-Symbole
+def icon(n): return f'<svg class="ic" aria-hidden="true"><use href="#i-{n}"/></svg>'
+def teil(n, titel, inhalt, k=''): return f'<section class="{k or n}" data-t="{titel}" data-i="{n}"><header>{icon(n)}<em>{titel}</em></header>{inhalt}</section>'
 def tag(d, t):
     D = datetime.date.fromisoformat(d)
-    o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p>{zeile(D)}<div class="wx" hidden></div></div><section><em>Heute vor …</em>'
+    o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p><div class="wx" hidden></div></div><div class="datum">{zeile(D)}</div>'
+    x = ''
     for j, ti, tx, b in t['heute']:  # j < 0: Jahr v. Chr. (ein Jahr 0 gibt es nicht)
-        vor, jahr = (D.year - j - 1, f'{-j} v. Chr.') if j < 0 else (D.year - j, j)
-        o += f'<div class="row"><strong class="yr">{vor} Jahren</strong><div><strong>{ti}</strong><p>{jahr}: {tx}</p>{fig(b) if b else ""}{mehr(d, f"J{j}")}</div></div>'
+        vor, jahr = (D.year - j - 1, f'{-j} <small>v. Chr.</small>') if j < 0 else (D.year - j, j)
+        x += f'<div class="row"><p class="yr"><b>{jahr}</b>vor {vor} {"Jahr" if vor == 1 else "Jahren"}</p><div><h3>{ti}</h3><p>{tx}</p>{fig(b) if b else ""}{mehr(d, f"J{j}")}</div></div>'
+    o += teil('heute', 'Heute vor …', x)
     r, h, tx, q = t['haupt']
-    o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}{mehr(d, "H")}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
+    o += teil(ICON.get(r, 'fund'), r, f'<h2>{h}</h2>{im(tx)}{mehr(d, "H")}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details>', 'haupt')
     f, a, e, b = t['nuss']
-    o += f'<section><em>Kleine Nuss</em><div class="q"><p>{f}</p><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}{mehr(d, "N")}</details></div></section>'
-    if d in W: o += f'<section class="wort"><em>Wortgeschichte</em><h2>{W[d][0]}</h2>{W[d][1]}{mehr_wort(W[d][2][0])}</section>'
-    if t['fund']: o += f'<section><em>Fundstück</em><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}{mehr(d, "F")}</section>'
-    o += f'<section><em>Kaum zu glauben</em><h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}{mehr(d, "K")}</section>'
-    return o + f'<section><details style="margin:0"><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []))}</details></section></article>\n'
+    o += teil('nuss', 'Kleine Nuss', f'<h2>{f}</h2><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}{mehr(d, "N")}</details>')
+    if d in W: o += teil('wort', 'Wortgeschichte', f'<h2>{W[d][0]}</h2>{W[d][1]}{mehr_wort(W[d][2][0])}')
+    if t['fund']: o += teil('fund', 'Fundstück', f'<div class="karte"><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}{mehr(d, "F")}</div>')
+    o += teil('glauben', 'Kaum zu glauben', f'<h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}{mehr(d, "K")}')
+    return o + f'<section class="ende">{icon("quellen")}<p>Das war dein Blatt für heute.</p><details><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []))}</details></section></article>\n'
 seite = f'''<!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Geschichtskalender</title><link rel="stylesheet" href="stil.css"></head><body>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Geschichtskalender</title><link rel="stylesheet" href="stil.css"><script>try{{document.documentElement.dataset.farbe=localStorage.farbe||'blau'}}catch(e){{}}</script></head><body>
+{KUNST}
 <div class="wahl"><button aria-label="Tag zurück">‹</button><select aria-label="Tag wählen"></select><button aria-label="Tag vor">›</button></div>
 <p class="hinweis" hidden>Für heute gibt es noch kein Blatt. Das hier ist das letzte.</p>
-{''.join(tag(d, t) for d, t in sorted(T.items()))}<script src="privat.js"></script><script src="lesen.js"></script></body></html>
+{''.join(tag(d, t) for d, t in sorted(T.items()))}<div class="farben" role="group" aria-label="Farbe des Kalenders"><button data-f="blau">Preußischblau</button><button data-f="gruen">Schultafel</button><button data-f="rot">Ochsenblut</button><button data-f="schwarz">Druckerschwärze</button></div><nav class="register" aria-label="Rubriken"></nav><script src="privat.js"></script><script src="lesen.js"></script></body></html>
 '''
 (G / 'assets/index.html').write_text(seite)
 print(len(T), 'Tage,', len(re.findall('<figure', seite)), 'Bilder')
