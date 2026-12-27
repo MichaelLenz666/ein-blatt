@@ -40,11 +40,11 @@ const MBH='https://weirdmedievalguys.substack.com/p/how-to-interpret-medieval-ma
 const BILD={mittelalter:{
 regen:[['regen','Ein Hase mit Lanze reitet auf einer Schnecke mit Männerkopf gegen einen Kopf auf zwei Beinen. Es regnet Frösche.','Der Hase ist im Vorteil.','Lepus praevalet.','Reiter auf einer Schnecke mit Männerkopf, Brevier des Renaud de Bar, Metz, um 1302',MBH],
 ['regen-2','Ein Fuchs im Bischofsgewand predigt von einer trockenen Kanzel. Die Gänse stehen im Regen, eine hält sich ein Buch über den Kopf. Ein Affe sammelt ihre Federn ein.','Der Fuchs predigt, die Gänse werden nass.','Vulpes praedicat, anseres madent.','Fuchs als Bischof predigt den Vögeln, Smithfield-Dekretalen, London, um 1340','https://talesoftimesforgotten.com/2019/12/02/whats-up-with-all-those-weird-doodles-in-the-smithfield-decretals/']],
-sturm:[['sturm','Ein Tier mit Bischofskopf bläst mit dem Hinterteil Trompete. Ein Mönch klammert sich an einen Baum, ein Fisch mit Beinen fliegt davon.','Der Wind kommt heute von hinten.','Ventus hodie a tergo flat.','Trompete am Hinterteil, Maastrichter Stundenbuch, Lüttich, frühes 14. Jahrhundert',MBH]],
+sturm:[['sturm','Ein Tier mit Bischofskopf bläst mit dem Hinterteil Trompete. Ein Mönch klammert sich an einen Baum, Fisch, Gans, Windmühle und Nonne fliegen davon.','Der Wind kommt heute von hinten.','Ventus hodie a tergo flat.','Trompete am Hinterteil, Maastrichter Stundenbuch, Lüttich, frühes 14. Jahrhundert',MBH]],
 schnee:[['schnee','Ein Hasengericht verurteilt einen Jäger, der in einem riesigen Schneeball steckt.','Das Urteil lautet: noch eine Stunde.','Sententia: adhuc una hora.','Hasen richten einen Jäger, Smithfield-Dekretalen, London, um 1340','https://www.bl.uk/stories/blogs/posts/medieval-killer-rabbits-when-bunnies-strike-back']],
 sonne:[['sonne','Ein Mann mit dem Gesicht auf der Brust fächelt sich Luft zu, die Sonne geht zu Fuß, ein Affe im Bischofsgewand reitet auf einem Strauß.','Wer keinen Kopf hat, braucht keinen Hut.','Cui caput deest, petaso non eget.','Affe auf einem Strauß, Rutland-Psalter, England, um 1260','https://smarthistory.org/rutland-psalter'],
 ['sonne-2','Ein Esel singt zur Harfe, ein Schwein spielt Dudelsack, eine Katze Orgel, ein Mönch bläst in eine Gans. Eine Schnecke klatscht, die Sonne hält sich die Ohren zu.','Der Esel singt, die Sonne bleibt trotzdem.','Asinus canit, sol tamen manet.','Musizierender Esel, Stundenbuch W.102, England, spätes 13. Jahrhundert','https://publicdomainreview.org/collection/music-in-the-margins-the-funeral-of-reynard-the-fox-13th-century/']],
-nebel:[['nebel','Aus dem Nebel ragen ein Kopf auf einem Vogelhals, zwei Beine, ein Ritterhelm und eine Katze mit Laterne.','Die Katze hat auch keine Ahnung.','Ne feles quidem scit.']],
+nebel:[['nebel','Aus dem Nebel ragen ein Kopf auf einem Vogelhals, zwei Beine, ein Ritterhelm und ein Geweih. Eine Katze in der Kutte führt mit der Laterne vier Mäuse mit verbundenen Augen.','Die Katze hat auch keine Ahnung.','Ne feles quidem scit.']],
 gewitter:[['gewitter','Ein blauer Dämon mit einem zweiten Gesicht am Bauch wirft Blitze. Ein Ritter und ein Schwein im Nonnenschleier sitzen unter dem Tisch.','Unter dem Tisch ist noch Platz.','Sub mensa adhuc locus est.','Dämon mit zweitem Gesicht am Leib, Handschrift Douce 134, Oxford',MBH]],
 wolken:[['wolken','Ein Fisch mit Hirtenstab treibt Wolken mit Schafsbeinen und mürrischen Gesichtern vor sich her.','Die Herde zieht durch.','Grex transit.'],
 ['wolken-2','Eine mürrische Wolke liegt krank im Bett. Ein Affe als Arzt prüft eine Flasche, in der ein Wölkchen schwebt, ein Storch fühlt den Puls, ein Igel bringt Suppe.','Der Arzt ist sich nicht sicher.','Medicus dubitat.']],
@@ -52,8 +52,8 @@ wolken:[['wolken','Ein Fisch mit Hirtenstab treibt Wolken mit Schafsbeinen und m
 '01-01':[['neujahr','Janus mit zwei Gesichtern trinkt aus zwei Bechern zugleich. Links geht das alte Jahr als gebückter Greis, rechts reitet das neue als Kind auf einer Schnecke herein. Unter dem Tisch liegt ein Hase mit verbundenem Kopf.','Janus trinkt doppelt.','Ianus bis bibit.','Janus mit zwei Köpfen an der Tafel, Stundenbuch M.264, Frankreich, um 1400','https://ica.themorgan.org/manuscript/page/1/112428']],
 '01-06':[['dreikoenig','Die Heiligen Drei Könige reiten auf einer Schnecke, einem Strauß und einem Fisch mit vier Beinen. Der Stern geht zu Fuß voraus und winkt ungeduldig.','Der Stern hat es eilig, die Könige nicht.','Stella festinat, reges non item.']]},
 karte:{
-regen:[['karte-sturm','Alte Seekarte: Zwei Windköpfe pusten sich gegenseitig an, dazwischen kämpft ein Schiff. Im Meer ein Schwein mit Fischschwanz, das seinen Hut festhält, ein Wal mit Löwenpranken, ein Riesenhummer mit einem Schwimmer in der Schere und ein lesender Meermönch.','Der Meermönch liest erst noch das Kapitel zu Ende.','','Islandkarte von Abraham Ortelius, Ausgabe 1612','https://blogs.loc.gov/maps/2022/05/mapping-the-land-of-fire-and-ice/'],
-['karte-regen-2','Das Land steht unter Wasser. Auf dem höchsten Berg liest Noah vor der Arche seine Liste vor, Giraffen, Schnecken, Einhörner und Schweine stehen an. Ein Mann mit Hundekopf rudert im Zuber vorbei.','Drei Schweine? Noah zählt lieber noch einmal nach.','']],
+regen:[['karte-sturm','Alte Seekarte: Zwei Windköpfe pusten sich gegenseitig an, dazwischen kämpft ein Schiff. Im Meer ein Schwein mit Fischschwanz, das seinen Hut festhält, ein mürrischer Wal, ein Riesenhummer mit einem Schwimmer in der Schere und ein lesender Meermönch.','Der Meermönch liest erst noch das Kapitel zu Ende.','','Islandkarte von Abraham Ortelius, Ausgabe 1612','https://blogs.loc.gov/maps/2022/05/mapping-the-land-of-fire-and-ice/'],
+['karte-regen-2','Das Land steht unter Wasser. Auf dem höchsten Berg liest Noah vor der Arche seine Liste vor, Giraffen, Schnecken, Einhörner und Schweine stehen an. Ein Mann mit Hundekopf rudert im Zuber vorbei.','Vier Schweine? Noah zählt lieber noch einmal nach.','']],
 schnee:[['karte-schnee','Verschneite Landkarte: Männer mit riesigen Ohren wickeln sich in ihre Ohren ein, einer segelt mit ihnen auf Knochen über das Eis. Ein Herr fährt Ski hinter einem Rentier, ein Eisbär soll am Stadttor seine Papiere zeigen.','Große Ohren sind im Winter viel wert.','','Ohrenmensch in Schedels Weltchronik, 1493',WIKI+'Panotier']],
 sonne:[['karte-sonne','Auf der Landkarte liegen Menschen mit nur einem Bein auf dem Rücken und halten ihren riesigen Fuß als Sonnenschirm über sich. Ein Kamel nimmt ein Fußbad, die Sonne lächelt.','Den Schatten macht hier jeder selbst.','','Schattenfüßler in Schedels Weltchronik, 1493',WIKI+'Skiapoden'],
 ['karte-sonne-2','Ein Kartograf zeichnet auf einer Leiter einen Elefanten fertig, der einen Trompetenrüssel, winzige Ohren und eine Burg auf dem Rücken hat. Ein Nashorn in Ritterrüstung wartet als Nächstes.','Der Zeichner hat noch nie einen gesehen.','','Rhinocerus von Albrecht Dürer, 1515',WIKI+'Rhinocerus']],
@@ -81,9 +81,9 @@ sturm:['Festtafel im Sturm: Braten, Brot, Käse und Bischofsmütze fliegen davon
 '01-01':{sonne:['Janus trinkt mit beiden Gesichtern vor einer Sonne, die ebenfalls zwei Gesichter hat. Das alte Jahr geht gebückt zur Tür hinaus, das neue reitet als kleiner König auf einer Schnecke herein.','Auch die Sonne hat heute zwei Gesichter.'],
 wolken:['Janus trinkt unter Wolken mit Gesichtern. Ein Affe steht auf der Leiter und fegt die Wolken, das neue Jahr reitet mit einer Rakete auf der Schnecke herein.','Der Affe fegt schon einmal den Himmel.'],
 regen:['Janus trinkt im Regen, ein Affe hält ihm ein großes Blatt über die Köpfe. Der Hund sitzt im Waschzuber, das neue Jahr reitet mit Schirm auf der Schnecke durchs Wasser.','Das neue Jahr hat an den Schirm gedacht.'],
-schnee:['Janus sitzt im Schnee, beide Köpfe teilen sich einen Schal. Unter dem Tisch steht ein Schneemann mit zwei Gesichtern, die Schnecke trägt Mütze und Stiefel.','Ein Schal reicht für beide Gesichter.']},
+schnee:['Janus sitzt im Schnee, beide Köpfe teilen sich einen Schal. Neben ihm steht ein Schneemann mit zwei Gesichtern, die Schnecke trägt Mütze und Stiefel.','Ein Schal reicht für beide Gesichter.']},
 '01-06':{sonne:['Die Heiligen Drei Könige reiten auf Schnecke, Strauß und Fisch mit Beinen und halten die Hand vor die Augen. Eine riesige Sonne schielt auf den Stern, der mit verschränkten Armen vorangeht.','Der Stern hat heute Konkurrenz.'],
-wolken:['Die Heiligen Drei Könige reiten durch Wolken und Dunst, einer verschwindet mit dem Arm darin. Der Stern geht mit einer Laterne voran.','Heute braucht sogar der Stern eine Laterne.'],
+wolken:['Die Heiligen Drei Könige reiten durch Wolken und Dunst, der hinterste ist kaum noch zu sehen. Der Stern trägt eine Laterne und hält Ausschau.','Heute braucht sogar der Stern eine Laterne.'],
 regen:['Die Heiligen Drei Könige reiten durch den Regen, einer gießt das Wasser aus seinem Goldgefäß. Der Stern trägt eine Kapuze und wringt sich aus, ein Hase zieht die Schatztruhe.','Der Stern ist nass bis auf die Zacken.'],
 schnee:['Die Heiligen Drei Könige reiten in Schals durch den Schnee. Der Stern trägt Handschuhe und Eiszapfen, ein Hase zieht die Schatztruhe auf dem Schlitten.','Der Stern trägt heute Handschuhe.']}},
 karte:{
@@ -91,7 +91,7 @@ karte:{
 wolken:['Festtafel auf der Landkarte unter dicken Wolken, in denen die Windköpfe schlafen. Auf den Hügeln stehen Leute auf Leitern und strecken sich nach den Wolken.','Von der Leiter kommt man fast heran.'],
 regen:['Festtafel auf der Landkarte im Regen: Hinten feiern die Gäste in Booten weiter, der Elefant hält einen Schirm über die Pastete, aus den Trompeten läuft Wasser.','Wer hinten sitzt, braucht heute ein Boot.'],
 schnee:['Verschneite Festtafel auf der Landkarte: Der Elefant bringt die Pastete auf Skiern, vor der Stadt laufen Leute Schlittschuh, das Walross badet im Eis.','Der Elefant ist auf Skiern gekommen.'],
-nebel:['Festtafel auf der Landkarte im Nebel: Vom Walross sind nur die Stoßzähne zu sehen, dahinter ragen Pastete, Türme und eine Giraffe heraus.','Vom Walross sieht man nur noch die Zähne.'],
+nebel:['Festtafel auf der Landkarte im Nebel: Vom Walross ist nur die Schnauze zu sehen, dahinter ragen Pastete, Türme und eine Giraffe heraus.','Vom Walross sieht man nur noch die Schnauze.'],
 sturm:['Festtafel auf der Landkarte im Gewittersturm: Der Elefant mit der Pastete und ein Mann mit riesigen Ohren heben ab, der Löwe hat eine wehende Mähne und keine Krone mehr.','Der Elefant ist abgehoben, die Pastete hält.']},
 '01-01':{sonne:['Entdecker landen bei Sonnenschein an einer Küste, hinter der die Karte noch leer ist. Ein Mann mit riesigen Ohren fächelt ihnen Luft zu, ein anderer liegt im Schatten seines Fußes.','Mit großen Ohren kann man auch fächeln.'],
 wolken:['Entdecker landen unter tief hängenden Wolken. Die Bewohner heben die Wolkendecke mit Händen und Fuß an, einer der Entdecker schaut durchs Fernrohr.','Einer hebt schon einmal die Wolken an.'],
@@ -101,16 +101,9 @@ schnee:['Entdecker landen in einer verschneiten Gegend. Neben dem Kartografen st
 wolken:['Die Heiligen Drei Könige suchen mit einer Laterne auf ihrer riesigen Karte. Der Stern steckt halb in den Wolken, ein Begleiter hält mit dem Fernrohr nach ihm Ausschau.','Der Stern steckt in den Wolken fest.'],
 regen:['Die Heiligen Drei Könige streiten im Regen über der durchnässten Karte. Der Elefant hält den Schirm lieber über den Begleiter, der seinen Stiefel ausleert.','Die Karte läuft aus, die Könige zeigen weiter.'],
 schnee:['Die Heiligen Drei Könige fegen den Schnee von ihrer riesigen Karte. Der Elefant trägt Ohrenschützer, das Kamel Stiefel, am Weg steht ein Schneemann.','Der Schneemann kennt den Weg auch nicht.']}}};
-// Landkarte: Wetterwörter aus Johannes Keplers Prognosticum auf 1604 und 1624 (Schreibweise dort), Temperatur als Kartenmaßstab mit Stechzirkel
+// Landkarte: Wetterwörter aus Johannes Keplers Prognosticum auf 1604 und 1624 (Schreibweise dort)
 const KEPLER='https://www.zobodat.at/pdf/Abhandlungen-Akademie-Bayern_25_0001-0061.pdf#page=24';
 const ALT=d=>{const c=d.code,l=LAGE(c,d.boen);return l==='gewitter'?'Donner vnd platzregen':l==='sturm'?d.regen<50?'Sturmwind':'Sturmwind vnd regen':c<2?d.max>=25?'Schön heiß':d.max>=15?'Schön vnd warm':d.max>5?'Schön vnd trucken':'Schön kalt vnd trucken':c<3?'Ein gewülck':c<4?'Trüeb wetter':c<50?'Nüblich wetter':c<56?'Ein wenig regen':c===56||c===57||c===66||c===67?'Regen vnd gefror':c<68?'Regenwetter':c<78?'Schnee':c<83?'Platzregen':'Ein frischer Schnee'};
-function massstab(min,max){const B=180,mitte=(min+max)/2,halb=Math.max(8,(max-min)*.85),X=t=>+(B/2+(t-mitte)/halb*(B/2-7)).toFixed(1),schritt=halb>14?2:1,s=document.createElementNS(SVG,'svg'),e=(n,a,t)=>{const k=document.createElementNS(SVG,n);for(const i in a)k.setAttribute(i,a[i]);if(t)k.textContent=t;s.append(k)};
-  s.setAttribute('viewBox','0 0 180 74');s.setAttribute('aria-hidden','true');const a=X(min),b=X(max),li=X(mitte-halb),re=X(mitte+halb);
-  e('rect',{x:li,y:49,width:re-li,height:7,fill:'#f7ead0'});
-  for(let t=Math.ceil((mitte-halb)/schritt)*schritt;t<mitte+halb;t+=schritt){const u=X(t),v=Math.min(X(t+schritt),re);if(t/schritt%2===0)e('rect',{x:u,y:49,width:v-u,height:7,fill:'currentColor'});if(t%5===0){e('path',{d:`M${u} 46v12`,stroke:'currentColor','stroke-width':1});e('text',{x:u,y:71,'text-anchor':'middle'},String(t).replace('-','−'))}}
-  e('rect',{x:li,y:49,width:re-li,height:7,fill:'none',stroke:'currentColor','stroke-width':1});e('rect',{x:a,y:49,width:Math.max(b-a,1.5),height:7,fill:'#a8281c',opacity:.62});
-  for(const z of[a,b]){const r=z===a?-1:1;e('path',{d:`M90 9L${90+r*4} 13L${z} 49L${90-r*1} 15z`,fill:'#c79a45',stroke:'currentColor','stroke-width':.9,'stroke-linejoin':'round'})}
-  e('circle',{cx:90,cy:9,r:5.5,fill:'#c79a45',stroke:'currentColor','stroke-width':.9});e('circle',{cx:90,cy:9,r:1.6,fill:'currentColor'});return s}
 const Q=p=>p; // Bildpfad (die Vorschau setzt hier eingebettete Bilder ein)
 const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n};
 // Tageszahl aus Figuren (assets/ziffer), im Stil Schlicht als normale Zahl. Bei 11 und 22 ist die zweite Figur eine andere, wenn es sie gibt
@@ -121,24 +114,74 @@ function stilwahl(s,bild){s.setAttribute('role','group');s.setAttribute('aria-la
 function stilSetzen(k){STIL=k;try{localStorage.wetterstil=k}catch(e){}document.documentElement.dataset.stil=k;leisten();
   D.forEach(a=>{const y=a.querySelector('.wx'),auf=!!y.querySelector('.info:not([hidden])');wetter(y,y.d||null);if(auf)y.querySelector('.i').click()});
   document.querySelectorAll('.stil button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
-function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'),tag=blatt.dataset.d,mt=tag.slice(5),stil=STIL,B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
-  ziffern(blatt.querySelector('.top b'),stil);
+// Lage der mitgemalten leeren Felder je Bild in Prozent: Zahlentafel [links, oben, Breite, Höhe], Wetterband [links, oben, Breite, Höhe]
+const FELD={'dreikoenig-regen':[4.2,2.2,32.5,18.5,13.5,28.8,72.5,7.0],
+  'dreikoenig-schnee':[4.1,2.5,38.4,19.5,21,29.5,58.5,5.6],
+  'dreikoenig-sonne':[4.0,2.0,38.2,19.8,10.8,29.3,79.0,6.5],
+  'dreikoenig-wolken':[4.5,2.3,38.2,20.5,14.5,26.7,70.5,4.5],
+  'fest-nebel':[3.8,2.0,34.5,19.8,17.5,31.3,65,6.8],
+  'fest-regen':[3.2,2.0,35.2,20.0,10.8,31.2,78.5,7.3],
+  'fest-schnee':[3.5,2.3,39.8,20.2,16.5,29.5,67.2,7.0],
+  'fest-sonne':[3.5,2.0,32.2,19.0,15.5,28.3,69.0,7.3],
+  'fest-sturm':[4.2,2.3,39.0,21.7,15.0,29.2,71.0,7.2],
+  'fest-wolken':[4.2,2.3,38.5,20.7,14.2,27.2,71.2,5.2],
+  'gewitter':[4.0,2.2,33.8,18.8,11.0,24.3,77.8,7.0],
+  'karte-dreikoenig-regen':[3.2,2.8,38.5,14.7,6.2,22.8,87.2,6.5],
+  'karte-dreikoenig-schnee':[3.5,2.3,40.0,13.2,8.0,23.0,84.0,6.5],
+  'karte-dreikoenig-sonne':[4.2,2.8,36.0,11.8,4.0,21.3,92.0,4.7],
+  'karte-dreikoenig-wolken':[4.0,2.8,33.2,14.3,7.5,24.7,84.8,6.8],
+  'karte-fest-nebel':[3.2,3.0,40.0,13.5,4.2,24.0,91.2,7.8],
+  'karte-fest-regen':[3.2,1.8,38.5,13.8,7.8,21.0,83.8,7.0],
+  'karte-fest-schnee':[4.0,2.5,40.5,12.5,7.2,23.7,86.0,6.8],
+  'karte-fest-sonne':[4.5,2.7,37.8,12.7,12.8,21.5,80.8,6.2],
+  'karte-fest-sturm':[3.2,2.3,34.8,12.8,5.2,20.2,89.8,7.3],
+  'karte-fest-wolken':[4.0,3.0,40.2,13.3,7.2,23.5,85.2,6.5],
+  'karte-gewitter':[4.5,2.7,38.2,14.5,7.5,25.3,85.8,6.0],
+  'karte-nebel':[3.2,2.5,31.8,12.8,5.5,22.3,89.2,7.8],
+  'karte-neujahr-regen':[3.5,2.2,34.2,14.3,7.2,22.5,85.0,8.2],
+  'karte-neujahr-schnee':[3.2,2.8,38.2,15.5,5.0,25.3,90.2,9.2],
+  'karte-neujahr-sonne':[4.2,2.8,37.5,13.0,11,22,78,7.5],
+  'karte-neujahr-wolken':[2.8,2.7,40.8,14.2,5.8,24.0,88.5,7.3],
+  'karte-sturm':[3.5,2.3,30.1,18.8,9.5,27.6,80.5,7.5],
+  'karte-regen-2':[4.0,3.0,42.2,12.2,6.5,22.0,86.8,6.2],
+  'karte-schnee':[5.2,2.5,34.5,12.8,9.0,22.7,82.0,6.3],
+  'karte-sonne':[4.8,3.3,39.8,15.0,5.8,24.7,88.2,7.5],
+  'karte-sonne-2':[4.2,2.8,41.2,14.2,6.8,24.3,86.5,4.8],
+  'karte-wolken':[4.2,2.7,36.2,12.8,3.5,24.5,92.5,5.8],
+  'karte-wolken-2':[3.2,2.3,35.5,13.2,10.2,23.0,79.5,7.5],
+  'nebel':[4.5,2.7,41.2,24.8,11.2,33.2,78.0,5.5],
+  'neujahr-regen':[3.2,2.3,36.8,21.5,13.2,32.2,69.5,7.0],
+  'neujahr-schnee':[4.5,2.8,32.2,19.5,13.2,29.0,73.5,8.5],
+  'neujahr-sonne':[2.2,1.7,39.5,20.8,16.8,27.5,67.2,8.8],
+  'neujahr-wolken':[4.5,2.0,37.5,21.0,12.8,27.7,72.8,8.0],
+  'regen':[4.2,2.7,38.5,21.3,12.0,27.5,75.8,6.5],
+  'regen-2':[4.2,2.5,39.2,22.3,11.2,30.2,77.2,6.2],
+  'schnee':[4.5,2.7,37.2,21.3,13.0,29.3,75.0,7.0],
+  'sonne':[4.5,2.7,37.5,19.7,13.5,26.5,73.0,5.0],
+  'sonne-2':[4.8,2.8,38.5,20.2,11.0,28.5,74.2,5.7],
+  'sturm':[4.5,2.7,39.0,19.5,16.2,26.2,65.2,6.5],
+  'wolken':[4.5,2.7,38.5,20.3,13.0,27.0,72.5,7.8],
+  'wolken-2':[4.0,2.3,34.2,19.3,15.2,28.0,69.0,9.2]};
+function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'),tag=blatt.dataset.d,mt=tag.slice(5),stil=STIL,B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]),bl=x.closest('.blatt');
+  ziffern(blatt.querySelector('.top b'),stil);bl.classList.toggle('gross',!!B);bl.classList.toggle('lang',bl.querySelector('h1').textContent.length>22);
   x.d=d;x.hidden=!d&&!B;if(x.hidden)return;
-  x.dataset.stil=stil;x.classList.toggle('ohne',!d);x.replaceChildren();const o=m('div',x,'','szene');
-  if(d){const z=m('div',o,'','zahl'),a=m('div',z),b=m('div',z),G=Math.round,lo=G(d.min),hi=G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−');
-    if(stil==='karte'){a.className='mass';b.className='kartusche';a.append(massstab(lo,hi));m('strong',a,minus((lo<hi?lo+' biß '+hi:''+hi)+' Grad'));m('span',a,'nach Celsius, geb. 1701');
-      m('strong',b,ALT(d));m('span',b,'zu Greven');m('span',b,(lage==='schnee'?'Schnee':'Regen')+' vermuethlich:');m('span',b,d.regen+' von 100')}
-    else{m('strong',a,minus(lo+' bis '+hi+' °C'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));
-      m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen')}
-    if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
-  if(!B)return;
-  const F=d&&FEST[stil]&&FEST[stil][mt];let fl=lage;while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
-  const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),la=latein;i.src=Q('wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp');i.alt=fest?fest[0]:alt;
+  x.dataset.stil=stil;x.replaceChildren();const o=m('div',x,'','szene'),G=Math.round,lo=d&&G(d.min),hi=d&&G(d.max),minus=t=>t.replace(/-(?=\d)/g,'−'),nass=lage==='schnee'?'Schnee':'Regen';
+  // Ohne Bild (Schlicht): Wetterzeichen, Temperatur und Regen in einer Zeile
+  if(!B){const z=m('div',o,'','zahl'),v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.append(v);
+    const a=m('div',z),b=m('div',z);m('strong',a,minus(lo+' bis '+hi+' °C'));m('span',a,'Greven, '+(lage==='sturm'?'stürmisch':W(d.code)));m('strong',b,d.regen+' %');m('span',b,nass);return}
+  // Das Bild füllt den Kopf des Blatts. Zahl, Gruß und Wetter stehen als Text in den mitgemalten Feldern. Festbilder ohne Vorhersage zeigen die Wolkenfassung
+  const F=FEST[stil]&&FEST[stil][mt];let fl=lage||'wolken';while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
+  const [name,alt,spruch,la,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],datei=fest?name+'-'+fl:name,f8=FELD[datei],gl=f8[0]+f8[2]+(stil==='karte'?5.5:4.5);
+  [['z',f8.slice(0,4)],['g',[gl,1,98.5-gl,f8[1]+f8[3]]],['w',f8.slice(4)]].forEach(([k,f])=>['l','o','b','h'].forEach((n,i)=>bl.style.setProperty('--'+k+n,(i%2?f[i]*1.5:f[i]).toFixed(2)+'cqw')));
+  const i=m('img',o),w=m('div',o,'','feld');i.src=Q('wetterbild/'+datei+'.webp');i.alt=fest?fest[0]:alt;w.classList.toggle('ohne',!d);bl.style.setProperty('--ws',Math.min(5.4,f8[6]*.077).toFixed(2)+'cqw');bl.style.setProperty('--wf',Math.max(.82,Math.min(1,f8[7]*.139)).toFixed(3));
+  if(!d)m('strong',w,la||spruch);
+  else if(stil==='karte'){m('strong',w,minus((lo<hi?lo+' biß '+hi:''+hi)+' Grad'));const alt=ALT(d).replace(/ vnd regen/i,'');m('span',w,alt+', '+(/^(ein (wenig|frischer) |platz)?(regen|schnee)/i.test(alt)?'':nass+' ')+d.regen+' von 100')}
+  else{m('strong',w,minus(lo+' bis '+hi+' °C'));m('strong',w,d.regen+' % '+nass)}
   // Der Spruch zum Wetterbild und seine Vorbilder klappen beim Tipp aufs Bild oder auf das i auf
   const k=m('button',o,'i','i'),f=m('div',x,'','info');k.setAttribute('aria-label','Was das Bild zeigt');k.setAttribute('aria-expanded',false);f.hidden=true;
   k.onclick=i.onclick=()=>{f.hidden=!f.hidden;k.setAttribute('aria-expanded',!f.hidden)};
-  if(la)m('i',f,la).lang='la';m('b',f,spruch);if(fest)m('p',f,fest[1]);
-  const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
+  if(la)m('i',f,la).lang='la';m('b',f,spruch);if(fest&&d)m('p',f,fest[1]);
+  const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Temperatur nach Celsius (geb. 1701), Wetterwörter nach ':' Temperatur nach Celsius (geb. 1701), Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
 if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';document.documentElement.dataset.stil=STIL;leisten();
 stilwahl(document.querySelector('#intro .stil'),1);
 const SK=document.querySelector('.stilknopf'),SF=document.querySelector('.stilfeld'),feld=z=>{SF.hidden=!z;SK.setAttribute('aria-expanded',z)};stilwahl(SF.querySelector('.stil'),1);
