@@ -70,3 +70,8 @@ figcaption{font-size:16px;line-height:1.35;margin-top:8px}figcaption small{font-
 body{padding-top:10px}.hinweis{max-width:760px;margin:0 auto 10px;font-size:16px}
 @media(max-width:560px){.row{grid-template-columns:70px minmax(0,1fr)}}
 .wort i{font-style:normal;font-weight:500;color:var(--red)}
+p.mehr,.row p.mehr,.q details p.mehr{margin:4px 0 0;font:500 16px/1.35 "Alegreya Sans",system-ui,sans-serif}
+.mehr a{display:inline-block;padding:9px 0;color:var(--soft);text-decoration:none}
+.mehr span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.mehr a::after{content:" ›";color:var(--red);font-weight:700}
+.mehr a:hover{color:var(--ink)}

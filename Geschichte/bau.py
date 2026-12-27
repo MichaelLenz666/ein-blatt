@@ -6,7 +6,7 @@ G = Path(__file__).resolve().parent
 sys.path.insert(0, str(G / 'texte')); sys.dont_write_bytecode = True
 T = {}
 for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.import_module(Path(f).stem).T)
-from jahrestexte import T as JT
+from jahrestexte import T as JT, quelle
 T.update(JT)
 from wort import W
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
@@ -41,19 +41,29 @@ def fig(i):
     return f'<figure{" class=hoch" if h > w * 1.05 else ""}><img loading="lazy" src="bilder/{i}.jpg" width="{w}" height="{h}" alt="{html.escape(u)}"><figcaption>{u}<small>Bild: {html.escape(b["urheber"])}, {li}, <a href="{html.escape(b["quelle"])}">Wikimedia Commons</a></small></figcaption></figure>'
 im = lambda s: re.sub(r'@([\w-]+)@', lambda m: fig(m[1]), s)
 ul = lambda q: '<ul>' + ''.join(f'<li>{x}</li>' for x in q) + '</ul>'
+# texte/mehr.json: je Tag und Rubrik ein Artikel zum Weiterlesen (J+Jahr, H, N, F, K), Schreibweise wie bei den Quellen
+MEHR = json.loads((G / 'texte/mehr.json').read_text())
+def link(url, name): return f'<p class="mehr"><a href="{url}">Mehr dazu: <span>{name}</span></a></p>'
+def mehr(d, s):
+    z = MEHR[d][s]
+    name = re.sub(r'^en:|\s*<http.*|\s\([^)]*\)$', '', z)
+    return link(re.search('href="([^"]+)', quelle(z))[1], name + (' (englisch)' if z.startswith('en:') else ''))
+def mehr_wort(q):
+    url, wort = re.search(r'href="(https://www\.dwds\.de/[^"]+)">([^<]+)', q).groups()
+    return link(url, f'„{wort}“ im Etymologischen Wörterbuch')
 def tag(d, t):
     D = datetime.date.fromisoformat(d)
     o = f'<article data-d="{d}" hidden><header class="top"><b>{D.day}</b><div><h1>{t.get("gruss", "Guten Morgen")}</h1><p>{TAGE[D.weekday()]}, {D.day}. {MONATE[D.month-1]} {D.year}</p></div></header><div class="day"><p>{t["satz"]}</p><div class="wx" hidden></div></div><section><em>Heute vor …</em>'
     for j, ti, tx, b in t['heute']:  # j < 0: Jahr v. Chr. (ein Jahr 0 gibt es nicht)
         vor, jahr = (D.year - j - 1, f'{-j} v. Chr.') if j < 0 else (D.year - j, j)
-        o += f'<div class="row"><strong class="yr">{vor} Jahren</strong><div><strong>{ti}</strong><p>{jahr}: {tx}</p>{fig(b) if b else ""}</div></div>'
+        o += f'<div class="row"><strong class="yr">{vor} Jahren</strong><div><strong>{ti}</strong><p>{jahr}: {tx}</p>{fig(b) if b else ""}{mehr(d, f"J{j}")}</div></div>'
     r, h, tx, q = t['haupt']
-    o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
+    o += f'</section><section class="haupt"><em>{r}</em><h2>{h}</h2>{im(tx)}{mehr(d, "H")}<details><summary>Quellen und Vorbehalte</summary>{ul(q)}</details></section>'
     f, a, e, b = t['nuss']
-    o += f'<section><em>Kleine Nuss</em><div class="q"><p>{f}</p><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}</details></div></section>'
-    if d in W: o += f'<section class="wort"><em>Wortgeschichte</em><h2>{W[d][0]}</h2>{W[d][1]}</section>'
-    if t['fund']: o += f'<section><em>Fundstück</em><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}</section>'
-    o += f'<section><em>Kaum zu glauben</em><h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}</section>'
+    o += f'<section><em>Kleine Nuss</em><div class="q"><p>{f}</p><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}{mehr(d, "N")}</details></div></section>'
+    if d in W: o += f'<section class="wort"><em>Wortgeschichte</em><h2>{W[d][0]}</h2>{W[d][1]}{mehr_wort(W[d][2][0])}</section>'
+    if t['fund']: o += f'<section><em>Fundstück</em><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}{mehr(d, "F")}</section>'
+    o += f'<section><em>Kaum zu glauben</em><h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}{mehr(d, "K")}</section>'
     return o + f'<section><details style="margin:0"><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []))}</details></section></article>\n'
 seite = f'''<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Geschichtskalender</title><link rel="stylesheet" href="stil.css"></head><body>

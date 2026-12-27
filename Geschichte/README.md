@@ -13,3 +13,7 @@ Schriften: Alegreya und Alegreya Sans, SIL Open Font License. Bildrechte stehen 
 ## Texte ab dem 14. Januar 2027
 
 Ab dem 14. Januar stehen die Texte als einfache Textdateien in `texte/jahr/MM.txt`. `texte/jahrestexte.py` liest sie ein und beschreibt das Format. Die Wortgeschichten dazu liegen in `texte/wort2027.py`.
+
+## „Mehr dazu“
+
+Jede Rubrik und jede Zeile unter „Heute vor …“ endet mit einem Link zu einem Artikel. Die Ziele stehen in `texte/mehr.json` (je Tag: `J` plus Jahr, `H` Hauptblatt, `N` Nuss, `F` Fundstück, `K` Kaum zu glauben), geschrieben wie die Quellen in `texte/jahr/*.txt`. Bei der Nuss steht der Link in der Auflösung. Die Wortgeschichte verlinkt von selbst auf ihren Wörterbucheintrag. Fehlt ein Eintrag, bricht `bau.py` ab.
