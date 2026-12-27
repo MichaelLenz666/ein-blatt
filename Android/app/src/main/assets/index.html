@@ -1455,13 +1455,20 @@ async function showWarnings() {
       list = [{ level: 2, event: "GLÄTTE", headline: "Amtliche WARNUNG vor GLÄTTE", end: Date.now() + 9 * 3600e3,
         description: "Es tritt leichte Glätte durch überfrierende Nässe auf." }];
     }
-    for (const w of list.filter(w => w.level >= 1).slice(0, 3)) {
+    // Stufe 1 ist nur eine Vorabinformation, gelbe Windwarnungen (Windböen) sind Alltag: beides nicht anzeigen.
+    // Gezeigt wird, was jetzt gilt oder heute noch beginnt.
+    const now = Date.now(), endOfDay = new Date().setHours(23, 59, 59, 999);
+    list = list.filter(w => w.level >= 2 && !(w.level === 2 && /WIND/i.test(w.event || w.headline || ""))
+      && (!w.end || w.end > now) && (!w.start || w.start <= endOfDay));
+    for (const w of list.slice(0, 3)) {
       const card = node("div", "", "warn level" + w.level);
       const title = node("b", "⚠️ " + (w.headline || w.event || "Wetterwarnung").replace(/^Amtliche\s+/i, ""));
       if (sample) title.append(badge());
       card.append(title);
       if (w.description) card.append(node("small", w.description.split(/(?<=\.)\s/)[0]));
-      if (w.end) card.append(node("small", "gültig bis " + timeOnly.format(new Date(w.end)) + " Uhr · Deutscher Wetterdienst"));
+      const from = w.start > now ? "ab " + timeOnly.format(new Date(w.start)) + " Uhr" : "";
+      const until = w.end ? "bis " + timeOnly.format(new Date(w.end)) + " Uhr" : "";
+      card.append(node("small", (from || until ? "gültig " + [from, until].filter(Boolean).join(" ") + " · " : "") + "Deutscher Wetterdienst"));
       cards.push(card);
     }
   } catch { /* ohne Warnungen weiter */ }
