@@ -67,6 +67,9 @@ BILD.karte.sturm=[BILD.karte.regen[0]];
 const WOLKE='M18 44a10 10 0 0 1 1-20 14 14 0 0 1 27-2 11 11 0 0 1 1 22z',ZEICHEN={sonne:'M32 20a12 12 0 1 0 .1 0zM32 6v7M32 51v7M6 32h7M51 32h7M14 14l5 5M45 45l5 5M14 50l5-5M45 19l5-5',wolken:WOLKE,regen:WOLKE+'M22 50l-3 8M33 50l-3 8M44 50l-3 8',schnee:WOLKE+'M21 53v.1M32 53v.1M43 53v.1M26 60v.1M38 60v.1',gewitter:WOLKE+'M34 46l-6 8h8l-6 8',nebel:'M12 22h30M20 32h32M10 42h34M24 52h22',sturm:'M8 26h30a7 7 0 1 0-7-7M8 36h42a7 7 0 1 1-7 7M8 46h20a6 6 0 1 1-6 6'};
 const STILE=[['mittelalter','Mittelalter'],['karte','Alte Landkarte'],['schlicht','Schlicht']];let STIL='mittelalter';try{STIL=localStorage.wetterstil||STIL}catch(e){}
 // d: Vorhersage oder null. Ohne Vorhersage zeigt der Kasten nur an Anlässen ein Bild.
+// An Anlässen (MM-TT) bleibt das Festbild, das Wetter kommt als Gast dazu: [Datei, Satz, Breite in Prozent]; Regen, Schnee und Nebel liegen zusätzlich über dem Bild (stil.css, .fall)
+const GAST={mittelalter:{sonne:['gast-sonne','Die Sonne ist da, hält sich aber die Ohren zu.',23],wolken:['gast-wolken','Ein Wolkenschaf hat die Herde verloren.',26],regen:['gast-wolken','Das Wolkenschaf ist leider undicht.',26],schnee:['gast-schnee','Der Mann im Schneeball war nicht eingeladen.',19],nebel:['gast-nebel','Im Nebel steht noch ein Ritter.',24],sturm:['gast-sturm','Fisch und Gans kommen mit dem Wind.',27],gewitter:['gast-gewitter','Der Donner hat seine eigene Trommel dabei.',30]},
+karte:{sonne:['gast-karte-sonne','Die Sonne ist bester Laune.',30],wolken:['gast-karte-wolken','Der Himmel schläft heute aus.',32],regen:['gast-karte-regen','Diese Wolke ist undicht.',30],schnee:['gast-karte-schnee','Der Eisbär war nicht eingeladen.',27],nebel:['gast-karte-nebel','Im Nebel steht noch eine Giraffe.',34],sturm:['gast-karte-sturm','Der Wind hat heute dicke Backen.',36],gewitter:['gast-karte-gewitter','Da oben trommelt jemand mit.',37]}};
 function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;k.append(n);return n},lage=d&&LAGE(d.code,d.boen);
   const tag=x.closest('article').dataset.d,mt=tag.slice(5),stil=STILE.some(s=>s[0]===STIL)?STIL:'mittelalter',B=BILD[stil]&&(BILD[stil][mt]||BILD[stil][lage]);
   x.d=d;x.hidden=!d&&!BILD.mittelalter[mt];if(x.hidden)return;
@@ -76,7 +79,9 @@ function wetter(x,d){const m=(t,k,s,c)=>{const n=document.createElement(t);if(s)
     m('strong',b,d.regen+' %');m('span',b,lage==='schnee'?'Schnee':'Regen');
     if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
   if(B){const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt];i.src='wetterbild/'+datei+'.webp';i.alt=alt;
+    const gast=d&&BILD[stil][mt]&&GAST[stil][lage];if(gast){if(gast[0]){const f=m('img',o,'','gast');f.src='wetterbild/'+gast[0]+'.webp';f.alt='';f.style.width=gast[2]+'%'}if(/regen|schnee|nebel/.test(lage))m('div',o,'','fall '+lage)}
     const la=g?g[0]:latein;if(la)m('i',u,la).lang='la';m('b',u,g?g[1]:spruch);
+    if(gast)m('p',u,gast[1]);
     const q=m('small',u,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url}
   const s=m('div',u,'','stil');s.setAttribute('role','group');s.setAttribute('aria-label','Stil des Wetterbilds');
   STILE.forEach(([k,n])=>{const t=m('button',s,n);t.setAttribute('aria-pressed',k===stil);t.onclick=()=>{STIL=k;try{localStorage.wetterstil=k}catch(e){}document.querySelectorAll('.wx').forEach(y=>y.d!==undefined&&wetter(y,y.d));x.querySelector('.stil [aria-pressed=true]').focus({preventScroll:true})}});
