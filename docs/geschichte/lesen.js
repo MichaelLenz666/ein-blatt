@@ -8,6 +8,7 @@ const heute=datum();
 // Testleiste: bis zum Tag vor dem ersten Blatt lassen sich auch in der App alle Tage ansehen. Ab dem 31.12.2026 gilt das nicht mehr
 const TESTZEIT=TESTSEITE||heute<A[0].dataset.d;let TEST=TESTSEITE;try{TEST=TESTSEITE||TESTZEIT&&localStorage.alletage==='1'}catch(e){}
 A.forEach(a=>{const h=a.querySelector('h1'),g=(PRIV.gruss||{})[a.dataset.d.slice(5)];
+  const w=(PRIV.spruch||{})[a.dataset.d.slice(5)],q=a.querySelector('.sdt');if(w&&q){q.querySelector('i').textContent=w[0];q.querySelector('i').className='';q.querySelector('span').textContent='';if(q.querySelector('p'))q.querySelector('p').textContent=w[1]}
   if(g)h.textContent=g;else if(PRIV.name)h.textContent+=', '+PRIV.name});
 // Leiste unten: ein Symbol je Rubrik des sichtbaren Blatts
 const R=document.querySelector('.register'),SVG='http://www.w3.org/2000/svg';
@@ -132,17 +133,16 @@ function wetter(x,d){const lage=d&&LAGE(d.code,d.boen),blatt=x.closest('article'
     if(!B){const v=document.createElementNS(SVG,'svg'),p=document.createElementNS(SVG,'path');v.setAttribute('viewBox','0 0 64 64');v.setAttribute('aria-hidden','true');p.setAttribute('d',ZEICHEN[lage]);v.append(p);z.prepend(v)}}
   if(!B)return;
   const F=d&&FEST[stil]&&FEST[stil][mt];let fl=lage;while(F&&!F[fl]&&ERSATZ[fl])fl=ERSATZ[fl];const fest=F&&F[fl];
-  const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),g=(PRIV.spruch||{})[mt],la=g?g[0]:latein;i.src=Q('wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp');i.alt=fest?fest[0]:alt;
-  // Unter dem Bild steht nur eine Zeile. Alles Weitere klappt der Tipp aufs Bild oder auf das i auf
-  const u=m('div',x,'','legende'),zl=m('div',u,'','spruch');if(la)m('i',zl,la).lang='la';else m('b',zl,spruch);
-  const k=m('button',zl,'i','i'),f=m('div',u,'','info');k.setAttribute('aria-label','Was das Bild zeigt');k.setAttribute('aria-expanded',false);f.hidden=true;
+  const [datei,alt,spruch,latein,vor,url]=B[Math.round(Date.parse(tag)/864e5)%B.length],i=m('img',o),la=latein;i.src=Q('wetterbild/'+(fest?datei+'-'+fl:datei)+'.webp');i.alt=fest?fest[0]:alt;
+  // Der Spruch zum Wetterbild und seine Vorbilder klappen beim Tipp aufs Bild oder auf das i auf
+  const k=m('button',o,'i','i'),f=m('div',x,'','info');k.setAttribute('aria-label','Was das Bild zeigt');k.setAttribute('aria-expanded',false);f.hidden=true;
   k.onclick=i.onclick=()=>{f.hidden=!f.hidden;k.setAttribute('aria-expanded',!f.hidden)};
-  if(la)m('b',f,g?g[1]:spruch);if(fest)m('p',f,fest[1]);
+  if(la)m('i',f,la).lang='la';m('b',f,spruch);if(fest)m('p',f,fest[1]);
   const q=m('small',f,'Mit KI gezeichnet'+(url?'. Echtes Vorbild: ':stil==='karte'?', frei nach Landkarten um 1600.':', frei nach gotischen Randfiguren.'));if(url)m('a',q,vor).href=url;if(d&&stil==='karte'){q.append(url?'. Wetterwörter nach ':' Wetterwörter nach ');m('a',q,'Johannes Keplers Vorhersagen für 1604 und 1624').href=KEPLER}}
 if(!STILE.some(s=>s[0]===STIL))STIL='mittelalter';document.documentElement.dataset.stil=STIL;leisten();
-stilwahl(document.querySelector('.unten .stil'));stilwahl(document.querySelector('#intro .stil'),1);
+stilwahl(document.querySelector('#intro .stil'),1);
 const SK=document.querySelector('.stilknopf'),SF=document.querySelector('.stilfeld'),feld=z=>{SF.hidden=!z;SK.setAttribute('aria-expanded',z)};stilwahl(SF.querySelector('.stil'),1);
-SK.onclick=()=>feld(SF.hidden);SF.addEventListener('click',e=>{if(e.target.closest('button'))feld(false)});document.addEventListener('click',e=>{if(!e.target.closest('.wahl'))feld(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')feld(false)});
+SK.onclick=()=>feld(SF.hidden);SF.addEventListener('click',e=>{if(e.target.closest('.stil button'))feld(false)});document.addEventListener('click',e=>{if(!e.target.closest('.wahl'))feld(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')feld(false)});
 // Das Wetter der letzten Wochen bleibt auf dem Gerät, damit ältere Blätter ihr Bild behalten
 let ALTWETTER={};try{ALTWETTER=JSON.parse(localStorage.wetter||'{}')}catch(e){}
 D.forEach(a=>wetter(a.querySelector('.wx'),ALTWETTER[a.dataset.d]||null));
