@@ -273,8 +273,8 @@ Q Nuss: Almansor (Heine)
 
 # 2027-05-11
 S Heute geht es um einen Landkreis, den 1945 niemand besetzen wollte.
-J 1960|Buenos Aires|Der Mossad greift Adolf Eichmann auf dem Heimweg vom Bus. Der Hinweis kam vom hessischen Generalstaatsanwalt Fritz Bauer.
 J 1812|London|Premierminister Spencer Perceval wird im Vorraum des Parlaments erschossen. Er ist bis heute der einzige britische Regierungschef, dem das passierte.
+J 1878|Berlin|Der Klempnergeselle Max Hödel schießt Unter den Linden auf Kaiser Wilhelm I. und trifft niemanden. Bismarck will daraufhin die Sozialdemokraten verbieten, scheitert damit aber zunächst im Reichstag.
 H Fundstück|Die vergessenen 42 Tage
 Der Krieg ist vorbei, ganz Deutschland ist besetzt. Nur im Erzgebirge, rund um Schwarzenberg, kommt niemand. Die Amerikaner stehen im Westen, die Sowjets im Osten, dazwischen leben mehrere Hunderttausend Menschen ohne Besatzungsmacht. Es gibt keine Post, keinen Strom nach Plan und fast nichts zu essen.
 ## Selbstverwaltung
@@ -290,7 +290,7 @@ Im Mai 1997 spielt Schachweltmeister Garri Kasparow in New York gegen den Rechne
 Kasparow gewinnt, aber der Zug lässt ihm keine Ruhe. Er schließt daraus, dass der Computer viel weiter vorausrechnet als er selbst.
 Danach spielt er schlechter. In der zweiten Partie gibt er in einer Stellung auf, die er noch hätte halten können. Am 11. Mai verliert er die sechste nach 19 Zügen und damit den Wettkampf.
 Jahre später erzählte ein Entwickler, was es mit dem rätselhaften Zug auf sich hatte. Das Programm war hängen geblieben und hatte irgendetwas gewählt.
-Q Eichmann: Adolf Eichmann; Spencer Perceval
+Q Jahrestage: Spencer Perceval; Max Hödel
 Q Schach: Deep Blue; en:Deep Blue versus Garry Kasparov
 Q Nuss: Regierung Dönitz
 
@@ -351,8 +351,8 @@ Q Nuss: Das Treffen in Telgte; Courasche
 
 # 2027-05-14
 S Heute geht es um Klassenzimmer mit Kopfhörern.
-J 1948|Tel Aviv|David Ben-Gurion ruft den Staat Israel aus. In der Nacht greifen die Nachbarstaaten an.
 J 1643|Saint-Germain|Ludwig XIV. wird König von Frankreich. Er ist vier Jahre alt und bleibt es 72 Jahre lang.
+J 1955|Warschau|Acht Staaten gründen den Warschauer Pakt, wenige Tage nach dem Beitritt der Bundesrepublik zur NATO. 1968 marschiert er ein, und zwar bei einem eigenen Mitglied, der Tschechoslowakei.
 H Schule damals|Das Sprachlabor
 Um 1970 galt an westdeutschen Schulen ein Raum als Inbegriff der Zukunft. Er hatte Kabinen mit Trennwänden, Kopfhörer, Mikrofone und Tonbänder. Vorn saß der Lehrer an einem Schaltpult und konnte sich bei jedem Schüler unbemerkt zuschalten.
 Dahinter steckte eine Theorie. Sprache sei Verhalten, so lehrte der amerikanische Psychologe B. F. Skinner, und Verhalten lasse sich trainieren. Also gab das Band einen Satz vor, der Schüler formte ihn um, das Band sagte die Lösung, der Schüler sprach nach. Die Übung hieß „pattern drill“. Man konnte sie fehlerfrei bewältigen und dabei an Fußball denken.
@@ -372,6 +372,7 @@ Heinrich IV. überlebt mindestens ein Dutzend Anschläge. Am 14. Mai 1610 steckt
 1793 öffnen Revolutionäre die Königsgräber in Saint-Denis. Der Leichnam ist gut erhalten, man stellt ihn aus. Danach fehlt angeblich der Kopf.
 2010 untersuchen Forscher einen mumifizierten Schädel, den ein Rentner auf dem Dachboden verwahrt. Ein Ohrloch passt, eine Narbe passt. Der Fund geht um die Welt, und der Chef des Hauses Bourbon nimmt ihn entgegen.
 2013 vergleicht ein Labor das Erbgut mit lebenden Bourbonen. Es passt nicht. Die Forscher streiten seither, und der Kopf wartet im Tresor einer Bank.
+Q Warschau: Warschauer Pakt
 Q Pocken: Edward Jenner; Francisco Javier de Balmis; en:Balmis Expedition
 Q König: Heinrich IV. (Frankreich); François Ravaillac
 Q Nuss: Noam Chomsky; Verbal Behavior

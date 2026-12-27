@@ -111,7 +111,7 @@ Q Nuss: Udo Lindenberg
 G Guten Tag
 S Heute vor fünfzig Jahren begann der Deutsche Herbst. Es geht um einen Zettel, der liegen blieb.
 J 1698|Moskau|Zar Peter ist aus dem Westen zurück und schneidet seinen Adligen die Bärte ab. Wer ihn behalten will, zahlt später Steuer und bekommt eine Marke.
-J 1972|München|Palästinensische Terroristen überfallen die Unterkunft der israelischen Olympiamannschaft. Elf Israelis und ein Polizist sterben.
+J 1936|Neuschottland|Beryl Markham fliegt als erste Frau allein von Ost nach West über den Atlantik. Weil die Benzinleitung einfriert, endet der Flug mit der Nase voran im Moor.
 H Fundstück|Zum Renngraben 8
 Am 5. September 1977 wird in Köln der Arbeitgeberpräsident Hanns Martin Schleyer entführt. Die RAF erschießt seinen Fahrer und drei Polizisten. Sie will elf Gefangene freipressen. Eine der größten Fahndungen der Republik beginnt.
 Die Polizei weiß ziemlich genau, was sie sucht: ein Hochhaus an einer Autobahn, mit Tiefgarage und Aufzug, vor kurzem gemietet, Kaution bar bezahlt.
@@ -129,6 +129,7 @@ Ein kleines Team um Carl Sagan hatte wenige Monate Zeit, die Menschheit zusammen
 Die Beatles waren einverstanden, ihre Plattenfirma nicht. Das Bild eines nackten Paares verbot die NASA.
 Drauf ist auch eine Stunde Gehirnströme von Ann Druyan. Sie dachte dabei an Geschichte und daran, dass sie sich gerade verlobt hatte, mit Sagan, am Telefon.
 Die Platte hält rund eine Milliarde Jahre. In 40.000 kommt sie zum ersten Mal in die Nähe eines anderen Sterns.
+Q Neuschottland: Beryl Markham
 Q All: Voyager Golden Record; Carl Sagan
 Q Nuss: Rasterfahndung
 
@@ -326,7 +327,7 @@ Q Nuss: Höhle von Altamira
 # 2027-09-13
 S Heute geht es um eine Schrift, die Oma lesen konnte, und um einen Befehl um drei Zigarren.
 J 1848|Vermont|Bei einer Sprengung fliegt dem Vorarbeiter Phineas Gage eine Eisenstange durch den Kopf. Er steht auf, spricht und lebt noch elf Jahre.
-J 1993|Washington|Rabin und Arafat geben sich im Garten des Weißen Hauses die Hand. Bill Clinton schiebt von hinten ein wenig nach.
+J 1922|Libyen|In al-ʿAzīzīya misst man 58 Grad, neunzig Jahre lang der Weltrekord. 2012 wird er gestrichen: Der Beobachter war neu und hat das Thermometer wohl falsch abgelesen.
 H Schule damals|Rauf, runter, rauf
 Auf den Dachböden liegen Feldpostbriefe, die in der Familie niemand mehr lesen kann. Schuld ist angeblich „Sütterlin“. Meistens ist es keines.
 1911 bat das preußische Kultusministerium den Grafiker Ludwig Sütterlin aus Berlin, eine Schrift für Schulanfänger zu entwerfen. Bis dahin schrieb man Kurrent, schräg und mit einer Spitzfeder, die beim Druck dicker wird. Für Sechsjährige war das eine Quälerei. Sütterlin stellte die Buchstaben gerade, machte sie rund und ließ sie mit einer stumpfen Feder in einem Strich schreiben.
@@ -348,6 +349,7 @@ Der Zettel wandert die Ränge hinauf. Ein Offizier erkennt die Handschrift des S
 Dann wartet er achtzehn Stunden.
 Vier Tage später kommt es am Antietam zum blutigsten Tag des Krieges, mit 23.000 Toten, Verwundeten und Vermissten. Lee entkommt. Es reichte Lincoln immerhin, um die Befreiung der Sklaven zu verkünden.
 Wer die Zigarren geraucht hat, ist nicht überliefert.
+Q Libyen: Temperaturextrema; Arizona State University <https://news.asu.edu/20120913_weather_record>
 Q Québec: Schlacht auf der Abraham-Ebene; James Wolfe
 Q Maryland: Schlacht am Antietam
 Q Nuss: Deutsche Kurrentschrift

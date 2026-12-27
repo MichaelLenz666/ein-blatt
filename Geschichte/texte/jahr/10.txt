@@ -136,7 +136,7 @@ Q Nuss: Reinhard Furrer
 # 2027-10-06
 S Heute geht es um den Rang des Studienrats, um eine Niederlage der Römer und um den ersten gesprochenen Satz im Kino.
 J 1536|Vilvoorde|William Tyndale wird erwürgt und verbrannt, weil er die Bibel ins Englische übersetzt hat. Drei Viertel seines Textes stehen später in der King-James-Bibel.
-J 1981|Kairo|Bei einer Militärparade springen Soldaten von einem Lastwagen und erschießen Präsident Sadat. Er hatte Frieden mit Israel geschlossen.
+J 1683|Philadelphia|Dreizehn Familien aus Krefeld kommen an und gründen Germantown. 1688 geht von dort der erste Protest gegen die Sklaverei in Amerika aus.
 H Schule damals|So viel wert wie ein Richter
 Am 6. Oktober 1903 gründen Gymnasiallehrer in Halle einen Verband. Sie nennen sich akademisch gebildete Lehrer, und das ist auch schon das Programm. Mit Volksschullehrern will man nicht verwechselt werden.
 Ihr Maß ist der Richter. Beide haben studiert, doch der Jurist verdient mehr, trägt den besseren Titel und wird früher zum Ball eingeladen. Dagegen kämpfen die Oberlehrer jahrzehntelang mit Eingaben, Tabellen und Statistiken über ihre Sterblichkeit.
@@ -160,6 +160,7 @@ Vor hundert Jahren, am 6. Oktober 1927, läuft in New York „Der Jazzsänger“
 Geplant war nur, dass Al Jolson singt. Der Ton lief von einer Schallplatte, die man neben dem Projektor abspielte. Jolson redete aber zwischen zwei Liedern einfach los: Warten Sie, Sie haben noch gar nichts gehört. Man ließ es drin.
 Das Publikum tobte. In zwei Jahren war der Stummfilm am Ende, und mit ihm Zehntausende Kinomusiker und mancher Star mit der falschen Stimme.
 Sam Warner, der das bei Warner Brothers durchgesetzt hatte, erlebte es nicht. Er war am Tag vor der Premiere mit vierzig Jahren gestorben. Keiner der Brüder saß im Saal.
+Q Philadelphia: Franz Daniel Pastorius
 Q Orange: Schlacht bei Arausio
 Q New York: Der Jazzsänger (1927)
 Q Nuss: Militäranwärter

@@ -504,7 +504,7 @@ Q Altdorf: Wilhelm Tell
 Q Nuss: Gradierwerk
 
 # 2027-11-19
-S Heute geht es um zehn Minuten mit den Eltern, um einen Staatsbesuch beim Feind und um eine sehr kurze Rede.
+S Heute geht es um zehn Minuten mit den Eltern, um zwölf Amerikaner im Schnee und um eine sehr kurze Rede.
 J 1819|Madrid|Der Prado wird eröffnet, zuerst mit gut dreihundert Bildern spanischer Maler.
 J 1942|Stalingrad|Die Rote Armee greift an den Flanken an, wo schlecht ausgerüstete Rumänen stehen. Vier Tage später ist die 6. Armee eingeschlossen.
 H Schule heute|Zehn Minuten pro Kind
@@ -516,11 +516,12 @@ Im Grundgesetz stehen zwei Sätze, die sich reiben. Nach Artikel 6 ist Erziehung
 + Einordnung: Im Alltag heißt das E-Mail um 22 Uhr. Früher fragten Eltern das Kind, was es angestellt habe. Dass sie heute den Lehrer fragen, wird viel beklagt. Beweisen lässt es sich schlecht.
 QH -: Elternsprechtag; Elternrecht; Plakat zur Elternbeiratswahl, Deutsche Digitale Bibliothek <https://www.deutsche-digitale-bibliothek.de/item/TFQDNITMXAR3CPD4UYKZJWV6OEQ4IGZW>
 N Welcher Artikel des Grundgesetzes regelt das Schulwesen?|Artikel 7.|Dort steht auch, dass kein Lehrer gegen seinen Willen Religion unterrichten muss.
-F Der Gast aus Kairo
-Am Abend des 19. November 1977, vor fünfzig Jahren, landet auf dem Flughafen bei Tel Aviv eine ägyptische Maschine. Die Länder sind im Kriegszustand. Auf dem Dach liegen Scharfschützen, falls Terroristen aussteigen sollten.
-Es steigt Präsident Anwar as-Sadat aus. Zehn Tage zuvor hatte er im Parlament gesagt, er würde für den Frieden bis nach Jerusalem gehen. Die Abgeordneten klatschten und hielten es für eine Redensart. Ministerpräsident Begin schickte die Einladung über die Amerikaner.
-Die Militärkapelle hatte die ägyptische Hymne vom Radio abgehört, weil es keine Noten gab. Am Rollfeld begrüßte Sadat Golda Meir. Er habe schon lange auf sie gewartet, soll sie gesagt haben.
-1979 schlossen beide Länder Frieden, und der hält bis heute. Sadat wurde 1981 bei einer Militärparade von eigenen Soldaten erschossen.
+F Zwölf auf dem Gletscher
+Am 19. November 1946 verliert ein amerikanischer Militärpilot in den Wolken über den Alpen die Orientierung. Mit 280 Stundenkilometern setzt seine Maschine in 3.350 Metern Höhe auf dem Gauligletscher im Berner Oberland auf, rutscht bergauf und bleibt zwischen zwei Spalten im Schnee stecken. Alle zwölf Insassen leben.
+Über Funk melden sie sich aus den französischen Alpen, denn dort glauben sie zu sein. Nach zwei Tagen fällt dem Chef des Flugplatzes Meiringen auf, dass er sie erstaunlich gut hört.
+Achtzig Flugzeuge suchen. Entdeckt wird das Wrack vom Vater des Piloten, einem General. Man wirft Hilfspakete ab, bis ein Sack Kohle die Tragfläche trifft. Da schreiben die Gestrandeten „FINI“ in den Schnee.
+Die Amerikaner schicken einen Sonderzug mit 150 Gebirgsjägern. Schneller sind zwei Schweizer auf Skiern, nach dreizehn Stunden Marsch. Am 24. November landen zwei Fieseler Störche mit Kufen auf dem Eis und bringen alle ins Tal. So begann die Luftrettung in den Alpen.
+Das Flugzeug schneite ein. Inzwischen gibt der Gletscher es stückweise zurück.
 K Zwei Stunden und zwei Minuten
 Am 19. November 1863 wird bei Gettysburg ein Soldatenfriedhof eingeweiht. Festredner ist Edward Everett, der berühmteste Redner Amerikas. Man hat den Termin sogar um vier Wochen verlegt, damit er sich vorbereiten kann. Er spricht zwei Stunden, frei und auswendig, mit Vergleichen aus dem alten Griechenland.
 Dann sagt der Präsident ein paar passende Worte. Lincoln braucht keine drei Minuten. Der Fotograf ist noch nicht so weit. Man sieht ihn auf dem einzigen Bild nur klein in der Menge.
@@ -528,7 +529,7 @@ Eine Zeitung aus der Gegend nannte die Rede dummes Geschwätz. Sie entschuldigte
 Everett schrieb Lincoln am nächsten Tag, er wäre froh, in zwei Stunden so viel gesagt zu haben wie dieser in zwei Minuten.
 Q Madrid: Museo del Prado
 Q Stalingrad: Operation Uranus
-Q Tel Aviv: Anwar as-Sadat
+Q Gauligletscher: Flugunfall auf dem Gauligletscher
 Q Gettysburg: Gettysburg-Rede
 Q Nuss: Artikel 7 des Grundgesetzes für die Bundesrepublik Deutschland
 
@@ -784,7 +785,7 @@ Q Pazifik: Ferdinand Magellan; Antonio Pigafetta
 Q Nuss: Gaudete
 
 # 2027-11-29
-S Heute geht es um Hosen mit Gummizug, um 33 Stimmen und um ein Schaf, das man hören konnte.
+S Heute geht es um Hosen mit Gummizug, um eine Nachtschicht in London und um ein Schaf, das man hören konnte.
 J 1780|Wien|Maria Theresia stirbt nach vierzig Jahren Regierung. Sie hatte sechzehn Kinder und führte zwei große Kriege gegen Friedrich II.
 J 1945|Belgrad|Titos Parlament schafft die Monarchie ab. Jugoslawien wird Republik, und der junge König bleibt im Exil.
 H Schule heute|Die Jogginghose vor der Schulkonferenz
@@ -796,11 +797,11 @@ Im Jahr 2000 führte eine Schule in Hamburg-Sinstorf einheitliche Kleidung ein. 
 + Umgekehrt: In England trugen zuerst die Armen Uniform. Seit 1552 bekamen Waisen an Christ's Hospital einen billigen blauen Rock. Heute kostet ein Platz dort viel Geld, und der Rock ist noch derselbe.
 QH -: Schuluniform; Bericht bei Legal Tribune Online <https://www.lto.de/recht/nachrichten/n/unterrichtsausschluss-schule-wegen-jogginghose-nicht-rechtmaessig>
 N Von welchem Modeschöpfer stammt der Satz über Jogginghosen und die Kontrolle über das Leben?|Karl Lagerfeld.|Er sagte ihn 2012 in einer Fernsehsendung. Wenig später zeigte sein Haus selbst welche auf dem Laufsteg.
-F 33 zu 13
-Am 29. November 1947, vor achtzig Jahren, stimmt die Vollversammlung der Vereinten Nationen in New York über Palästina ab. Die Briten wollen das Land loswerden. Vorgeschlagen sind ein jüdischer und ein arabischer Staat, dazu ein internationales Jerusalem.
-Nötig ist eine Zweidrittelmehrheit, und hinter den Kulissen wird um jede Stimme gefeilscht. Dafür sind am Ende 33 Staaten, auch die USA und die Sowjetunion. 13 sind dagegen, darunter alle arabischen. Großbritannien enthält sich.
-In Jerusalem sitzen die Menschen mit Strichlisten vor dem Radio. In den jüdischen Vierteln tanzt man auf den Straßen. Die arabische Seite lehnt ab. Zwei Drittel der Einwohner seien Araber, und niemand habe sie gefragt.
-Am nächsten Tag gab es die ersten Toten. Der jüdische Staat entstand im Mai 1948, der arabische nicht. Die Grenzen auf der Karte von 1947 galten keinen einzigen Tag.
+F Die Zeitung ist schon fertig
+In der Nacht zum 29. November 1814 sollen die Drucker der Londoner „Times“ warten. Es kämen noch wichtige Nachrichten vom Kontinent, sagt der Verleger John Walter. Kurz vor sechs Uhr früh kommt er wieder herein und teilt ihnen mit, die Zeitung sei bereits gedruckt, und zwar mit Dampf.
+Die Maschinen hatte er heimlich aufstellen lassen, aus Angst, die Drucker könnten sie zerschlagen. Er versprach ihnen den Lohn, bis sie eine andere Arbeit gefunden hätten.
+Erfunden hatte die Schnellpresse ein Deutscher, Friedrich Koenig aus Eisleben. In Suhl war er mit einer Presse aus Holz gescheitert, denn es fehlte an Geld und an Leuten, die Metall genau genug bearbeiten konnten. In London fand er einen Geldgeber und den Stuttgarter Mechaniker Andreas Bauer. Ihre Maschine schaffte 1.100 Bogen in der Stunde, die beste Handpresse etwa 250.
+Mit den Geldgebern zerstritt er sich. 1817 zog er mit Bauer in ein ehemaliges Kloster bei Würzburg. Die Firma Koenig & Bauer baut bis heute Druckmaschinen.
 K Maria hatte ein kleines Schaf
 Am 29. November 1877, vor 150 Jahren, zeichnet Thomas Edison eine Walze mit einer Kurbel und einer Nadel. Sein Mechaniker John Kruesi, ein gelernter Schlosser aus der Schweiz, soll sie bauen. Er fragt, wozu das gut sei. Sie soll sprechen, sagt Edison. Kruesi hält das für einen Witz.
 Eine Woche später legt Edison Stanniol um die Walze und ruft den Kinderreim vom Lamm hinein. Er dreht zurück. Die Maschine wiederholt es. „Gott im Himmel“, soll Kruesi auf Deutsch gesagt haben.
@@ -808,7 +809,7 @@ Edison schrieb eine Liste mit zehn Verwendungen, darunter die letzten Worte Ster
 Die Folie riss nach wenigen Malen. Der erste Satz der Tontechnik ist deshalb verloren.
 Q Wien: Maria Theresia
 Q Belgrad: Sozialistische Föderative Republik Jugoslawien
-Q New York: UN-Teilungsplan für Palästina
+Q London: Friedrich Koenig; The Times; News UK Archives <https://medium.com/@NewsUKArchives/the-koenig-bauer-printing-press-222a42e959e0>
 Q Menlo Park: Phonograph; Thomas Alva Edison
 Q Nuss: Karl Lagerfeld
 

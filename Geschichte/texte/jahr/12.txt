@@ -397,7 +397,7 @@ Q Mond: Eugene Cernan
 Q Nuss: Isa ibn Maryam
 
 # 2027-12-15
-S Heute geht es um ein Horn im Winterwald, um den Mann im Glaskasten und um eine Sprache voller Hoffnung.
+S Heute geht es um ein Horn im Winterwald, um einen Bandleader im Nebel und um eine Sprache voller Hoffnung.
 J 1791|USA|Die ersten zehn Zusätze zur Verfassung treten in Kraft, darunter Redefreiheit und Waffenrecht. Vergessen hatte man sie nicht, man hatte sie für überflüssig gehalten.
 J 1890|Standing Rock|Indianerpolizisten sollen Sitting Bull festnehmen und erschießen ihn dabei vor seiner Hütte.
 H Vor der Haustür|Das Mittwinterhorn
@@ -409,11 +409,11 @@ Im Emsland, im Bentheimer Land und im westlichen Münsterland bliesen früher di
 + Legende: Es heißt gern, schon die Germanen hätten so die Wintergeister vertrieben. Belege gibt es dafür nicht. Hörner aus Holz brauchte man auf Höfen zum Rufen und Warnen, bei Feuer oder bei fremden Soldaten.
 QH -: Mittwinterhorn; Dietmar Sauermann, Weihnachten in Westfalen <https://www.lwl.org/voko-download/BilderNEU/422_006Sauermann.pdf>
 N Wie heißen die Töne, die man auf einem Rohr ohne Löcher und Ventile spielen kann?|Naturtöne.|Man wechselt sie nur mit den Lippen. Deshalb klingen Alphorn, Jagdhorn und Barocktrompete verwandt.
-F Der Mann im Glaskasten
-Am 15. Dezember 1961 verurteilt ein Gericht in Jerusalem Adolf Eichmann zum Tode. Er hatte die Züge in die Vernichtungslager organisiert. Agenten hatten ihn in Buenos Aires vor seinem Haus gefasst und in der Uniform einer Fluggesellschaft außer Landes gebracht.
-Der Prozess war der erste, der weltweit im Fernsehen lief. Mehr als hundert Überlebende sagten aus. In Israel hatte man über das Erlebte bis dahin wenig gesprochen, und auch in deutschen Wohnzimmern hörte man es zum ersten Mal.
-Eichmann saß hinter Panzerglas, ordnete Akten und sagte, er habe nur gehorcht. Hannah Arendt nannte das die Banalität des Bösen. Später bekannte Tonbänder aus Argentinien zeigen ihn anders. Er bedauerte dort, nicht mehr Juden umgebracht zu haben.
-Es ist das einzige Todesurteil, das ein israelisches Zivilgericht je vollstrecken ließ.
+F Ein Platz war noch frei
+Am 15. Dezember 1944 steigt Major Glenn Miller auf einem Flugplatz in England in eine kleine einmotorige Maschine. Er ist einer der bekanntesten Bandleader Amerikas und will nach Paris, um Quartiere für sein Orchester zu besorgen. Wegen des Wetters sind die regulären Flüge gestrichen. Ein befreundeter Offizier bietet ihm einen Platz an. Auf einer Passagierliste stehen die beiden nicht.
+Das Flugzeug kommt nie an. Auffällig wird das erst drei Tage später, als die Band in Paris eintrifft und ihr Chef nicht da ist. Die Öffentlichkeit erfährt es an Heiligabend.
+Danach blühten die Gerüchte. Eines handelte von einem Pariser Bordell. Ein anderes klang lange überzeugend: Britische Bomber hatten einen Angriff auf Siegen abgebrochen und ihre Last über dem Kanal abgeworfen, und ein Navigator wollte darunter ein kleines Flugzeug gesehen haben. Nach neueren Berechnungen waren sie aber anderthalb Stunden zu früh dort.
+Wahrscheinlich versagte in der Kälte einfach die Technik. Das Wrack hat nie jemand gefunden.
 K Doktor Hoffnung
 Am 15. Dezember 1859 wird in Białystok Ludwik Zamenhof geboren. In der Stadt leben Juden, Polen, Russen, Deutsche und Belarussen, und sie können einander nicht leiden. Das Kind glaubt, es liege an den Sprachen.
 Mit neunzehn feiert er im Freundeskreis eine selbst erfundene. Der Vater verbrennt später die Hefte, weil er Ärger fürchtet. Der Sohn fängt von vorn an, wird Augenarzt und veröffentlicht 1887 ein kleines Buch. Er nennt sich darin „Doktoro Esperanto“, der Hoffende.
@@ -421,7 +421,7 @@ Die Grammatik passt auf eine Seite und hat keine Ausnahmen. Hitler hielt Esperan
 Zamenhofs drei Kinder wurden von den Deutschen ermordet. Muttersprachler gibt es heute etwa tausend.
 Q USA: Bill of Rights (Vereinigte Staaten)
 Q Standing Rock: Sitting Bull
-Q Jerusalem: Eichmann-Prozess; Adolf Eichmann
+Q Ärmelkanal: Glenn Miller; National WWII Museum <https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon>
 Q Białystok: Ludwik Lejzer Zamenhof
 Q Nuss: Naturton
 

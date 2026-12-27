@@ -99,8 +99,8 @@ Q Nuss: Burg Bentheim
 
 # 2027-06-05
 S Heute geht es um Arbeitsblätter mit freundlichen Grüßen.
-J 1967|Naher Osten|Israels Luftwaffe zerstört am Morgen die ägyptische am Boden. Nach sechs Tagen ist der Krieg vorbei. Seine Folgen sind es nicht.
 J 1224|Neapel|Friedrich II. gründet eine Universität, damit seine Beamten nicht im papsttreuen Bologna studieren. Es ist die erste durch einen Staat gegründete.
+J 1945|Berlin|Die vier Siegermächte übernehmen die oberste Regierungsgewalt in Deutschland. Eine deutsche Regierung gibt es nicht mehr.
 H Schule heute|Kostenlos und gut gemeint
 Im Fach der Lehrerzimmer liegt manchmal ein hübsch gemachtes Heft. Es erklärt das Geld, die Ernährung oder die Energiewende, und es kostet nichts. Auf der letzten Seite steht dann, wer es bezahlt hat.
 Schulbücher müssen in den meisten Ländern zugelassen werden. Zusatzmaterial prüft niemand. Bei einer Zählung fanden die Augsburger Pädagogin Eva Matthes und ihr Team im Netz mehrere Hunderttausend kostenlose Angebote. Unter den großen deutschen Unternehmen gaben die meisten selbst welche heraus.
@@ -122,6 +122,7 @@ Am 5. Juni 1967 fahren vierzehn Schiffe durch den Suezkanal, als der Krieg ausbr
 Zwei Schiffe sind deutsch, und eines davon heißt „Münsterland“. Bald sind alle vom Wüstensand gelb überzogen. Die Mannschaften aus Ost und West besuchen einander, gründen einen Verein, feiern Gottesdienst auf dem deutschen Schiff und schauen Filme auf dem bulgarischen. 1968 veranstalten sie eigene Olympische Spiele. Sie malen Briefmarken, und die Post befördert sie wirklich.
 Alle paar Monate wechselt die Besatzung. 1975 wird der Kanal wieder frei.
 Nur die beiden Deutschen kommen aus eigener Kraft nach Hause. Die „Münsterland“ hatte für die Reise von Australien nach Hamburg acht Jahre, drei Monate und fünf Tage gebraucht.
+Q Berlin: Berliner Erklärung (Alliierte)
 Q Marshall: Marshallplan; George C. Marshall
 Q Flotte: Gelbe Flotte
 Q Nuss: Lobbyismus
@@ -153,7 +154,7 @@ Q Nuss: Mulberry-Hafen
 # 2027-06-07
 S Heute geht es um das Gerät in der Hosentasche.
 J 1494|Tordesillas|Spanien und Portugal teilen die unentdeckte Welt mit einem Strich durch den Atlantik. Deshalb spricht Brasilien Portugiesisch.
-J 1973|Jerusalem|Willy Brandt besucht als erster Bundeskanzler Israel. Bei Masada weht der Wind seinen Hubschrauber fast vom Berg.
+J 1905|Kristiania|Das norwegische Parlament erklärt die Union mit Schweden für aufgelöst. Die Begründung: Der König bringe keine Regierung mehr zustande und handle also nicht mehr als König.
 H Schule heute|Das Handyverbot
 Wenn ein Handy während der Klassenarbeit klingelte, war das vor zwanzig Jahren ein Zwischenfall. Heute klingelt nichts mehr. Es vibriert, und zwar ununterbrochen. Seit 2025 diskutieren deshalb alle Länder dieselbe Frage. Im Frühjahr 2026 hatten acht Länder Verbote erlassen. Nordrhein-Westfalen verlangt stattdessen von jeder Schule eigene Regeln.
 ## Was die Forschung weiß
@@ -173,6 +174,7 @@ Am 7. Juni 2002 meldet eine Firma in Brandenburg Insolvenz an. Cargolifter wollt
 Sie ist 360 Meter lang und so hoch, dass die Freiheitsstatue hineinpasst. Es ist die größte freitragende Halle der Welt. Das Luftschiff dazu fehlt.
 Dann kommt ein Investor aus Malaysia, heizt auf 26 Grad und schüttet Sand auf. Seit 2004 gibt es darin einen Regenwald, eine Lagune und Bademeister.
 Im Winter liegt draußen der brandenburgische Schnee. Ein paar frühere Aktionäre haben erzählt, sie seien einmal zum Baden hingefahren. Man wolle schließlich etwas haben von seinem Geld.
+Q Kristiania: Union zwischen Schweden und Norwegen
 Q Messines: Schlacht von Messines
 Q Halle: Cargolifter; Tropical Islands
 Q Nuss: Phaidros
