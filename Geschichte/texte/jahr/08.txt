@@ -316,7 +316,7 @@ Q Nuss: Numerus clausus
 
 # 2027-08-13
 S Heute ist Freitag, der 13. August. Es geht um eine Mauer im Schulbuch und um einen Aberglauben, der jünger ist als man denkt.
-J 1521|Tenochtitlan|Die Hauptstadt der Azteken fällt nach 75 Tagen Belagerung. Die Spanier hatten Zehntausende indianische Verbündete und die Pocken dabei.
+J 1521|Tenochtitlan|Die Hauptstadt der Azteken fällt nach 75 Tagen Belagerung. Die Spanier hatten Zehntausende Verbündete, vor allem aus Tlaxcala, und die Pocken dabei.
 J 1792|Paris|Die königliche Familie wird in den Temple gebracht. Der Diener bekommt eine Quittung für den König.
 H Schule damals|Wie erklärt man eine Mauer?
 In der Nacht zum 13. August 1961 riegelt die DDR die Grenze zu West-Berlin ab. Erst Stacheldraht, dann Steine. Zwei Wochen später beginnt in vielen Bezirken das Schuljahr, und die Lehrer müssen erklären, was da steht.
@@ -465,7 +465,7 @@ Darüber empörten sich viele, die ihn nicht gekannt hatten. Es kamen so viele P
 K CROATOAN
 Im August 1587 fährt John White von der Insel Roanoke vor Nordamerika nach England, um Vorräte zu holen. Zurück bleiben über hundert Siedler, darunter seine Tochter und seine neun Tage alte Enkelin Virginia, das erste englische Kind in Amerika.
 Er will schnell zurück sein. Dann kommt die Armada, und kein Schiff darf auslaufen. Erst nach drei Jahren steht er wieder am Strand, am 18. August 1590, dem dritten Geburtstag der Enkelin.
-Niemand ist da. Es gibt keine Toten und keine Spuren eines Kampfes. In einen Pfahl ist ein Wort geschnitten: CROATOAN. So hieß eine Insel, auf der befreundete Indianer lebten. Man hatte ein Kreuz als Zeichen für Gefahr vereinbart. Ein Kreuz fehlte.
+Niemand ist da. Es gibt keine Toten und keine Spuren eines Kampfes. In einen Pfahl ist ein Wort geschnitten: CROATOAN. So hieß eine Insel, die Heimat von Manteo, einem Verbündeten der Engländer. Man hatte ein Kreuz als Zeichen für Gefahr vereinbart. Ein Kreuz fehlte.
 White wollte hinfahren, aber ein Sturm trieb die Schiffe ab. Er sah seine Familie nie wieder. Dass die Siedler einfach zu den Nachbarn gezogen waren, wie sie es aufgeschrieben hatten, hielt man lange für die langweiligste aller Erklärungen.
 Q Zeitz: Oskar Brüsewitz
 Q Roanoke: Roanoke (Kolonie)
@@ -767,8 +767,9 @@ Q San Francisco: The Beatles
 Q Nuss: Quipu
 
 # 2027-08-30
-S Heute geht es um das erste Buch und um eine Flucht mit dem Spielzeug.
+S Heute geht es um das erste Buch und um einen Krieg, von dem man hier lange kaum sprach.
 J 1918|Moskau|Auf Lenin wird nach einer Rede in einer Fabrik geschossen. Er überlebt mit zwei Kugeln im Körper, und der Rote Terror beginnt.
+J 1978|Tempelhof|Ein Kellner aus Ost-Berlin entführt mit einer Spielzeugpistole eine polnische Maschine in den Westen. Ein eigens belebtes amerikanisches Gericht spricht ihn in fast allen Punkten frei.
 J 1999|Osttimor|Fast achtzig Prozent stimmen für die Unabhängigkeit von Indonesien. Milizen brennen daraufhin das Land nieder.
 H Schule damals|Mimi im Garten
 In zwei Tagen beginnt in Nordrhein-Westfalen die Schule, und die Kleinen bekommen ein Buch. Das Wort „Fibel“ kommt vermutlich von „Bibel“, falsch ausgesprochen von denen, die es gerade lernten.
@@ -779,18 +780,19 @@ Weil jedes Kind sie liest, waren Fibeln immer mehr als Lesehilfen. Im Kaiserreic
 + Einwand: Kritiker bemängelten die Auswahl der Klassen. Dass Kinder mit beiden Wegen lesen lernen, bestreitet niemand.
 QH -: Fibel (Schulbuch); Lesen durch Schreiben
 N Welches Tier lief jahrhundertelang vorn auf den deutschen Fibeln?|Der Hahn.|Er stand für die Wachsamkeit und das frühe Aufstehen. Es hieß, er lege fleißigen Kindern nachts eine Münze oder Süßigkeiten ins Buch. Jean Paul hat darüber einen kleinen Roman geschrieben, das „Leben Fibels“.
-F Ein Richter in Tempelhof
-Am 30. August 1978 landet eine polnische Maschine statt in Schönefeld in Tempelhof, auf dem Flugplatz der Amerikaner. Entführt hat sie Detlef Tiede, ein Kellner aus Ost-Berlin, mit einer Spielzeugpistole vom Flohmarkt. Mit ihm fliehen Ingrid Ruske und ihre Tochter. Eigentlich hätte ihr Freund aus dem Westen falsche Papiere bringen sollen, aber den hatte man verhaftet.
-Sieben weitere Fluggäste aus der DDR nutzen die Gelegenheit und bleiben auch da.
-Die Amerikaner haben gerade ein Abkommen gegen Flugzeugentführer unterschrieben. Freilassen geht nicht, ausliefern erst recht nicht. Sie erwecken ein Besatzungsgericht zum Leben, das noch nie getagt hat, und holen einen Richter aus New Jersey, Herbert Stern.
-Washington teilt ihm mit, die Verfassung gelte in Berlin nicht. Stern sieht das anders und setzt zwölf Berliner als Geschworene ein. Sie sprechen Tiede in fast allen Punkten frei. Die übrige Strafe hat er schon abgesessen.
-Danach bestellte man Stern nicht wieder.
+F Zwölftausend Speere
+Am 30. August 1905 stürmen Tausende Männer gegen die deutsche Militärstation Mahenge im Süden des heutigen Tansania. Sie tragen Kränze aus Hirse. Geweihtes Wasser, auf Swahili maji, soll die Kugeln abperlen lassen. Hauptmann Theodor von Hassel, Vater eines späteren Verteidigungsministers, hat zwei Maschinengewehre aufstellen lassen. Mindestens sechshundert Angreifer sterben.
+Die Ursachen des Krieges waren handfest: Zwangsarbeit auf Baumwollfeldern, Kopfsteuer und Prügel. Im Juli hatten Bauern im Dorf Nandete die Baumwolle ausgerissen. Rund zwanzig Völker schlossen sich an.
+Die Schutztruppe brannte daraufhin Dörfer, Felder und Vorräte nieder. Die meisten Opfer verhungerten. Schätzungen reichen von 75.000 bis 300.000 Toten. Unter ihnen waren fünfzehn Europäer.
+Etwa zwölftausend erbeutete Speere gingen nach Berlin. Man wollte sie als Anschauungsmaterial an Schulen verteilen. Weil manche vergiftet waren, wurden die meisten verbrannt.
+In Songea hängte man 1906 den Ngoni-Führer Songea Mbano und 66 weitere Männer. 2023 bat Bundespräsident Steinmeier dort um Verzeihung. Nach Songeas Schädel sucht man noch.
 K Das rote Telefon ist kein Telefon
 In Filmen ist es rot und steht auf dem Schreibtisch des Präsidenten. In Wirklichkeit war es ein Fernschreiber und stand im Pentagon. Am 30. August 1963 ging die Leitung zwischen Washington und Moskau in Betrieb.
 In der Kubakrise hatte es Stunden gedauert, Chruschtschows Briefe zu übermitteln und zu übersetzen. Das sollte nicht noch einmal passieren. Einen Hörer wollte man nicht, weil man sich beim Sprechen leicht missversteht.
 Zur Probe schickte Washington den Satz vom schnellen braunen Fuchs, der über den faulen Hund springt, weil darin alle Buchstaben vorkommen. In Moskau soll man gefragt haben, was das zu bedeuten habe. Die Russen schickten zur Übung lieber Beschreibungen des Sonnenuntergangs.
 Im Ernstfall benutzt wurde sie zum ersten Mal 1967, im Sechstagekrieg. Verteidigungsminister McNamara erfuhr an dem Morgen, dass das Gerät unter seinem eigenen Büro stand.
-Q Tempelhof: LOT-Flug 165 <https://en.wikipedia.org/wiki/LOT_Polish_Airlines_Flight_165_(1978)>; Ein Richter für Berlin
+Q Tempelhof: LOT-Flug 165
+Q Mahenge: Maji-Maji-Aufstand; Schlacht bei Mahenge; Rede des Bundespräsidenten in Songea <https://bundespraesident.de/SharedDocs/Reden/EN/Frank-Walter-Steinmeier/Reden/2023/231101-Songea-Maji-Maji-Museum.html>
 Q Leitung: Heißer Draht
 Q Nuss: Fibel (Schulbuch)
 

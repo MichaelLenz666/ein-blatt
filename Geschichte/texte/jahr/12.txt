@@ -399,7 +399,7 @@ Q Nuss: Isa ibn Maryam
 # 2027-12-15
 S Heute geht es um ein Horn im Winterwald, um einen Bandleader im Nebel und um eine Sprache voller Hoffnung.
 J 1791|USA|Die ersten zehn Zusätze zur Verfassung treten in Kraft, darunter Redefreiheit und Waffenrecht. Vergessen hatte man sie nicht, man hatte sie für überflüssig gehalten.
-J 1890|Standing Rock|Indianerpolizisten sollen Sitting Bull festnehmen und erschießen ihn dabei vor seiner Hütte.
+J 1890|Standing Rock|Die einheimische Reservatspolizei soll den Lakota Sitting Bull festnehmen und erschießt ihn dabei vor seiner Hütte.
 H Vor der Haustür|Das Mittwinterhorn
 An dunklen Abenden im Advent hört man in Twente und in der Grafschaft Bentheim manchmal einen langen, klagenden Ton. Jemand steht über einen Brunnen gebeugt und bläst auf einem Horn, das länger ist als ein Arm. Der Brunnen verstärkt den Klang.
 Das Mittwinterhorn wird aus einem gebogenen Ast gebaut, der Länge nach aufgesägt, ausgehöhlt und wieder zusammengesetzt. Noten gibt es kaum, nur wenige Naturtöne. Jeder Hof hatte seine eigene Weise.
@@ -580,7 +580,7 @@ Später plante man eine Startbahn für Flüge nach Übersee. Im Weg lag der Elti
 QH -: Flughafen Münster/Osnabrück; LWL, Westfalen Regional <https://www.lwl.org/westfalen-regional-download/PDF/S228_FMO.pdf>
 N Wofür steht bei Flughäfen die Abkürzung mit drei Buchstaben, und wer vergibt sie?|Es ist der IATA-Code; ihn vergibt der Weltverband der Fluggesellschaften.|FMO heißt in den Listen der Flughafen bei Greven. Bei Köln/Bonn steht CGN für „Cologne“.
 F Der falsche Jubilar
-Am 21. Dezember 1949 wird Stalin siebzig. Aus aller Welt kommen Geschenke, so viele, dass man ein Moskauer Museum ausräumt, um sie zu zeigen. Darunter sind ein Reiskorn mit seinem Porträt und ein Kopfschmuck von Indianern.
+Am 21. Dezember 1949 wird Stalin siebzig. Aus aller Welt kommen Geschenke, so viele, dass man ein Moskauer Museum ausräumt, um sie zu zeigen. Darunter sind riesige chinesische Vasen und Reiskörner, auf denen seine Artikel stehen, lesbar nur mit der Lupe.
 Geboren ist er an diesem Tag nicht. Im Kirchenbuch von Gori steht der 18. Dezember nach heutigem Kalender, und zwar 1878. Er war also schon 71. In den zwanziger Jahren hat er das Datum geändert. Warum, weiß man nicht.
 Der Name stimmt auch nicht. Er hieß Dschugaschwili und benutzte im Untergrund mehrere Decknamen. „Stalin“ heißt der Stählerne.
 Gut drei Jahre später war er tot, und die Ausstellung der Geschenke wurde bald geschlossen.
@@ -591,7 +591,7 @@ Die Polizei sperrte den Berg. Statt der Gläubigen kamen Hunderte Journalisten u
 Die NASA hatte ihre Erklärung, warum die Welt nicht untergegangen sei, schon einige Tage vorher veröffentlicht.
 Q Hollywood: Schneewittchen und die sieben Zwerge (1937)
 Q Lockerbie: Lockerbie-Anschlag
-Q Moskau: Josef Stalin
+Q Moskau: Josef Stalin; New Eastern Europe <https://neweasterneurope.eu/2024/10/01/the-museum-of-gifts-for-stalins-70th-birthday/>
 Q Bugarach: Maya-Kalender; Bugarach
 Q Nuss: IATA-Flughafencode
 

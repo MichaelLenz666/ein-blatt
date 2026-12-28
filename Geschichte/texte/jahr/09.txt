@@ -526,7 +526,7 @@ Der Streit geht um die Verbindung. Führt ein Weg von Windhuk nach Auschwitz? Ma
 + Belegt: Am 2. Oktober 1904 befahl General von Trotha, auf jeden Herero zu schießen und keine Frauen und Kinder mehr aufzunehmen. Von rund 80.000 Herero überlebten vielleicht 15.000 bis 20.000.
 + Im Unterricht: Die Quellen stammen fast nur von einer Seite. Die Briefe des Nama-Führers Hendrik Witbooi sind eine der wenigen Ausnahmen. Er führte Tagebuch auf Kapholländisch, schrieb klar und ziemlich spöttisch an den Kaiserlichen Gouverneur.
 QH -: Deutsche Kolonien; Völkermord an den Herero und Nama; Hendrik Witbooi
-N Welches Kolonialgebiet pachtete das Reich 1898 in China und braute dort Bier?|Kiautschou mit der Stadt Tsingtau.|Die Brauerei gründeten 1903 Deutsche und Briten. „Tsingtao“ ist heute eine der größten Biermarken der Welt. Gebraut wurde anfangs nach dem Reinheitsgebot.
+N Welches Gebiet in China erzwang sich das Reich 1898, nachdem zwei Missionare ermordet worden waren?|Kiautschou mit der Stadt Tsingtau.|Im Europäerviertel durften Chinesen nicht wohnen. Als sich Bauern gegen den Bau der Bahn wehrten, zerstörten deutsche Soldaten im Herbst 1900 mehrere Dörfer und töteten mindestens 450 Menschen. In Erinnerung geblieben ist vor allem das Bier.
 F Und ihr könnt sagen
 Am 20. September 1792 stehen sich bei Valmy in der Champagne 34.000 Preußen und Verbündete und etwas mehr Franzosen gegenüber. Es regnet seit Tagen, und die Preußen haben die Ruhr, weil sie unreife Trauben gegessen haben. Beide schießen mit Kanonen aufeinander. Der Lehm verschluckt die Kugeln. Am Nachmittag hört man auf.
 Es gab etwa fünfhundert Tote. Die Preußen zogen ab, und am nächsten Tag schaffte Frankreich den König ab.
@@ -540,7 +540,7 @@ Drei Monate vorher hatte sie die Spielerinnen in einer eigenen Vereinigung organ
 Riggs und King wurden Freunde. Kurz vor seinem Tod sagte er am Telefon zu ihr: „Wir haben etwas verändert.“
 Q Valmy: Kanonade von Valmy
 Q Houston: Kampf der Geschlechter; Billie Jean King
-Q Nuss: Tsingtao
+Q Nuss: Kiautschou; Deutsches Historisches Museum, Tsingtau <https://www.dhm.de/archiv/ausstellungen/tsingtau/katalog/auf1_13.htm>
 
 # 2027-09-21
 S Heute geht es um Gräber aus Findlingen, um einen toten König, der vielleicht noch lebte, und um ein Steinzeitdenkmal unter dem Hammer.
@@ -586,7 +586,7 @@ F Die letzten acht
 Am 22. September 1692 hängt man in Salem in Massachusetts acht Menschen. Es sind die letzten von insgesamt neunzehn. Angefangen hatte es im Winter mit Krämpfen und Schreien von zwei Mädchen im Haus des Pfarrers.
 Wer gestand, blieb am Leben. Wer leugnete, starb. So kamen immer mehr Geständnisse und neue Namen zusammen. Der achtzigjährige Bauer Giles Corey verweigerte jede Aussage. Man legte ihm Steine auf die Brust, bis er am dritten Tag tot war. Seine Frau Martha gehörte zu den letzten acht.
 Dann schritten die Geistlichen in Boston ein. Increase Mather schrieb, es sei besser, zehn Hexen entkämen, als dass eine Unschuldige verurteilt werde.
-Die Theorie vom giftigen Mutterkorn im Brot ist beliebt, überzeugt aber wenige Fachleute. Wahrscheinlicher sind Angst vor dem Indianerkrieg und alter Streit im Dorf. Einer der Richter bat 1697 öffentlich in der Kirche um Verzeihung.
+Die Theorie vom giftigen Mutterkorn im Brot ist beliebt, überzeugt aber wenige Fachleute. Wahrscheinlicher sind Angst vor dem Grenzkrieg gegen Franzosen und Abenaki und alter Streit im Dorf. Einer der Richter bat 1697 öffentlich in der Kirche um Verzeihung.
 K Die goldenen Platten
 Im Staat New York holt der Bauernsohn Joseph Smith nach eigener Aussage am 22. September 1827 goldene Tafeln aus einem Hügel. Ein Engel habe ihm die Stelle gezeigt. Das ist heute zweihundert Jahre her.
 Die Schrift nennt er reformiertes Ägyptisch. Er übersetzt mit zwei Sehersteinen, sein Nachbar Martin Harris schreibt mit. Harris nimmt 116 Seiten mit nach Hause, um seine Frau zu überzeugen. Dort verschwinden sie.

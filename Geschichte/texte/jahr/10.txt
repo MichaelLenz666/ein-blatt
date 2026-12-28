@@ -308,7 +308,7 @@ Q Nuss: Islamischer Religionsunterricht in Deutschland
 
 # 2027-10-12
 S Heute geht es um eine Schule für die, die nicht mitkamen, um einen berühmten Satz und um einen Matrosen ohne Lohn.
-J 1492|Karibik|Nach mehr als zwei Monaten auf See betritt Kolumbus eine Insel der Bahamas. Welche es war, ist bis heute nicht sicher.
+J 1492|Karibik|Nach mehr als zwei Monaten auf See betritt Kolumbus eine Insel der Bahamas. Ihre Bewohner nennen sie Guanahani. Welche es war, ist bis heute nicht sicher.
 J 1984|Brighton|Im Grand Hotel explodiert eine Bombe der IRA. Sie gilt Margaret Thatcher, die überlebt und am Morgen ihre Rede hält.
 H Schule damals|Die Schule für die anderen
 Als Preußen, Sachsen und Braunschweig ihre Schulpflicht wirklich durchsetzten, saßen plötzlich alle Kinder in der Klasse. Bei siebzig oder achtzig Schülern fiel auf, wer nicht mitkam.
@@ -329,10 +329,11 @@ In der Nacht zum 12. Oktober 1492, gegen zwei Uhr, ruft auf der Pinta ein Matros
 Er bekommt sie nicht. Kolumbus erklärt, er habe schon am Abend zuvor ein Licht gesehen, wie eine kleine Kerze, die sich hob und senkte. Zu dieser Zeit war das Schiff noch viele Meilen vom Land entfernt.
 Die Rente ging an den Admiral. Was aus Rodrigo wurde, weiß man nicht genau. Nach einer Überlieferung ging er nach Afrika und wurde Muslim.
 In Sevilla steht heute sein Denkmal. Auf dem Sockel steht, was er gerufen hat.
+Auf den Inseln lebten die Lucayan, ein Zweig der Taíno. Kolumbus lobte ihre Freigebigkeit und nahm gleich einige von ihnen mit. Gut zwanzig Jahre später hatten spanische Sklavenjäger die Bahamas fast leer geräumt, vielleicht vierzigtausend Menschen.
 Q Karibik: Christoph Kolumbus
 Q Brighton: Margaret Thatcher
 Q Salamanca: Miguel de Unamuno; José Millán Astray; Severiano Delgados Forschung bei The Objective <https://theobjective.com/cultura/2024-07-26/>
-Q Pinta: Rodrigo de Triana
+Q Pinta: Rodrigo de Triana; Taíno; en:Lucayan people
 Q Nuss: Alfred Binet
 
 # 2027-10-13

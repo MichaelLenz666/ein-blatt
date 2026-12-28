@@ -512,11 +512,12 @@ Der Sicherheitsdienst notierte im Volk gemischte Reaktionen: Ernst, auch Beeindr
 + Legende: Goebbels habe danach gesagt, er hätte die Leute auch aus dem dritten Stock springen lassen können. Alle Fassungen gehen auf den Goebbels-Biografen Curt Riess von 1949 zurück. Er ist kein verlässlicher Zeuge.
 QH -: Sportpalastrede
 N Welcher Schauspieler, von 1942 an im Reichsfilm der große Held, saß im Sportpalast und jubelte in die Kamera?|Heinrich George.|Er starb 1946 in sowjetischer Haft in Sachsenhausen.
-K Prinz Solms erobert Texas
-1842 beschließen 21 deutsche Fürsten und Grafen in Biebrich am Rhein, eine Kolonie zu gründen, und zwar in der Republik Texas. 130 Hektar für jede Familie, dazu Kirchen und Schulen. Der Haken: Das Land gehört nach Ansicht der Komantschen den Komantschen.
+K Land, das schon jemandem gehörte
+1842 beschließen 21 deutsche Fürsten und Grafen in Biebrich am Rhein, eine Kolonie zu gründen, und zwar in der Republik Texas. 130 Hektar für jede Familie, dazu Kirchen und Schulen. Nur leben dort bereits die Komantschen, und die hat niemand gefragt.
 Zum Chef macht man Prinz Carl zu Solms-Braunfels. Er reist mit Gefolge, Uniformen und wenig Sinn für Buchhaltung. 1845 gründet er New Braunfels. Dann ist das Geld weg. Gläubiger setzen ihn fest, und sein Nachfolger muss ihn mit 10.000 Dollar auslösen.
-Tausende Auswanderer saßen derweil in Zelten an der Küste, viele starben. Der Nachfolger, Freiherr von Meusebach, nannte sich fortan schlicht John und schloss 1847 Frieden mit den Komantschen. Der Vertrag gilt als einer der wenigen, die beide Seiten hielten.
-Q Texas: Verein zum Schutze deutscher Einwanderer in Texas; Carl Prinz zu Solms-Braunfels; John O. Meusebach
+Tausende Auswanderer saßen derweil in Zelten an der Küste, viele starben. Der Nachfolger, Freiherr von Meusebach, nannte sich fortan schlicht John und verhandelte 1847 selbst mit ihnen. Der Vertrag gilt als einer der wenigen, die beide Seiten hielten.
+Den Komantschen half das nicht lange. Immer mehr Siedler kamen, weiße Jäger rotteten die Bisons fast aus, von denen sie lebten, und 1875 zwang die Armee die letzten in ein Reservat. In Fredericksburg feiern Nachkommen beider Seiten den Vertrag bis heute.
+Q Texas: Verein zum Schutze deutscher Einwanderer in Texas; Carl Prinz zu Solms-Braunfels; John O. Meusebach; Komantschen
 Q Nuss: Heinrich George
 Q Jahrestage: 18. Februar
 
@@ -527,16 +528,17 @@ J 1807|Preußens letzte Festungen|Polnische Truppen auf Napoleons Seite nehmen S
 H Vor der Haustür|Papenburg, Tanganjika
 Im Winter 1913 steht auf der Meyer Werft ein fertiger Dampfer. Dann schraubt man ihn wieder auseinander.
 Die Werft gibt es seit dem 28. Januar 1795. Sie begann mit Holzschiffen am Hauptkanal und wechselte unter Joseph Lambert Meyer rechtzeitig zum Eisen, was die Nachbarn versäumten. Nun hat sie einen Auftrag aus der Kolonie Deutsch-Ostafrika, ein Schiff für einen See ohne Zufahrt.
+Dort herrscht das Reich mit Kopfsteuern und Zwangsarbeit. Der Dampfer bekommt den Namen des früheren Gouverneurs Graf Götzen. Unter ihm schlug die Schutztruppe ab 1905 den Maji-Maji-Aufstand nieder und brannte Dörfer und Felder ab. Die Toten schätzt man auf 75.000 bis 300.000. Das Blatt vom 30. August erzählt davon.
 ## Ein Bausatz
-Die „Goetzen“ wird zur Probe zusammengesetzt, zerlegt und in 5.000 Holzkisten verpackt, zusammen 800 Tonnen. Sie reisen mit der Bahn nach Hamburg, mit drei Frachtern nach Daressalam und wieder mit der Bahn nach Kigoma am Tanganjikasee. Drei Papenburger fahren mit: Anton Rüter, Hermann Wendt und Rudolf Tellmann. Am 16. Februar 1914 landen sie in Afrika.
+Die „Goetzen“ wird zur Probe zusammengesetzt, zerlegt und in 5.000 Holzkisten verpackt, zusammen 800 Tonnen. Sie reisen mit der Bahn nach Hamburg, mit drei Frachtern nach Daressalam und wieder mit der Bahn nach Kigoma am Tanganjikasee. Drei Papenburger fahren mit: Anton Rüter, Hermann Wendt und Rudolf Tellmann. Am 16. Februar 1914 landen sie in Afrika. Am See nieten rund 250 afrikanische Arbeiter und zwanzig Inder das Schiff wieder zusammen.
 ## Krieg auf dem See
 - 1915: Das Schiff läuft aus, inzwischen mit einer Kanone vom Kreuzer „Königsberg“, und beherrscht den See.
 - 1916: Beim Rückzug versenken es die eigenen Leute. Vorher fetten sie die Maschinen ein. Man weiß ja nie.
 - 1924: Die Briten heben es und taufen es auf „Liemba“.
 Danach fuhr es fast hundert Jahre lang Passagiere und Fracht. 2018 wurde es in Kigoma aufgelegt.
 + Belegt: Bau, Transport, Versenkung und Hebung.
-+ Legende: Träger hätten die Kisten auf dem Kopf durch den Busch geschleppt. Dafür gibt es keinen Beleg, die Bahn war rechtzeitig fertig.
-QH -: Goetzen (Schiff); Meyer Werft
++ Legende: Träger hätten die Kisten auf dem Kopf durch den Busch geschleppt. Dafür gibt es keinen Beleg, die Bahn war rechtzeitig fertig. Gebaut hatten sie Tausende Zwangsarbeiter.
+QH -: Goetzen (Schiff); Meyer Werft; Gustav Adolf von Götzen; Bundeszentrale für politische Bildung <https://www.bpb.de/themen/kolonialismus-imperialismus/postkolonialismus-und-globalgeschichte/571519/geschichte-der-deutschen-kolonialherrschaft-in-ostafrika/>
 N In welchem Film mit Humphrey Bogart spielt das deutsche Kanonenboot auf dem See eine Hauptrolle, das der „Goetzen“ nachempfunden ist?|In „African Queen“ von 1951.|Der Roman stammt von C. S. Forester. Dort heißt es „Königin Luise“.
 F Das älteste gedruckte Buch
 Es ist eine Papierrolle, fast fünf Meter lang. Am Ende steht, Wang Jie habe sie für seine Eltern machen lassen, zur freien Verteilung. Umgerechnet war das am 11. Mai 868, fast 600 Jahre vor Gutenberg.

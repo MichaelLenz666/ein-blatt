@@ -113,7 +113,7 @@ Q Nuss: Gymnasium Carolinum (Osnabrück)
 # 2027-04-05
 S Heute geht es um den Schüler, der jede Hausaufgabe in vier Sekunden erledigt.
 J 1795|Preußen steigt aus|Im Frieden von Basel überlässt es Frankreich das linke Rheinufer. Norddeutschland hat dafür zehn Jahre Ruhe.
-J 1614|Hochzeit in Virginia|Die Häuptlingstochter Pocahontas heiratet den Tabakpflanzer John Rolfe.
+J 1614|Hochzeit in Virginia|Pocahontas, Tochter des Oberhaupts der Powhatan, heiratet den Tabakpflanzer John Rolfe. Die Engländer hatten sie im Jahr davor als Geisel genommen.
 H Schule heute|Sokrates warnt vor der neuen Technik
 Ende November 2022 geht ChatGPT online. Wenige Wochen später geben Schüler Aufsätze ab, die niemand geschrieben hat. Nordrhein-Westfalen veröffentlicht im Februar 2023 als erstes Bundesland einen Leitfaden dazu. Verboten wird nichts.
 Die Aufregung darüber ist alt. In Platons „Phaidros“ erzählt Sokrates, wie ein ägyptischer König die Schrift ablehnt. Sie werde die Menschen vergesslich machen und ihnen den Schein von Weisheit geben statt der Sache selbst. Aufgeschrieben hat das Platon.

@@ -372,7 +372,7 @@ Q Nuss: Referendar
 # 2027-11-14
 G Guten Tag
 S Heute ist Volkstrauertag. Es geht um seine Geschichte und um Coventry.
-J 1918|Afrika|General Lettow-Vorbeck erfährt in Nordrhodesien durch einen Boten, dass der Krieg seit drei Tagen vorbei ist. Er kämpft bis dahin weiter.
+J 1918|Afrika|General Lettow-Vorbeck erfährt in Nordrhodesien durch einen Boten, dass der Krieg seit drei Tagen vorbei ist. In Deutschland feiert man ihn als Helden. In Ostafrika hatten beide Seiten Hunderttausende als Träger verschleppt und die Dörfer geplündert. An den Folgen starben wohl bis zu 500.000 Menschen.
 J 1940|Coventry|In einer einzigen Nacht wird die mittelalterliche Innenstadt zerstört. Über fünfhundert Menschen sterben.
 H Fundstück|Wer an diesem Tag gemeint ist
 Der Volkstrauertag hat sein Datum gewechselt, seinen Namen und die Menschen, an die er erinnert. Vorgeschlagen hat ihn 1919 der Volksbund Deutsche Kriegsgräberfürsorge, zum Gedenken an die gefallenen Soldaten des Weltkriegs.
@@ -390,7 +390,7 @@ K Hat Churchill es gewusst?
 In der Nacht zum 15. November 1940 greifen über vierhundert deutsche Flugzeuge Coventry an. In den siebziger Jahren behauptet ein früherer Offizier in einem Buch, Churchill habe es vorher gewusst. Man hatte die deutschen Funksprüche entschlüsselt. Er habe die Stadt geopfert, damit niemand davon erfährt.
 Die Akten zeigen etwas anderes. Man wusste von einem großen Angriff mit dem Namen „Mondscheinsonate“. Das Ziel hielt man für London. Churchill war gerade auf dem Weg aus der Stadt, als er es hörte, und ließ umkehren, um dort zu sein.
 Am nächsten Morgen legte der Dombaumeister zwei verkohlte Balken zu einem Kreuz zusammen. Aus Dachnägeln machte man ein zweites. Ein solches Nagelkreuz steht heute in vielen deutschen Kirchen.
-Q Afrika: Paul von Lettow-Vorbeck
+Q Afrika: Paul von Lettow-Vorbeck; Deutsches Historisches Museum <https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/ostafrika>
 Q Coventry: Unternehmen Mondscheinsonate; Nagelkreuzgemeinschaft
 Q Nuss: Remembrance Day
 
@@ -410,8 +410,8 @@ N Welche Schulnote ist in der Schweiz die beste?|Die Sechs.|Eine Vier ist dort n
 F Vierzehn Staaten und kein Afrikaner
 Am 15. November 1884 eröffnet Bismarck in Berlin eine Konferenz über Afrika. Vertreten sind vierzehn Mächte, auch solche ohne Kolonien wie Schweden. Afrikaner sind nicht eingeladen. Der Sultan von Sansibar hatte darum gebeten.
 Man erzählt oft, hier hätten Herren mit Lineal den Kontinent zerschnitten. So war es nicht. Das große Wettrennen lief schon, und die meisten Grenzen zog man danach in einzelnen Verträgen. In Berlin ging es um Handel am Kongo, um die Schifffahrt und um Regeln. Wer eine Küste beansprucht, muss es den anderen mitteilen und dort tatsächlich herrschen.
-Diese Regel machte das Rennen allerdings schneller. Und nebenbei ließ sich König Leopold II. von den Teilnehmern den Kongo anerkennen, als Privatmann.
-Bismarck hatte an Afrika wenig Interesse. Seine Karte von Afrika, sagte er später, liege in Europa.
+Diese Regel machte das Rennen schneller. Dreißig Jahre später war fast der ganze Kontinent in europäischer Hand. Nebenbei ließ sich König Leopold II. den Kongo anerkennen, als Privatmann. Seine Herrschaft kostete nach Schätzungen Millionen Menschen das Leben.
+Seine Karte von Afrika, sagte Bismarck später, liege in Europa. Das klingt unbeteiligt. Im selben Jahr hatte er Togo, Kamerun und das spätere Deutsch-Südwestafrika unter deutschen „Schutz“ gestellt. Zwanzig Jahre danach folgte dort der Völkermord an den Herero und Nama.
 K Fünfundzwanzig Pfund
 Am 15. November 1899 überfallen Buren in Südafrika einen britischen Panzerzug. Unter den Gefangenen ist ein Zeitungsreporter, 24 Jahre alt, der sich beim Räumen der Gleise verdächtig nützlich gemacht hat. Er heißt Winston Churchill.
 Er protestiert, er sei Journalist. Vier Wochen später klettert er in Pretoria über die Toilettenmauer. Zwei Kameraden, die mitwollten, kommen nicht mehr nach. Er hat Schokolade, kein Afrikaans und keine Karte.
@@ -419,7 +419,7 @@ Die Buren setzen fünfundzwanzig Pfund auf ihn aus, tot oder lebendig. Er klopft
 In einem Güterwagen erreicht er Mosambik und ist zu Hause ein Held. Im Jahr darauf sitzt er im Parlament.
 Q Morgarten: Schlacht am Morgarten
 Q Rio de Janeiro: Peter II. (Brasilien)
-Q Berlin: Kongokonferenz
+Q Berlin: Kongokonferenz; Kongogräuel; Völkermord an den Herero und Nama
 Q Südafrika: Winston Churchill
 Q Nuss: Schulnote
 

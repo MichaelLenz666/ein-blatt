@@ -730,7 +730,7 @@ Q Nuss: Thomas von Aquin; Pange Lingua
 # 2027-05-28
 S Heute geht es um Weitsprung mit Unterschrift.
 J -585|Kleinasien|Mitten in der Schlacht zwischen Medern und Lydern verfinstert sich die Sonne. Beide Heere erschrecken und schließen Frieden. Thales soll es vorhergesagt haben.
-J 1830|Washington|Präsident Jackson unterzeichnet das Gesetz zur Vertreibung der Indianer aus dem Südosten. Tausende sterben auf dem „Pfad der Tränen“.
+J 1830|Washington|Präsident Jackson unterzeichnet das Gesetz zur Vertreibung der Völker im Südosten, darunter Cherokee, Choctaw und Muskogee. Tausende sterben auf dem „Pfad der Tränen“.
 H Schule damals|Sieger, Ehre und die anderen
 Fünfzig Meter laufen, in den Sand springen, einen Ball werfen: Kaum ein Schultag hat sich so ins Gedächtnis gebrannt. Die Bundesjugendspiele gibt es seit 1951. Angeregt hat sie der Sportfunktionär Carl Diem, von dem auch der olympische Fackellauf stammt.
 - 1920: Die Weimarer Republik veranstaltet Reichsjugendwettkämpfe.
