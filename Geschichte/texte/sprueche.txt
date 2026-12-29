@@ -1,5 +1,5 @@
 # Spruch des Tages: Datum|Spruch|Übersetzung oder Erklärung|Herkunft|Sprache. Wortlaut im Volltext nachgeschlagen (Wikisource-Archiv 1.12.2026), Übersetzungen eigene.
-2026-12-30|Non omnia possumus omnes.|Nicht alle können wir alles.|Vergil, Eklogen 8,63|la
+2026-12-30|Dicamus bona verba: venit Natalis ad aras.|Sprechen wir nur gute Worte: Der Geburtstagsgeist kommt an den Altar.|Tibull, Elegien 2,2|la
 2026-12-31|Cras vives? Hodie iam vivere, Postume, serum est.|Morgen willst du leben? Heute ist es schon zu spät, Postumus.|Martial, Epigramme|la
 2027-01-01|Omina principiis, inquit, inesse solent.|„Am Anfang“, sagte er, „stecken die Vorzeichen.“ (Der Gott Janus erklärt den Neujahrstag.)|Ovid, Fasti 1,178|la
 2027-01-02|Dimidium facti, qui coepit, habet: sapere aude, incipe!|Wer anfängt, hat die Hälfte schon. Wage es, vernünftig zu sein, fang an!|Horaz, Episteln 1,2|la

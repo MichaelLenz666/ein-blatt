@@ -1,6 +1,8 @@
 'use strict';
 // PRIVAT (Name, Grüße) steckt nur in der App, nie auf der veröffentlichten Seite.
 const PRIV=window.PRIVAT||{},TESTSEITE=new URLSearchParams(location.search).has('test');
+// Ältere App-Fassungen führen den Gruß des ersten Blatts noch unter dem 31.12.
+if(PRIV.gruss&&!PRIV.gruss['12-30'])for(const k of['gruss','spruch'])if(PRIV[k]&&PRIV[k]['12-31']){PRIV[k]['12-30']=PRIV[k]['12-31'];delete PRIV[k]['12-31']}
 const A=[...document.querySelectorAll('article')],S=document.querySelector('select'),[Z,V]=document.querySelectorAll('.wahl button');
 const p=n=>String(n).padStart(2,'0');
 const datum=()=>{const n=new Date();return n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())};
