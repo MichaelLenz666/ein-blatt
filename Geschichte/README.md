@@ -38,3 +38,5 @@ Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskal
 - Testleiste: Vor dem ersten Blatt (30.12.2026) und mit `?test` steht oben eine Leiste, mit der sich alle Tage und jedes Wetter ansehen lassen, auch in der App. Ab dem 30.12.2026 ist sie in der App weg.
 
 `texte/platt.txt`: Rubrik „Platt, fast Englisch“, ein Wort je Tag ab 30.12.2026 in der Reihenfolge der Datei, Aufbau steht im Kopf der Datei.
+
+**Einführung:** Texte in `bau.py` (`folie`), Figuren in `assets/einfuehrung/`, Musik in `assets/musik.mp3` („Happy Birthday“, gemeinfrei). Die Vorlage der Musik erzeugt `musik/spielleute.py`, neu eingespielt mit Stable Audio 2.5. Bei größeren Änderungen `localStorage.intro` in `lesen.js` hochzählen, dann erscheint die Einführung noch einmal.

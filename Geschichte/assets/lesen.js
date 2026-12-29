@@ -222,10 +222,17 @@ if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=
   ECHT=d;if(!TW||!TW.value)(TEST?D:[D[wt]]).forEach(a=>wetter(a.querySelector('.wx'),d));if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
 // Einführung: beim ersten Start, danach über den Knopf am Ende des Blatts
 const I=document.querySelector('#intro'),IS=I.querySelector('.seiten'),IW=I.querySelector('.weiter'),IP=I.querySelector('.punkte');
-if(PRIV.name)I.querySelector('.fuer').prepend('Für '+PRIV.name+'. ');[...IS.children].forEach(()=>m('i',IP));
-const seite=()=>Math.round(IS.scrollLeft/IS.clientWidth),punkt=()=>{const n=seite();[...IP.children].forEach((p,i)=>p.className=i===n?'an':'');IW.textContent=n<IS.children.length-1?'Weiter':'Los geht’s';I.querySelector('.zu').style.visibility=n<IS.children.length-1?'':'hidden'};
-const intro=()=>{I.showModal();IS.scrollLeft=0;punkt()},introZu=()=>{I.close()};
-I.addEventListener('close',()=>{try{localStorage.intro='1'}catch(e){}});IS.addEventListener('scroll',punkt,{passive:true});
+if(PRIV.name)I.querySelector('.fuer').textContent='Für '+PRIV.name+'. ';
+const seite=()=>Math.round(IS.scrollLeft/IS.clientWidth),punkt=()=>{const n=seite();IP.textContent=(n+1)+' / '+IS.children.length;IW.textContent=n<IS.children.length-1?'Weiter':'Los geht’s';I.querySelector('.zu').style.visibility=n<IS.children.length-1?'':'hidden'};
+// Musik zur Einführung: als Blob geladen, weil ältere Fassungen der App keinen Audiotyp ausliefern. Beginnt mit dem ersten Tippen.
+const TON=I.querySelector('.ton');let LIED=null,still=false;
+fetch('musik.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>{LIED=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/mpeg'})));LIED.loop=true;LIED.volume=.7;TON.hidden=false;['play','pause'].forEach(e=>LIED.addEventListener(e,()=>TON.setAttribute('aria-pressed',!LIED.paused)));if(I.open)spiel()}).catch(()=>{});
+const spiel=()=>{if(LIED&&!still&&LIED.paused)LIED.play().catch(()=>{})},stopp=()=>{if(LIED)LIED.pause()};
+TON.onclick=()=>{still=LIED.paused?false:true;still?stopp():spiel()};
+I.addEventListener('click',e=>{if(I.open&&!e.target.closest('.ton,.zu'))spiel()});I.addEventListener('close',stopp);
+document.addEventListener('visibilitychange',()=>{document.hidden?stopp():I.open&&spiel()});
+const intro=()=>{I.showModal();IS.scrollLeft=0;punkt();if(LIED){LIED.currentTime=0;spiel()}},introZu=()=>{I.close()};
+I.addEventListener('close',()=>{try{localStorage.intro='2'}catch(e){}});IS.addEventListener('scroll',punkt,{passive:true});
 IW.onclick=()=>{const n=seite();n<IS.children.length-1?IS.scrollTo({left:(n+1)*IS.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}):introZu()};I.querySelector('.zu').onclick=introZu;
 document.querySelector('.einf').onclick=intro;
-let gesehen=1;try{gesehen=localStorage.intro}catch(e){}if(!gesehen&&!TEST)intro();
+let gesehen=1;try{gesehen=localStorage.intro}catch(e){}if(gesehen!=='2'&&!TEST)intro();
