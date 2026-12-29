@@ -2,10 +2,10 @@
 W={}
 def P(*w):return ['Wortgeschichte: Pfeifer, Etymologisches Wörterbuch, '+', '.join(f'<a href="https://www.dwds.de/wb/etymwb/{x}">{x}</a>' for x in w)]
 def A(u,t):return f'<a href="{u}">{t}</a>'
-W['2026-12-30']=('Barsel, oder: Auf jedes Kind ein Bier',
-'''<p>Wer in Dänemark in Elternzeit geht, geht auf <i>barsel</i>. Darin steckt altdänisch <i>barnsøl</i>, das „Kindsbier“: Gemeint war das Fest nach der Geburt. Erst später ging das Wort auf die Geburt selbst und die Zeit danach über.</p>
-<p>Das nordische <i>øl</i> stand also nicht nur für das Getränk, sondern auch für die Feier. Das Englische hat denselben Fall versteckt: <i>bridal</i> war altenglisch <i>brȳdealo</i>, das „Brautbier“. Später hielt man das Ende für die lateinische Endung <i>-al</i>, und aus dem Fest wurde ein Adjektiv.</p>''',
-P('Bier')+[A('https://snl.no/barsel_-_kulturhistorie','Store norske leksikon zu barsel'),A('https://www.etymonline.com/word/bridal','Etymonline zu bridal')])
+W['2026-12-30']=('Noël heißt Geburtstag',
+'''<p>Das Wort ist eine Übersetzung. Im 9. Jahrhundert steht althochdeutsch <i>giburtitago</i> für lateinisch <i>dies natalis</i>. Kirchlich konnte damit auch der Todestag gemeint sein: Als Geburtstag eines Märtyrers galt der Tag, an dem er starb und ins ewige Leben eintrat.</p>
+<p>Ein Geburtstag blieb immer der wichtigste. Aus <i>natalis</i> wurde italienisch <i>Natale</i> und, stark abgeschliffen, französisch <i>Noël</i>. Wer dort Weihnachten sagt, sagt eigentlich nur „Geburtstag“.</p>''',
+P('Geburtstag')+[A('https://de.wikipedia.org/wiki/Geburtstag','Wikipedia, Geburtstag'),A('https://www.etymonline.com/word/Noel','Etymonline zu Noël')])
 W['2026-12-31']=('Jahr, gezählt in Wintern',
 '''<p>Wer im alten Norden älter wurde, zählte Winter. Altnordisch <i>vetr</i> heißt „Winter“ und zugleich „Jahr“, gotisch <i>wintrus</i> ebenso. Als Wulfila in Lukas 8,42 von der zwölfjährigen Tochter des Jairus schreibt, ist sie <i>wintriwe twalibe</i>, „zwölf Winter“ alt. Vermutlich begann das germanische Jahr mit dem Winter.</p>
 <p>Das <i>ár</i>, unser <i>Jahr</i>, war mehr als ein Zeitmaß. Es meinte auch Gedeihen und gute Ernte. Verwandt ist griechisch <i>hṓra</i>, die Jahreszeit. Getrunken wurde <i>til árs ok friðar</i>, „auf ein gutes Jahr und Frieden“: in den Sagas beim Opferfest, in den frühen christlichen Gesetzen beim Weihnachtsbier. Ob der Trinkspruch schon heidnisch war oder erst mit der Mission kam, ist umstritten. Zum Anstoßen taugt er bis heute.</p>''',
