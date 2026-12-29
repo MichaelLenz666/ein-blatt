@@ -1,0 +1,419 @@
+# Platt, fast Englisch: ein Wort je Tag ab 1. Januar 2027, in dieser Reihenfolge.
+# Zeile „# Thema|Erklärung“ beginnt eine neue Woche (Montag). Felder: Münsterland|Emsland|Englisch|Hochdeutsch|Text|Satz|Übersetzung
+# Emsland nach Bernd Kuper, Plattdeutsches Wörterbuch (Wippingen 2022). Übungssätze selbst gebildet.
+## Zum Auftakt|Platt ist kein verbogenes Hochdeutsch. Es ist dem Englischen in vielem näher als dem Hochdeutschen.
+nie|näi|new|neu|Das Englische sprach das Wort früher fast so aus, wie es geschrieben wird, mit hörbarem w. Alle drei Formen gehen auf dasselbe alte Wort zurück.|Prost Niejaor!|Prost Neujahr!
+Jaor|Joahr|year|Jahr|Wo das Deutsche ein J schreibt, schreibt das Englische oft ein y: Jahr und year, jung und young, Joch und yoke. Gesprochen ist es derselbe Laut.|Dat Jaor is no jung.|Das Jahr ist noch jung.
+guet|gaut|good|gut|Steigern lässt sich das Wort in keiner der drei Sprachen regelmäßig: guet und biätter, good und better, gut und besser. Der Fehler im System ist also uralt.|Et geiht mi guet.|Es geht mir gut.
+## p blieb p|Hochdeutsch machte vor rund 1.500 Jahren aus p ein pf. Platt und Englisch machten nicht mit.
+Appel||apple|Apfel|Im Altenglischen konnte „æppel“ fast jede Frucht heißen. Der Apfel im Paradies ist deshalb womöglich nur eine Frucht, die zu genau übersetzt wurde.|De Appel is riep.|Der Apfel ist reif.
+Piäper|Pääper|pepper|Pfeffer|Der Pfeffer kam mit römischen Händlern. Weil Hochdeutsch auch ihn verschoben hat, muss das Wort schon vor der Lautverschiebung hier gewesen sein. Ein Gewürz als Datierungshilfe.|Dao is Piäper in.|Da ist Pfeffer drin.
+Pund||pound|Pfund|Das Pfund Sterling war ursprünglich ein Pfund Silber, aus dem 240 Pennys geschlagen wurden. Bis 1971 zählte man in England noch so.|En Pund Buotter, bitte.|Ein Pfund Butter, bitte.
+Ploog|Plaug|plough|Pflug|Die Angelsachsen nannten ihren Pflug „sulh“. Das Wort plough setzte sich erst später durch, vermutlich mit Hilfe der Wikinger.|De Ploog steiht in de Schüer.|Der Pflug steht in der Scheune.
+Panne|Pänne|pan|Pfanne|Wer im Münsterland „in de Panne“ sagt, meint das Abendessen und keinen platten Reifen. Die Autopanne kommt aus der französischen Theatersprache.|De Eier sint in de Panne.|Die Eier sind in der Pfanne.
+Paol|Poahl|pole|Pfahl|Englisch hat das Wort gleich zweimal: pole und das alte pale für den Zaunpfahl. Wer sich „beyond the pale“ benimmt, steht also außerhalb des Zauns.|De Paol steiht scheef.|Der Pfahl steht schief.
+Plante||plant|Pflanze|Auch die Pflanze wurde mitsamt dem Gartenbau von den Römern übernommen. Platt und Englisch ließen sie unverändert, Hochdeutsch änderte p und t gleich beide.|De Plante bruukt Water.|Die Pflanze braucht Wasser.
+## p statt f|Nach einem Vokal wurde p im Hochdeutschen zu f oder ff. Platt und Englisch behielten das p.
+Schipp||ship|Schiff|Aus derselben Familie stammt das Wort equip. Es bedeutete ursprünglich, ein Schiff auszurüsten, und kam von den Wikingern über Frankreich nach England.|Dat Schipp is graut.|Das Schiff ist groß.
+deep|däip|deep|tief|Hier zeigt ein kurzes Wort zwei Regeln auf einmal: Hochdeutsch machte aus d ein t und aus p ein f. Platt und Englisch schreiben es sogar Buchstabe für Buchstabe gleich.|Dat Water is deep.|Das Wasser ist tief.
+slaopen|schloapen|sleep|schlafen|Neben dem p verrät auch der Anfang die Verwandtschaft: Platt und Englisch sagen sl, Hochdeutsch schl. Schreiben tut man es im Emsland trotzdem oft mit sch.|Slaop guet!|Schlaf gut!
+uopen|aopen|open|offen|Vermutlich steckt das Wörtchen „auf“ darin, auf Platt „up“. Wer die Tür aufmacht, sagt im Grunde zweimal dasselbe.|De Düör is uopen.|Die Tür ist offen.
+Ape|Aope|ape|Affe|Das Wort ist in allen germanischen Sprachen früh belegt, obwohl hier nie wilde Affen lebten. Woher es kam, weiß man nicht genau.|Du Ape!|Du Affe!
+huopen|hoapen|hope|hoffen|Ein seltener Fall: Gerade das Hochdeutsche hat das Wort anfangs kaum benutzt. Im Niederdeutschen und im Altenglischen ist es früher zu Hause.|Wi huopt dat Beste.|Wir hoffen das Beste.
+Schaop|Schoap|sheep|Schaf|Im Englischen heißt ein Schaf sheep und hundert Schafe ebenso. Das ist keine Laune, sondern der Rest einer alten Beugung ohne Endung.|Dat Schaop steiht up de Wieske.|Das Schaf steht auf der Wiese.
+## t statt ss|Zwischen und nach Vokalen wurde t im Hochdeutschen zu ss oder ß. Platt und Englisch behielten das t.
+Water|Woater|water|Wasser|Auf dem Papier ist das Wort im Münsterland und in London gleich. Im Emsland rutscht das a in Richtung o, und auch die Engländer sprechen es längst so ähnlich.|Dat Water is kaolt.|Das Wasser ist kalt.
+iäten|äten|eat|essen|Hochdeutsch „fressen“ ist ein altes „ver-essen“, also aufessen. Das englische Gegenstück heißt fret und bedeutet heute, dass man sich vor Sorge zerfrisst.|Kuemt iäten!|Kommt essen!
+laoten|loaten|let|lassen|Aus dem kurzen let us wurde let’s. Platt sagt genauso knapp „laot us“, und beide lassen das Wort weg, für das Hochdeutsch noch eine Endung braucht.|Laot us gaohn.|Lass uns gehen.
+Straote|Stroate|street|Straße|Die gepflasterte Straße lernten die Germanen von den Römern kennen und übernahmen das Wort gleich mit. In England heißen alte Römerstraßen bis heute so, etwa Watling Street.|He wuehnt in use Straote.|Er wohnt in unserer Straße.
+wat||what|was|Das älteste große Heldenlied der Engländer, der Beowulf, beginnt mit „Hwæt!“. Vermutlich war das kein fragendes Was, sondern ein Ausruf wie „Hört her!“|Wat is dat?|Was ist das?
+dat|dät|that|das|Die Grenze zwischen dat und das verläuft quer durchs Rheinland. Köln sagt darum „dat“, obwohl es bei „maache“ schon auf der hochdeutschen Seite steht.|Dat is guet.|Das ist gut.
+Nutt||nut|Nuss|Am Anfang des Wortes stand einmal ein h, altenglisch „hnutu“. Abgelegt haben es alle, nur auf Island beginnt die Nuss noch immer damit.|De Nutt is hatt.|Die Nuss ist hart.
+## k statt ch|Nach einem Vokal wurde k im Hochdeutschen zu ch. Platt und Englisch behielten das k.
+maken|moaken|make|machen|An diesem Wort trennen Sprachforscher Platt und Hochdeutsch. Die Grenze zwischen „maken“ und „machen“ überquert den Rhein bei Benrath, daher heißt sie Benrather Linie.|Wat maakst du?|Was machst du?
+Book|Bauk|book|Buch|Ob das Buch mit der Buche verwandt ist, weil man in Holztafeln ritzte, wird bis heute diskutiert. Lautlich passt es, bewiesen ist es nicht.|Dat Book is dick.|Das Buch ist dick.
+Wiäke|Wäke|week|Woche|Das Wort gehört vermutlich zu „Wechsel“. Die Woche war demnach zuerst keine Zahl von sieben Tagen, sondern eine Reihe, in der etwas wechselt.|Biss naigste Wiäke!|Bis nächste Woche!
+Miälk|Mälk|milk|Milch|Im Münsterland zerfällt der kurze Vokal in zwei: Miälk, iäten, Piäper. Bei den Angelsachsen geschah etwas Ähnliches, sie schrieben „meolc“.|En Glas Miälk, bitte.|Ein Glas Milch, bitte.
+briäken|bräken|break|brechen|Das englische breakfast bricht das Fasten der Nacht. Auf Platt klingt die erste Hälfte genauso, gefrühstückt wird aber anders.|Dat Glas kann briäken.|Das Glas kann brechen.
+söken|säuken|seek|suchen|Eigentlich müsste das englische Wort auf ch enden, und in beseech tut es das auch. Für seek machte vermutlich der Norden den Einfluss geltend.|Ik söök mien Book.|Ich suche mein Buch.
+ik||I|ich|Altenglisch hieß es noch „ic“. Danach schrumpfte das Wort auf einen einzigen Buchstaben, und der wurde nach verbreiteter Erklärung großgeschrieben, damit man ihn nicht übersieht.|Ik sin dao.|Ich bin da.
+## t statt z|Am Wortanfang wurde t im Hochdeutschen zu z. Platt und Englisch behielten das t.
+Tied|Tiet|tide|Zeit|„Time and tide wait for no man“ meint nicht das Meer. Tide hieß früher einfach Zeit und wurde erst später zur Zeit von Ebbe und Flut.|Kümp Tied, kümp Raod.|Kommt Zeit, kommt Rat.
+Tunge||tongue|Zunge|Das ue am Ende des englischen Wortes spricht niemand, und es hat auch keinen Sinn. Im Altenglischen stand dort schlicht „tunge“, genau wie auf Platt.|Haoll diene Tunge!|Halt deine Zunge!
+teihn|teine|ten|zehn|In thirteen bis nineteen steckt dieselbe Zehn. Ein Teenager ist also wörtlich jemand im Zehner-Alter, von dreizehn bis neunzehn.|Et is teihn Uhr.|Es ist zehn Uhr.
+twee|twäie|two|zwei|Neben two gab es im Englischen auch twain. Die Lotsen auf dem Mississippi riefen „mark twain“, wenn das Wasser zwei Faden tief war. Daher hat Mark Twain seinen Namen.|Twee Beer, bitte.|Zwei Bier, bitte.
+Tand|Tänne|tooth|Zahn|Platt hat noch das n und das d, das Hochdeutsche nur das n. Das Englische warf das n hinaus und behielt vom Rest ein th.|De Tand döht weh.|Der Zahn tut weh.
+Toll||toll|Zoll|Auf englischen Straßen zahlt man toll, also Maut. Der deutsche Zoll war genau das: eine Gebühr für Brücke, Straße oder Fluss, längst nicht nur an der Staatsgrenze.|Wi mött Toll betahlen.|Wir müssen Zoll bezahlen.
+tellen|tällen|tell|zählen|Der teller in einer englischen Bank erzählt keine Geschichten, er zählt Geld. Umgekehrt steckt im deutschen „erzählen“ noch immer das Aufzählen.|Tell es biss drei.|Zähl mal bis drei.
+## d statt t|Hochdeutsch machte aus d ein t. Platt und Englisch behielten das d.
+Dag|Däg|day|Tag|Das Gänseblümchen heißt auf Englisch daisy, altenglisch „Tagesauge“, weil es sich morgens öffnet. Im Gruß klingt Platt so knapp wie Hamburg: „Dag!“|Gueden Dag!|Guten Tag!
+Düör|Döere|door|Tür|Im Altenglischen gab es zwei Wörter, eines für die Tür und eines für das große Tor. In door sind beide zusammengefallen.|Maak de Düör to!|Mach die Tür zu!
+Dochter||daughter|Tochter|Das gh im Englischen sprach man früher wie unser ch. Mit diesem Wissen liest sich daughter fast wie Platt.|Use Dochter is in Mönster.|Unsere Tochter ist in Münster.
+drinken||drink|trinken|Aus derselben Familie stammen drench, durchnässen, und unser „tränken“. Beides hieß ursprünglich: zum Trinken bringen.|Wat wuss du drinken?|Was willst du trinken?
+daud|doot|dead|tot|Das ea in dead war einmal ein langer Doppellaut und stand dem Münsterländer au näher als heute. Übrig ist davon nur die Schreibung.|De Fleige is daud.|Die Fliege ist tot.
+daof||deaf|taub|Im Deutschen kann auch eine Nuss taub sein, also leer. Im älteren Englisch ging das ebenso, dort hieß eine hohle Nuss deaf nut.|He is up een Aor daof.|Er ist auf einem Ohr taub.
+Dau|Taou|dew|Tau|Hochdeutsch hat zwei verschiedene Wörter Tau: den am Morgen und den am Schiff. Das Schiffstau kommt aus dem Niederdeutschen, deshalb beginnt es dort ebenfalls mit t.|Dao is Dau up dat Gräss.|Da ist Tau auf dem Gras.
+## b wurde weich|Zwischen Vokalen steht für hochdeutsches b auf Platt ein w, im Englischen ein v. Am Wortende hört man f.
+Wief||wife|Weib|Wife hieß früher Frau überhaupt, nicht nur Ehefrau. In midwife, der Hebamme, und fishwife, der Fischfrau, ist die alte Bedeutung noch da.|En aolt Wief vertellt.|Eine alte Frau erzählt.
+liäwen|läben|live|leben|Life und live unterscheiden sich wie „Lief“ und „liäwen“: am Ende hart, in der Mitte weich. Der Leib und das Leben sind nämlich verwandt.|Laot em liäwen!|Lass ihn leben!
+giewen|gäben|give|geben|Die Angelsachsen sprachen das Wort vorn mit j. Das harte g von heute brachten wohl die Wikinger mit. Im Platt war es nie fort.|Giff mi dat Braud.|Gib mir das Brot.
+hebben|hämm|have|haben|Mit „du häs“ und dem alten thou hast stehen sich beide Sprachen verblüffend nahe. Das Englische verlor die Form erst, als es das Du aufgab.|Wi hebt Tied.|Wir haben Zeit.
+siewen|säben|seven|sieben|Die Zahl lässt sich quer durch Europa verfolgen. Das w auf Platt und das v im Englischen zeigen nur besonders schön, wie eng die beiden Nachbarn sind.|De Wiäke häff siewen Dage.|Die Woche hat sieben Tage.
+half||half|halb|Vorsicht bei Verabredungen: „half veer“ ist auf Platt halb vier. Ein Brite, der half four sagt, meint half past four und kommt eine Stunde später.|Et is half veer.|Es ist halb vier.
+Aobend||evening|Abend|Im Englischen hieß der Abend auch eve. Übrig blieb davon der Vorabend eines Festes wie in Christmas Eve, genau wie beim deutschen Heiligabend.|Gueden Aobend!|Guten Abend!
+## langes u|Hochdeutsch machte aus dem langen u ein au, Englisch schreibt ou oder ow. Platt spricht wie vor 1.000 Jahren.
+Huus|Hus|house|Haus|Im husband steckt das Haus: Er war bei den Wikingern der Hausherr. Und das freche Wort hussy war einmal eine ehrbare housewife.|Wi gaoht nao Huus.|Wir gehen nach Hause.
+Muus||mouse|Maus|Mouse und mice, Muus und Müse: Die Mehrzahl entsteht in beiden Sprachen durch einen anderen Vokal. Das Englische hat später nur die Rundung verloren.|De Katte fäng de Muus.|Die Katze fängt die Maus.
+Luus|Luss|louse|Laus|Auch hier wechselt in der Mehrzahl der Vokal: Luus und Lüse, louse und lice. Lousy, heute einfach mies, hieß zuerst wörtlich verlaust.|Mi löpp ne Luus üöwer de Liäwer.|Mir läuft eine Laus über die Leber.
+bruun||brown|braun|Im Reineke Fuchs heißt der Bär Braun, niederdeutsch Bruun. Über die Niederlande wanderte der Name nach England, wo bruin noch heute scherzhaft den Bären meint.|De Koh is bruun.|Die Kuh ist braun.
+suer|suur|sour|sauer|Das Sauerland heißt auf Platt Suerland, hat mit sauer aber wohl nichts zu tun. Meist deutet man es als Süderland, das Land im Süden.|De Miälk is suer.|Die Milch ist sauer.
+luut||loud|laut|Das Wort hieß ursprünglich „gehört“. Dieselbe Wurzel steckt in den Namen Ludwig und Chlodwig: Wer viel gehört wird, ist berühmt.|Küer nich so luut!|Rede nicht so laut!
+fuul||foul|faul|Das Foul im Fußball und der faule Apfel sind ein Wort. Es bedeutete verdorben. Dass auch Menschen faul sein können, meint man im Englischen damit nicht.|De Appel is fuul.|Der Apfel ist faul.
+## langes i|Aus dem langen i wurde im Hochdeutschen ein ei. Englisch schreibt noch i, spricht aber auch ei. Platt blieb beim i.
+Ies||ice|Eis|Den Eisberg haben sich die Engländer vom Kontinent geholt: iceberg ist nur zur Hälfte übersetzt. Ganz englisch müsste er ice mountain heißen.|Dat Ies is dünn.|Das Eis ist dünn.
+mien||mine|mein|My ist ein verkürztes mine, das sein n vor Konsonanten verlor. Platt hat das n behalten und braucht deshalb nur eine Form.|Dat is mien Huus.|Das ist mein Haus.
+Wien||wine|Wein|Auf Platt ist der Wein von der österreichischen Hauptstadt nicht zu unterscheiden. Beide haben sprachlich nichts miteinander zu tun, trinken lässt sich aber nur einer.|En Glas Wien, bitte.|Ein Glas Wein, bitte.
+Swien||swine|Schwein|Im Stall heißt das Tier swine, auf dem Teller pork. Walter Scott lässt im „Ivanhoe“ den Hirten spotten: Die Sachsen füttern, die Normannen speisen.|Dat Swien is fett.|Das Schwein ist fett.
+fief|fiewe|five|fünf|Platt und Englisch haben beide das n verloren, das im Hochdeutschen noch steht. Das ist eine der ältesten Gemeinsamkeiten zwischen den beiden.|Fief Minuten no!|Noch fünf Minuten!
+Miele||mile|Meile|Die römische Meile maß tausend Doppelschritte, die preußische war gut siebeneinhalb Kilometer lang. Dasselbe Wort konnte also einen Spaziergang oder einen halben Tag bedeuten.|Dat is ne guede Miele.|Das ist eine gute Meile.
+wies||wise|weise|Der englische wizard, also der Zauberer, ist wörtlich nur ein allzu Weiser. Im Englischen hatte die Endung schon damals einen spöttischen Klang.|He is aolt un wies.|Er ist alt und weise.
+## noch einmal p und pf|Hochdeutsch hat pf, Platt und Englisch haben p oder pp. Nach m gilt das ebenso: Damp und Dampf.
+Penning|Pennich|penny|Pfennig|Bis 1971 kürzten die Briten den Penny mit d ab, nach dem römischen Denar. Der deutsche Pfennig wurde in alter Schrift ebenfalls mit einem d-artigen Zeichen geschrieben.|Dat kost’t kinen Penning.|Das kostet keinen Pfennig.
+Piepe|Pipe|pipe|Pfeife|Die Pfeife gab es lange vor dem Tabak, denn sie war zuerst ein Musikinstrument. Im Englischen wurde daraus zusätzlich jedes Rohr, bis zur Pipeline.|Opa smökt Piepe.|Opa raucht Pfeife.
+Damp||damp|Dampf|Im Englischen hieß damp zuerst Dampf oder giftiger Dunst, vor allem im Bergwerk. Heute bedeutet es nur noch feucht.|Dao is Damp in de Küek.|Da ist Dampf in der Küche.
+Kopp||cup|Kopf|Der Kopf war ursprünglich ein Trinkgefäß, verwandt mit cup. Auf dem Hals saß früher das Haupt. Der Becher ist als derber Scherz nach oben gerutscht.|Holl den Kopp haug!|Halt den Kopf hoch!
+Stump||stump|Stumpf|Vor dem Stumpf eines Baumes standen in Amerika die Wahlredner, damit man sie besser sah. Deshalb heißt Wahlkampf dort bis heute on the stump.|De Baum is män no en Stump.|Der Baum ist nur noch ein Stumpf.
+Kramp||cramp|Krampf|Neben dem Muskelkrampf gibt es die Krampe, den gebogenen Haken im Holz. In beiden steckt dieselbe Vorstellung: Etwas ist krumm zusammengezogen.|Ik häbb en Kramp in’t Been.|Ich habe einen Krampf im Bein.
+Plaster||plaster|Pflaster|Ein Wort für Wunde und Weg. Auf der Haut klebte das Pflaster zuerst, auf der Straße meinte es später den festgeklebten Boden. Der englische plaster blieb an der Wand.|Kliew dao en Plaster up.|Kleb da ein Pflaster drauf.
+## noch einmal t und ss|Auch am Wortende: Wo Hochdeutsch ss, ß oder s hat, steht auf Platt und im Englischen ein t.
+witt|witt|white|weiß|Pfingsten heißt auf Englisch Whitsun, der weiße Sonntag, vermutlich nach den weißen Taufkleidern. Der deutsche Weiße Sonntag liegt sechs Wochen früher.|De Snee is witt.|Der Schnee ist weiß.
+heet||hot|heiß|Die Hitze gehört dazu, im Englischen heat. Dort gab es außerdem ein Verb hight für „heißen“, das hat mit der Temperatur aber nichts zu tun.|De Kaffee is heet.|Der Kaffee ist heiß.
+graut|groot|great|groß|Great hieß im Altenglischen dick und grob. Großartig wurde es erst spät. Das englische gross dagegen kommt aus Frankreich und klingt nur verwandt.|Greven is nich so graut.|Greven ist nicht so groß.
+Foot|Faut|foot|Fuß|Foot und feet, Foot und Föte: Beide Sprachen ändern in der Mehrzahl den Vokal. Dahinter steckte einmal ein i in der Endung, das vor dem Verschwinden abfärbte.|Ik häbb kaolle Föte.|Ich habe kalte Füße.
+sööt|seute|sweet|süß|Dem Hochdeutschen und dem Platt fehlt das w, das im Englischen noch zu hören ist. In der gemeinsamen Vorform war es da.|De Kaffee is to sööt.|Der Kaffee ist zu süß.
+Kiettel|Kädel|kettle|Kessel|Als put the kettle on noch den Topf überm Feuer meinte, war der Unterschied zum Kessel gering. Erst mit dem Tee wurde kettle zum Wasserkocher.|De Kiettel is heet.|Der Kessel ist heiß.
+biätter|bäter|better|besser|Zu diesem Wort gibt es keine Grundform mehr. Gut steigert sich mit einem fremden Verwandten, und das tut es auf Platt, Deutsch und Englisch gleichermaßen.|Dat is biätter so.|Das ist besser so.
+## Rund um Ostern|Bei Tieren, Farben und Festtagen sieht man besonders gut, was beide Sprachen gemeinsam haben und wo sie sich trennen.
+Haas||hare|Hase|Aus s wurde zwischen Vokalen oft ein r, im Englischen aber bei anderen Wörtern als im Deutschen. Darum steht hier hare neben Hase und dort iron neben Eisen.|De Haas löpp weg.|Der Hase läuft weg.
+Lamm|Lämm|lamb|Lamm|Das b in lamb ist stumm, war aber einmal echt. Altes Deutsch kannte es ebenfalls, dort stand „lamb“. Platt und Hochdeutsch haben es dem m geopfert.|Dat Lamm is no kleen.|Das Lamm ist noch klein.
+Ei|Tütei|egg|Ei|Egg stammt von den Wikingern, die Engländer sagten „ey“. Der Drucker Caxton erzählt 1490 von einem Reisenden, der „eggs“ bestellte und zu hören bekam, man könne kein Französisch.|Dat Ei is hatt kuokt.|Das Ei ist hart gekocht.
+grön||green|grün|Grün, Gras und das englische grow gehören zur selben Familie: Grün ist, was wächst. Der Name Gründonnerstag ist damit aber noch nicht erklärt, über ihn wird weiter gestritten.|Dat Gräss is grön.|Das Gras ist grün.
+Friedag||Friday|Freitag|Der Tag gehört in beiden Sprachen der Göttin Frija. Der Karfreitag heißt bei den Engländern Good Friday, wobei good hier vermutlich heilig bedeutet.|Vandage is Friedag.|Heute ist Freitag.
+Graff|Gräff|grave|Grab|Grab, Graben und Grube gehören zusammen, im Englischen grave und groove. Mit dem ernsten Wort grave für schwerwiegend hat das nichts zu tun, das kam über Frankreich.|Dat Graff is aolt.|Das Grab ist alt.
+Paosken|Poasken|pasch|Ostern|Hier gehen Hochdeutsch und Englisch zusammen: Ostern und Easter. Platt blieb beim Passah. In Nordengland gibt es den Rest auch noch, dort rollt man pace eggs den Hügel hinunter.|Fröhlicke Paosken!|Frohe Ostern!
+## noch einmal p und f|p statt f, auch am Ende langer Wörter und mitten darin.
+riep||ripe|reif|Vermutlich gehört das englische reap dazu, ernten. Reif wäre dann, was geerntet werden kann. Eine sehr praktische Sicht auf Obst.|De Biärn sint riep.|Die Birnen sind reif.
+scharp|schääp|sharp|scharf|In der Musik heißt das Kreuz im Englischen sharp. Ein C sharp ist ein Cis. Auf Platt schneidet nur das Messer scharp.|Dat Mess is scharp.|Das Messer ist scharf.
+helpen|hälpen|help|helfen|Bei Shakespeare lautet die Vergangenheit von help noch „holp“. Platt sagt „holpen“ bis heute, das Englische hat das Wort inzwischen eingeebnet.|Kann ik di helpen?|Kann ich dir helfen?
+laupen|loopen|leap|laufen|Das englische Gegenstück läuft nicht, es springt. Im leap year überspringen die Festtage einen Wochentag, daher vermutlich der Name für das Schaltjahr.|Laup nich so fix!|Lauf nicht so schnell!
+Duorp|Dörp|thorp|Dorf|Als Wort ist thorp fast verschwunden, auf der Landkarte lebt es: Scunthorpe, Cleethorpes, Mablethorpe. Verbreitet haben es dort dänische Siedler.|Dat Duorp is kleen.|Das Dorf ist klein.
+griepen||gripe|greifen|Gripe hieß zugreifen und meint heute vor allem nörgeln. Der Weg führte über das Bauchgrimmen: Erst griff es im Leib, dann beklagte man sich darüber.|Griep to!|Greif zu!
+Seepe|Säipe|soap|Seife|Römische Autoren beschreiben „sapo“ als Haarfärbemittel der Germanen und Gallier. Ein seltener Fall, in dem Rom das Wort im Norden ausgeliehen hat.|De Seepe is weg.|Die Seife ist weg.
+## Wetter|Über das Wetter reden beide Völker gern, und mit fast denselben Wörtern.
+Riägen|Rägen|rain|Regen|Das g zwischen den Vokalen ist im Englischen zu einem i zerflossen. Genauso ging es dem Hagel und dem Nagel.|Et giff Riägen.|Es gibt Regen.
+Hagel|Hoagel|hail|Hagel|Aus altenglisch „hagol“ wurde hail. Die Rune für H hieß bei den Angelsachsen Hagel, in einem alten Runengedicht ist er „das weißeste aller Körner“.|De Hagel is graut äs Eier.|Der Hagel ist groß wie Eier.
+Sünn||sun|Sonne|Die Sonne war auch im Altenglischen weiblich. Erst als das Englische die Artikel abschaffte, wurde sie sächlich, und in Gedichten machte man sie später gern zum Mann.|De Sünn schient.|Die Sonne scheint.
+Wolke||welkin|Wolke|Welkin ist ein altes Dichterwort für den Himmel. Die gewöhnliche englische Wolke, cloud, war früher ein Felsklotz oder Erdhügel.|Dao is kine Wolke an’n Himmel.|Da ist keine Wolke am Himmel.
+Dunner|Grummel|thunder|Donner|Der Donnerstag heißt nach dem Donnergott, im Englischen Thursday nach dem nordischen Thor. Im Emsland hört man es dagegen eher grummeln.|Et dunnert all.|Es donnert schon.
+Wiär|Wäer|weather|Wetter|Hier fiel im Platt das d heraus, das im Englischen als th noch da ist. Gemeint war ursprünglich wohl der Wind, das Wehen.|Wat’n Wiär!|Was für ein Wetter!
+Storm||storm|Sturm|Vollkommen gleich, bis auf den letzten Buchstaben. Auch die Bedeutung lief mit: Wer to storm sagt, stürmt eine Festung oder aus dem Zimmer.|De Storm kümp.|Der Sturm kommt.
+## noch einmal k und ch|k statt ch, dazu ein paar Wörter, die im Englischen eine andere Laufbahn einschlugen.
+Kiärke|Käeke|church|Kirche|In Schottland heißt die Kirche kirk und klingt damit beinahe münsterländisch. Das Englische hat beide k am Rand zu ch zerrieben.|De Kiärke is uut.|Die Kirche ist aus.
+Dook|Dauk|duck|Tuch|Nicht die Ente: duck ist auch ein festes Baumwolltuch, und duck trousers sind Matrosenhosen. Das Wort brachten niederländische Tuchhändler mit.|Dat Dook is witt.|Das Tuch ist weiß.
+Rauk|Rook|reek|Rauch|Reek heißt heute stinken, in Schottland aber noch Rauch. Edinburgh trägt wegen seiner Schornsteine den Spitznamen Auld Reekie.|Wao Rauk is, is auk Füer.|Wo Rauch ist, ist auch Feuer.
+week|wäik|weak|weich|Aus weich wurde im Englischen schwach. Der Gedanke dahinter ist derselbe: Was nachgibt, weicht. Auf Platt kann es ein Ei sein.|Dat Ei is week.|Das Ei ist weich.
+Eeke|Äike|oak|Eiche|Die Eichel heißt auf Englisch acorn, das klingt nach oak und corn. Es ist aber ein eigenes Wort, das man nachträglich so umgedeutet hat.|De Eeke is hunnert Jaor aolt.|Die Eiche ist hundert Jahre alt.
+spriäken|spräeken|speak|sprechen|Im Altenglischen stand das r noch da: „sprecan“. Um das Jahr 1000 begann es zu verschwinden, warum, weiß niemand so recht.|Spriäkst du Platt?|Sprichst du Platt?
+Diek||dike|Teich, Deich|Wer gräbt, erhält ein Loch und einen Haufen. Deshalb kann „Diek“ den Teich und den Deich meinen, und im Englischen teilen sich dike und ditch die Arbeit.|De Diek is vull.|Der Teich ist voll.
+## noch einmal t und z|t statt z, auch bei Wörtern, deren Bedeutung sich verschoben hat.
+Taihe|Teen|toe|Zehe|Das deutsche h ist hier nicht bloß Zierde. Es ist der Rest eines Kehllauts, den Englisch und Emsländer Platt ganz aufgegeben haben.|De Taihe döht mi weh.|Die Zehe tut mir weh.
+twintig||twenty|zwanzig|Das „-zig“ und das „-ty“ bedeuten Zehner, zwanzig ist also „zwei Zehner“. Engländer zählten daneben gern in Zwanzigern, das heißt score.|Twintig Euro, bitte.|Zwanzig Euro, bitte.
+Tiegel||tile|Ziegel|Der Ziegel kam mit den römischen Bauleuten, vorher baute man hier mit Holz und Lehm. Auf Englisch wurde daraus die Fliese.|De Tiegel is raud.|Der Ziegel ist rot.
+tamm||tame|zahm|Man zähmt ein Tier, indem man es ans Haus gewöhnt. Im Englischen hat tame den Beiklang von langweilig bekommen, als wäre das der Preis.|De Vuegel is tamm.|Der Vogel ist zahm.
+Timmermann||timber|Zimmermann|Ein Zimmer war zuerst das Bauholz und dann das, was man daraus baute. Im Englischen blieb es beim Holz, und wer einen Baum fällt, ruft „Timber!“|De Timmermann kümp vandage.|Der Zimmermann kommt heute.
+Twieg|Taug|twig|Zweig|Am Anfang steckt vermutlich die Zwei, denn der Zweig entsteht, wo sich ein Ast teilt. Verwandt wären dann auch Zwist und Zwirn.|De Twieg is druoge.|Der Zweig ist trocken.
+tüsken|tüschken|betwixt|zwischen|Noch einmal die Zwei: Zwischen zwei Dingen ist etwas dazwischen. Neben between kennt das Englische das altmodische betwixt.|Dat blifft tüsken us.|Das bleibt zwischen uns.
+## das verschwundene n|Vor s, f und th verloren Platt und Englisch früh ein n. Hochdeutsch hat es behalten.
+Goos||goose|Gans|In allen drei Sprachen ist es derselbe Vogel, nur beim n sind sich zwei gegen einen einig. In Skandinavien ist es ebenfalls verschwunden.|De Goos is weg.|Die Gans ist weg.
+Göse||geese|Gänse|Goose und geese, Goos und Göse: Der Vokalwechsel ist derselbe. Warum aus moose dann nicht meese wird? Der Elch heißt so nach einem Algonkin-Wort und kam zu spät.|De Göse schnattert.|Die Gänse schnattern.
+us||us|uns|Zwei Buchstaben, beide gleich. Zu „us“ gehört auf Platt „use“ für unser. Im Vaterunser heißt es deshalb „Use Vader“.|Kuem met us!|Komm mit uns!
+sacht||soft|sanft|„Sachte“ ist im Hochdeutschen ein Gast aus dem Norden. Das heimische „sanft“ hat noch das n. Beide sind also dasselbe Wort, einmal platt und einmal hochdeutsch.|Män sacht!|Nur sachte!
+annere|ännere|other|andere|Im Englischen fehlt das n, im Platt ausgerechnet hier nicht, dafür das d. „The other day“ konnte früher den zweiten Tag meinen, denn „der andere“ war einmal einfach der zweite.|De annere Siete, bitte.|Die andere Seite, bitte.
+Süden||south|Süden|Das Hochdeutsche hatte hier einmal ein n, der Süden hieß „sund“. Der Sundgau im Elsass bewahrt es. Durchgesetzt hat sich die niederdeutsche Form, vermutlich durch die Seefahrt.|Wi föert nao Süden.|Wir fahren nach Süden.
+Wunsk||wish|Wunsch|Aus altenglisch „wyscan“ wurde wish. Platt hält sich diesmal ans Hochdeutsche und behält sein n. Regeln sind in der Sprache eben nur sehr starke Gewohnheiten.|Ik häbb en Wunsk.|Ich habe einen Wunsch.
+## Familie|Verwandte heißen fast überall ähnlich, denn diese Wörter gehören zu den ältesten überhaupt.
+Vader|Voader|father|Vater|Father hatte im Altenglischen ein d wie das Platt. Das th kam erst um 1500 hinein. Hier war also Platt treuer als das Englische.|Mien Vader küert Platt.|Mein Vater spricht Platt.
+Broder|Brauer|brother|Bruder|Brothers und brethren: Die zweite Mehrzahl gibt es nur noch für Glaubensbrüder. Im Emsland ist das d verschwunden, der Bruder klingt dort nach Bier.|Mien Broder wuehnt in Meppen.|Mein Bruder wohnt in Meppen.
+Süster||sister|Schwester|Die Angelsachsen sagten „sweostor“, mit w wie im Hochdeutschen. Die Form ohne w kam wohl von den Wikingern. Platt ließ das w ganz allein fallen.|Miene Süster kümp auk.|Meine Schwester kommt auch.
+Suohn|Söhn|son|Sohn|Das o in son ist ein Schreibtrick. Neben n und m sah ein u in alter Handschrift wie ein Zaun aus lauter Strichen aus, also schrieb man o. Gesprochen wird weiter u.|He is de Suohn van’n Bäcker.|Er ist der Sohn vom Bäcker.
+Naober|Noahber|neighbour|Nachbar|In beiden Wörtern steckt der Bauer, der nah wohnt: „nah-bur“, nigh und boor. Im Münsterland ist der Naober ein Amt mit Pflichten, vom Kranz bis zum Sarg.|En gueden Naober is viëll wäert.|Ein guter Nachbar ist viel wert.
+Bruut||bride|Braut|Der bridegroom hat nichts mit Pferdepflege zu tun. Er hieß „brydguma“, Brautmann. Als guma, der Mann, vergessen war, setzte man groom ein. Im Bräutigam lebt er noch.|De Bruut kümp to late.|Die Braut kommt zu spät.
+Moder|Mauder|mother|Mutter|Auch mother hatte früher ein d in der Mitte wie Platt. Mit dem Moder im Keller ist sie weder verwandt noch zu verwechseln, erst recht nicht am Muttertag.|Danke, Moder!|Danke, Mutter!
+## noch einmal d und t|d statt t, diesmal am Wortanfang vor allerlei Vokalen.
+doon|daun|do|tun|„Do you know?“ klingt umständlich, doch auch auf Platt und in der Umgangssprache fragt man so: „Döhs du dat wieten?“ In der Schule wurde es ausgetrieben.|Wat kann ik doon?|Was kann ich tun?
+driägen|drägen|draw|tragen|Hier trennten sich die Wege: Platt und Hochdeutsch tragen, das Englische zieht. Wer mit dem Stift zieht, der zeichnet, deshalb heißt draw auch das.|Ik driäg de Taske.|Ich trage die Tasche.
+Draum|Drohm|dream|Traum|Das altenglische „dream“ bedeutete Jubel und Musik. Die heutige Bedeutung kam vermutlich von den Wikingern. Ob beides wirklich ein Wort war, ist umstritten.|Dat was en Draum.|Das war ein Traum.
+Duwe||dove|Taube|Der Friedensvogel heißt im Englischen dove, der in der Fußgängerzone pigeon. Es ist derselbe Vogel. Das vornehmere Wort ist ausnahmsweise das germanische.|De Duwe sitt up’t Dack.|Die Taube sitzt auf dem Dach.
+Deel|Dail|deal|Teil|Ein deal war zuerst ein Anteil, dann das Austeilen von Karten und schließlich ein Geschäft. „A great deal“ heißt darum noch immer einfach „ein gutes Teil“.|Elk krigg sien Deel.|Jeder bekommt seinen Teil.
+Dal||dale|Tal|Der Dollar ist ein halber Verwandter: Er stammt vom Taler, und der vom Silberbergwerk in Joachimsthal in Böhmen. Ein Tal ist also jeden Tag an der Börse.|Dat Dal is deep.|Das Tal ist tief.
+driewen|drieben|drive|treiben|Wer Auto fährt, treibt eigentlich Vieh oder ein Gespann vor sich her. Auch der Trieb gehört dazu, im Englischen drive im Sinne von Antrieb.|He driff de Köh up de Wieske.|Er treibt die Kühe auf die Wiese.
+## sk und sch|Wo Hochdeutsch und Englisch sch oder sh sprechen, sagen viele Münsterländer noch s und k.
+Fisk||fish|Fisch|So spricht auch der Norden: In Dänemark, Schweden und Norwegen heißt der Fisch ebenfalls fisk. Bei den Angelsachsen klang er vermutlich zuerst genauso.|Friedags giff et Fisk.|Freitags gibt es Fisch.
+Disk|Dischk|dish|Tisch|Ein Wort, zwei Möbel: Bei uns blieb es am Tisch hängen, in England an der Schüssel. Am Anfang stand die runde Scheibe, dieselbe wie im Diskus.|De Kaffee steiht up’n Disk.|Der Kaffee steht auf dem Tisch.
+wasken||wash|waschen|Vermutlich gehört das Wort zum Wasser. Im Englischen gab es wie im Deutschen die Form „wusch“. Heute hängt man dort einfach ed an.|Hänne wasken!|Hände waschen!
+diärsken|döschken|thresh|dreschen|Die Schwelle heißt threshold, und vorn steckt das Dreschen, ursprünglich wohl das Stampfen mit den Füßen. Was hinten steckt, hat noch niemand überzeugend erklärt.|Muorn wärd diärsket.|Morgen wird gedroschen.
+Flaske|Flaschke|flask|Flasche|Das Englische hat hier ausnahmsweise ebenfalls sk, denn das Wort wanderte über Frankreich ein. Woher es ursprünglich kommt, ist offen, vielleicht vom Flechten.|De Flaske is lieg.|Die Flasche ist leer.
+Eske||ash|Esche|Das altenglische Wort „æsc“ hieß Esche und Speer, weil Speere aus Eschenholz waren. So hieß auch der Buchstabe æ, den die Engländer später aufgaben.|De Eske steiht an’n Wäg.|Die Esche steht am Weg.
+Busk|Buschk|bush|Busch|Im Münsterland ist der Busk oft ein ganzes Wäldchen. Auch in Australien ist the bush kein Strauch, sondern ein Land, in dem man sich verlaufen kann.|Wi gaoht in’n Busk.|Wir gehen in den Wald.
+## noch einmal das weiche b|w auf Platt, v im Englischen, b im Hochdeutschen.
+üöwer|aöver|over|über|Drei Sprachen, drei Laute an derselben Stelle: w, v und b. Im englischen above steckt übrigens ein zweites Wort dieser Familie, dort versteckt sich unser „oben“.|Gaoh üöwer de Brügge!|Geh über die Brücke!
+Liäwer|Läwer|liver|Leber|Lange hielt man die Leber für den Sitz von Leben und Gemüt. Ob das Wort wirklich zu leben gehört, ist unsicher. Die Laus auf ihr ist jedenfalls gut bezeugt.|Liäwerwuorst up Braud.|Leberwurst auf Brot.
+Kalf|Kälw|calf|Kalb|Das l in calf ist stumm, das f auf Platt nicht. In der Mehrzahl werden beide weich: Kalwer und calves. Auch die Wade heißt calf, das Wort ist aber wohl ein anderes.|Dat Kalf is niegen Dage aolt.|Das Kalb ist neun Tage alt.
+Rawe||raven|Rabe|Hoch und Platt sagen Rabe und Rawe, das alte n am Ende steht nur noch im Englischen. Das Verb ravenous, heißhungrig, klingt passend, kommt aber aus Frankreich.|De Rawe is swatt.|Der Rabe ist schwarz.
+stiärwen|stääben|starve|sterben|Im Englischen verengte sich das Sterben auf das Verhungern. In Nordengland konnte man daneben auch „starve with cold“, also erfrieren oder nur sehr frieren.|De Blome is stuorwen.|Die Blume ist gestorben.
+Deef|Däif|thief|Dieb|Hier sind Platt und Englisch am Ende beide hart, f statt b. In der Mehrzahl werden sie weich: Deewe und thieves. Dieselbe Regel, zwei Länder.|Holt den Deef!|Haltet den Dieb!
+Sülwer||silver|Silber|Ein Wort ohne bekannte Heimat. Germanen, Slawen und Balten haben es gemeinsam, vielleicht kam es mit dem Metall aus dem Osten.|Küern is Sülwer.|Reden ist Silber.
+## d am Wortende|Auch hinten im Wort hat Hochdeutsch das alte d zu t gemacht.
+raud||red|rot|Den Familiennamen Reid trug zuerst wohl ein Rothaariger. In Skandinavien heißt es rød und röd. Fast überall in Europa beginnt Rot mit einem r.|Dat Auto is raud.|Das Auto ist rot.
+rieden|rien|ride|reiten|Im Englischen kann man auch Fahrrad, Bus und Achterbahn „reiten“. Im Mittelalter konnte das Wort auch bei uns allgemein eine Fortbewegung meinen.|Se kann guet rieden.|Sie kann gut reiten.
+Blood|Blaut|blood|Blut|Das doppelte o im Englischen war wirklich ein langes o, so wie es auf Platt klingt. Die Schreibung blieb stehen, die Aussprache lief davon.|Blood is dicker äs Water.|Blut ist dicker als Wasser.
+Braud||bread|Brot|Im Altenglischen hieß das Brot „hlaf“, unser Laib. Daraus wurde loaf und auch der Lord: „hlaf-weard“, der Brotwart.|En Stück Braud, bitte.|Ein Stück Brot, bitte.
+Bedde||bed|Bett|Ob das Bett eigentlich eine Grube war, die man sich in den Boden wühlte, ist eine alte und umstrittene Vermutung. Das Beet im Garten ist jedenfalls dasselbe Wort.|Ab in’t Bedde!|Ab ins Bett!
+Siete||side|Seite|Side hieß zuerst die lange Flanke des Körpers. Dazu passt das alte englische Wort side für „lang herabhängend“, etwa bei einem Mantel.|Gaoh an de Siete!|Geh zur Seite!
+Waort|Wort|word|Wort|Hier hat das Englische das alte d, das Hochdeutsche sagt t, und die Münsterländer schreiben beides. Beim Sprechen hört man am Ende ohnehin keinen Unterschied.|Dat is en Waort!|Das ist ein Wort!
+## Tiere|Haus- und Wiesentiere, die in England fast genauso heißen.
+Koh|Kau|cow|Kuh|Im Emsland heißt die Kuh beinahe wie auf Englisch. Die alte englische Mehrzahl kine passt lautlich zu unseren Kühen, benutzt wird sie höchstens noch in der Bibel.|De Koh giff Miälk.|Die Kuh gibt Milch.
+Hohn|Haun|hen|Huhn|Alle gehören zum Hahn, und der heißt vermutlich „Sänger“. Vielleicht ein Kompliment, vielleicht von jemandem, der nie neben einem Hahn geschlafen hat.|Dat Hohn legg en Ei.|Das Huhn legt ein Ei.
+Vuegel|Voagel|fowl|Vogel|Fowl war einmal jeder Vogel, heute ist es das Geflügel. Das Wort bird bezeichnete zuerst nur das Junge und stieg dann zum Chef der ganzen Klasse auf.|De Vuegel singt.|Der Vogel singt.
+Fleige|Fläige|fly|Fliege|Die Fliege ist schlicht das, was fliegt. Auf dieselbe Idee kam das Englische, wo auch der Schmetterling butterfly und die Libelle dragonfly eine fly ist.|De Fleige sitt up de Wuorst.|Die Fliege sitzt auf der Wurst.
+Mügge|Müggen|midge|Mücke|In Schottland ist die midge gefürchtet, winzig und immer in Gesellschaft. Das dg im Englischen entspricht dem gg auf Platt, so wie bei bridge und Brügge.|Mi häff ne Mügge stuoken.|Mich hat eine Mücke gestochen.
+Wuorm||worm|Wurm|Der „wyrm“ im Beowulf ist ein Drache. Im deutschen Lindwurm ist das ebenso. Seitdem ist das Tier in beiden Sprachen deutlich geschrumpft.|De fröhe Vuegel fäng den Wuorm.|Der frühe Vogel fängt den Wurm.
+Lewerk|Leiwik|lark|Lerche|Altenglisch „lawerce“ und Platt „Lewerk“ sind sich noch zum Verwechseln ähnlich. Hochdeutsch und Englisch haben das Wort danach um die Mitte gekürzt.|De Lewerk stigg haug.|Die Lerche steigt hoch.
+## ft und cht|Aus ft wurde auf Platt oft cht. Hochdeutsch hat sich mehrere dieser Wörter ausgeliehen, ohne es zu merken.
+Lucht||loft|Luft|Englisch loft, der Dachboden, ist eine nordische Form unserer Luft. Auf manchem Bauernhof heißt der Dachboden bis heute ebenfalls Lucht.|Frisk Lucht döht guet.|Frische Luft tut gut.
+ächter||after|hinter|Aus dem räumlichen Hinten wurde im Englischen das zeitliche Danach. An Bord heißt es noch in beiden Sprachen achtern und aft.|He steiht ächter de Düör.|Er steht hinter der Tür.
+Kracht||craft|Kraft|Craft war Stärke, dann Können, dann Handwerk und schließlich sogar Schiff und Flugzeug: aircraft. Die Kraft fliegt also mit.|He häff viëll Kracht.|Er hat viel Kraft.
+Schacht||shaft|Schaft|Der Bergwerksschacht ist die niederdeutsche Form von Schaft. Hochdeutsch besitzt nun beide Wörter, eines zum Hinabsteigen und eines am Stiefel.|De Schacht is deep.|Der Schacht ist tief.
+sichten||sift|sieben|Wer Akten sichtet, siebt sie eigentlich. Das Wort gehört zum Sieb und nicht zum Sehen, auch wenn man heute beides darin hört.|Dat Miähl wärd sichtet.|Das Mehl wird gesiebt.
+Nichte||niece|Nichte|Hochdeutsch hieß sie „Nift“, ehe die norddeutsche Form gewann. Niece kam über Frankreich, geht aber auf dieselbe uralte Wurzel zurück.|Miene Nichte läert Platt.|Meine Nichte lernt Platt.
+echt||echt|echt|Echt ist ursprünglich niederdeutsch und hieß „ehaft“, dem Gesetz gemäß. Inzwischen kennt sogar das Englische echt, als Lehnwort für alles wirklich Typische.|Is dat echt Gold?|Ist das echtes Gold?
+## x und ss|Fuchs, Ochse, Wachs: Was Hochdeutsch wie x spricht, ist auf Platt ein doppeltes s.
+Voss|Foss|fox|Fuchs|Hans Fuchs und Johann Heinrich Voß tragen denselben Tiernamen. Die Füchsin heißt auf Englisch vixen, ihr v kommt aus dem Dialekt des Südens.|De Voss is slau.|Der Fuchs ist schlau.
+Osse||ox|Ochse|Ox und oxen: Hier hat das Englische eine Mehrzahl auf en bewahrt, die auf Platt mit „Ossen“ ganz normal ist. Sonst gibt es sie dort kaum noch, etwa in children.|De Osse treckt den Wagen.|Der Ochse zieht den Wagen.
+sess|sesse|six|sechs|Die Zahl zeigt die Regel in Reinform. Das Deutsche schreibt ch und spricht k, Platt spart sich den Umweg.|Wi sint to sess.|Wir sind zu sechst.
+Wass||wax|Wachs|Siegel, Kerzen, Schreibtafeln: Wachs war im Mittelalter so wertvoll, dass man Abgaben damit bezahlte. Wer einer Kirche jedes Jahr Wachs schuldete, hieß Wachszinsiger.|De Kiärse is ut Wass.|Die Kerze ist aus Wachs.
+wassen||wax|wachsen|Der Mond „waxes and wanes“, er wächst und schwindet. Sonst sagt man im Englischen grow. Das alte wax blieb dem Mond und Reden, die pathetisch werden.|De Kinner wasst.|Die Kinder wachsen.
+Asse||axle|Achse|Die Achsel gehört ebenfalls dazu, sie ist die Achse, um die sich der Arm dreht. Das Englische axle hängte sein l nach nordischem Vorbild an.|De Asse is kaputt.|Die Achse ist kaputt.
+Flass||flax|Flachs|Aus Flachs wurde Leinen und damit im Münsterland Geld. Der Name gehört vermutlich zum Flechten. Als blond galt, wer flaxen hair hatte.|Dat Flass blaiht blao.|Der Flachs blüht blau.
+## t am Wortende und in der Mitte|Wo Hochdeutsch z oder tz schreibt, blieb Platt beim t, genau wie das Englische.
+Solt|Soalt|salt|Salz|In England enden manche Orte mit Salz auf wich, etwa Nantwich und Droitwich. Bei uns verraten es Salzkotten und Salzuflen etwas deutlicher.|Dao mott Solt an.|Da muss Salz dran.
+Hiärt|Hätte|heart|Herz|Im learn by heart lernt man mit dem Herzen auswendig. Das Emsland hat das r verschluckt, im englischen Süden hört man es auch nicht mehr.|Du häs en guet Hiärt.|Du hast ein gutes Herz.
+Holt||holt|Holz|Auf Platt ist Holt Material und Wald zugleich. Im Englischen meint holt ein Gehölz, meist nur in Ortsnamen wie Sparsholt.|Dat Holt is druoge.|Das Holz ist trocken.
+Katte|Kätte|cat|Katze|Woher die Katze ihren Namen hat, ist nicht sicher, vielleicht aus Nordafrika. Das hochdeutsche tz hat das Tier jedenfalls erst hierzulande bekommen.|De Katte slöpp.|Die Katze schläft.
+sitten||sit|sitzen|Drei Formen, drei Vokale: sitten, satt, siätten und sit, sat, sat. Das Muster ist dasselbe, das Englische hat nur beim Partizip gespart.|Bliew sitten!|Bleib sitzen!
+setten||set|setzen|Set heißt eigentlich „sitzen machen“, so wie setzen. Im großen Oxford-Wörterbuch gehört das kleine Wort zu den längsten Einträgen.|Sett di dal!|Setz dich hin!
+swatt|schwatt|swart|schwarz|Black verdrängte das alte Farbwort. Swart gibt es noch bei Dichtern, und swarthy nennt man jemanden mit dunkler Haut.|Dat is swatt up witt.|Das ist schwarz auf weiß.
+## sn, sm, sw|Hochdeutsch machte aus s vor n, m, l und w ein sch. Platt und Englisch ließen es beim s.
+Snee|Schnäi|snow|Schnee|Im englischen snow steckt noch das alte w. Im Hochdeutschen findet man es nur in ganz alten Texten: Dort hieß es im Genitiv „snewes“.|In’n Juli giff et kinen Snee.|Im Juli gibt es keinen Schnee.
+swemmen|schwömmen|swim|schwimmen|Swim, swam, swum: Auch die Vergangenheit läuft in beiden Sprachen über den Vokal. Der Schwamm hat damit vermutlich nichts zu tun.|Kaas du swemmen?|Kannst du schwimmen?
+smaal||small|schmal|Small wurde im Englischen einfach klein. Auch bei uns bedeutete schmal zuerst gering, daher das Schmalvieh, also Schafe und Ziegen.|De Wäg is smaal.|Der Weg ist schmal.
+smiären|schmäeren|smear|schmieren|Eine smear campaign ist wörtlich eine Schmierkampagne. Zugrunde liegt schlicht das Fett, das auf Dänisch smør heißt und dort Butter ist.|Smiär di en Butterbraud!|Schmier dir ein Butterbrot!
+Snute||snout|Schnauze|Die Schnute kam aus dem Niederdeutschen ins Hochdeutsche und wurde zum Schmollmund. Wörter mit schn für alles rund um die Nase gibt es in beiden Sprachen reichlich.|Treck kine Snute!|Zieh keine Schnute!
+Swalwe||swallow|Schwalbe|Swallow heißt auch schlucken. Das ist Zufall, die beiden Wörter fielen erst im Englischen zusammen. Auf Platt kann man sie nicht verwechseln.|De Swalwen fleigt deep.|Die Schwalben fliegen tief.
+Smett|Schmitt|smith|Schmied|Smith war ursprünglich jeder, der etwas kunstvoll herstellte, auch aus Holz. Als Familienname ist er in England und bei uns gleichermaßen unübersehbar.|De Smett is stark.|Der Schmied ist stark.
+## ee, ei und o|Hochdeutsch ei, Platt ee, Englisch langes o: Wer den Schlüssel kennt, erkennt die Wörter wieder.
+een|äine|one|eins|Der Artikel a ist nur ein abgenutztes one, so wie „en“ auf Platt ein abgenutztes „een“ ist. Das gesprochene w am Anfang von one kam erst im Spätmittelalter dazu.|Een Beer geiht no.|Ein Bier geht noch.
+Steen|Stäin|stone|Stein|Als Gewicht hat der Stein in Großbritannien überlebt: Ein stone sind 14 Pfund. Viele Briten wiegen sich noch immer darin.|De Steen is swaor.|Der Stein ist schwer.
+Been||bone|Bein|Bein hieß bei uns früher Knochen, wie im Englischen. Darum gibt es das Schlüsselbein, das Elfenbein und den Satz von Mark und Bein.|Ik häbb mi dat Been bruoken.|Ich habe mir das Bein gebrochen.
+Kleed||cloth|Kleid|Im Englischen blieb es beim Stoff, die Kleidung heißt in der Mehrzahl clothes. Auf Platt kann ein Kleed auch eine Decke sein, etwa auf dem Tisch.|Dat Kleed is nie.|Das Kleid ist neu.
+alleen|alläine|alone|allein|Alone ist „all one“, ganz eins. Danach hat man das a falsch abgetrennt, und übrig blieb lone, von dem lonely kommt.|Ik sin nich alleen.|Ich bin nicht allein.
+Geest||ghost|Geist|Der Heilige Geist heißt altmodisch Holy Ghost. Das h in ghost stammt vermutlich vom Drucker Caxton, der in Flandern gelernt hatte und dort die Schreibung kannte.|He is en feinen Geest.|Er ist ein feiner Geist.
+Heem||home|Heim|In Birmingham und Nottingham steckt das Heim, bei uns in Orten auf heim und hem. Im Ruhrgebiet ist es zu um geschrumpft, etwa in Bochum.|Ik will nao Heem.|Ich will heim.
+## Platt fährt zur See|Kaufleute und Seeleute brachten niederdeutsche und niederländische Wörter nach England. Oft lässt sich nicht mehr sagen, welche der beiden Nachbarsprachen lieferte.
+Schipper||skipper|Schiffer|Hätte das Englische das Wort selbst gebaut, hieße es shipper. Das sk am Anfang verrät den Import über die Nordsee.|De Schipper kennt den Wäg.|Der Schiffer kennt den Weg.
+Fracht||freight|Fracht|Fracht war zuerst der Lohn für die Beförderung und erst später die Ladung selbst. Im Englischen stand daneben die Form fraught, heute nur noch „schwer beladen“ mit Problemen.|De Fracht is swaor.|Die Fracht ist schwer.
+Maat||mate|Maat|Ein mate ist jemand, mit dem man sein Essen teilt, denn im Wort steckt dasselbe wie in meat, das früher jede Speise meinte. Der Kumpan teilt übrigens das Brot.|Gueden Dag, Maat!|Guten Tag, Kamerad!
+Takel||tackle|Takel|Was an Bord die Seile und Rollen sind, wurde im Sport zum Angriff: Beim Tackling greift man zu wie nach dem Tau. Abgetakelt ist, wem die Ausrüstung fehlt.|Dat Takel is aolt.|Das Takelwerk ist alt.
+Deck||deck|Deck|Ein Deck ist zuerst eine Decke, nämlich ein Dach über dem Laderaum. Erst die englischen Seeleute machten daraus den Boden, auf dem man steht.|Alle Mann an Deck!|Alle Mann an Deck!
+smuggeln||smuggle|schmuggeln|Das Wort gehört vermutlich zum Schmiegen und Ducken. Ins Hochdeutsche kam es erst um 1700 und bekam dabei sein sch, ganz ohne Zollstempel.|He häff Kaffee smuggelt.|Er hat Kaffee geschmuggelt.
+Spook|Spauk|spook|Spuk|Niederländische Siedler nahmen den Spuk nach Amerika mit, von dort eroberte er das Englische. Heute spukt es an Halloween also auf halbem Platt.|Dat is Spook!|Das ist Spuk!
+## Wenn das r wandert|Das r tauscht gern den Platz mit seinem Vokal. Jede Sprache hat dabei anders entschieden.
+brennen|brännen|burn|brennen|Im Bernstein ist das r schon gewandert: Er ist der „Brennstein“, weil er sich anzünden lässt. Das Wort kommt aus dem Niederdeutschen, wo man früher „bernen“ sagte.|Dat Füer brennt.|Das Feuer brennt.
+Born||bourne|Brunnen|Paderborn liegt an der Quelle der Pader. Englische Orte wie Bournemouth oder Eastbourne haben denselben Bestandteil, dort meint er einen Bach.|Dat Water kümp ut’n Born.|Das Wasser kommt aus dem Brunnen.
+diärteihn|dättein|thirteen|dreizehn|Drei, aber „diärteihn“, three, aber thirteen: In beiden Sprachen hat das r in der Dreizehn die Seite gewechselt. Hochdeutsch blieb bei der Reihenfolge der Drei.|Et sint diärteihn.|Es sind dreizehn.
+diärtig|dähtig|thirty|dreißig|Bei der Dreißig noch einmal dasselbe Spiel. Im Altenglischen hieß sie „thritig“, das r stand also zuerst noch dort, wo es im Deutschen steht.|He is diärtig Jaor aolt.|Er ist dreißig Jahre alt.
+düör|dör|through|durch|Im Englischen gibt es das Wort zweimal: through mit dem r vorn und thorough, gründlich, mit dem r weiter hinten. Wer gründlich ist, geht eben ganz hindurch.|Gaoh män düör!|Geh nur durch!
+Buorst|Bost|breast|Brust|Hier ist es umgekehrt: Platt hat umgestellt, Hochdeutsch und Englisch nicht. Im Emsland ging das r danach gleich ganz verloren.|Mi döht de Buorst weh.|Mir tut die Brust weh.
+frisk||fresh|frisch|Das Altenglische hatte „fersc“ und meinte damit vor allem Wasser ohne Salz. Süßwasser heißt darum bis heute fresh water.|De Fisk is frisk.|Der Fisch ist frisch.
+## Hof und Ernte|Beim Ackerbau klingen Münsterland und England oft wie ein einziges Dorf.
+Acker||acre|Acker|Ein acre war etwa so viel Land, wie ein Ochsengespann an einem Tag pflügen konnte. Bei uns rechnete man genauso und nannte es Morgen oder Tagwerk.|De Acker is natt.|Der Acker ist nass.
+Kaorn|Köern|corn|Korn|Corn ist überall das wichtigste Getreide: in England Weizen, in Schottland Hafer, in Amerika Mais. Im Münsterland ist es im Zweifel flüssig.|Dat Kaorn is riep.|Das Korn ist reif.
+Hai|Hei|hay|Heu|Heu ist vermutlich „das Gehauene“. Im englischen Sprichwort soll man es machen, solange die Sonne scheint. Der Rat gilt auch auf Platt.|Dat Hai is druoge.|Das Heu ist trocken.
+Strauh||straw|Stroh|Stroh wird gestreut, daher der Name, und straw gehört ebenso zu strew. Auch die Erdbeere heißt strawberry, aber warum, ist nicht geklärt.|Dat Strauh ligg in’n Stall.|Das Stroh liegt im Stall.
+Wagen|Woagen|wain|Wagen|Constables berühmtes Gemälde „The Hay Wain“ zeigt einen Heuwagen im Fluss. Das üblichere wagon haben sich die Engländer später aus den Niederlanden geliehen.|De Wagen is vull.|Der Wagen ist voll.
+Saot|Soat|seed|Saat|Saat, säen und Samen gehören zusammen, ebenso seed und sow. In der Bibelübersetzung meint seed auch die Nachkommen, ganz wie bei uns der Same Abrahams.|De Saot geiht up.|Die Saat geht auf.
+maihen|main|mow|mähen|Aftermath, die Folgen einer Katastrophe, war einmal harmlos: das zweite Gras nach der Mahd, bei uns Nachmahd oder Grummet.|Wi mött no maihen.|Wir müssen noch mähen.
+## Die wichtigsten Verben|Was man jeden Tag braucht, nutzt sich ab, verändert sich aber selten ganz.
+kuemen|koamen|come|kommen|Zum englischen come gehört auch become. Dass es werden heißt und nicht bekommen, hat schon mancher Deutsche im Restaurant bereut.|Kuem rin!|Komm herein!
+gaohn|goahn|go|gehen|Die Vergangenheit went gehört eigentlich zu wend, sich wenden. Platt nimmt für seine Vergangenheit „gonk“ oder „göng“, auch das ist geborgt, nämlich von „gangen“.|Wi gaoht nu.|Wir gehen jetzt.
+staohn|stoahn|stand|stehen|Das n in stand gehörte ursprünglich nur in die Gegenwart, deshalb fehlt es in stood. Im Deutschen ist es umgekehrt gekommen: ich stehe, aber ich habe gestanden.|Bliew staohn!|Bleib stehen!
+saihn|seihn|see|sehen|Das h hört man heute nirgends mehr. In sight und im deutschen Sicht ist der alte Kehllaut aber noch zu sehen.|Ik kann nix saihn.|Ich kann nichts sehen.
+hören||hear|hören|Ob das Ohr im Hören steckt, ist verlockend, aber nicht sicher. Auch im Englischen sieht es so aus, denn hear enthält ear.|Hör es to!|Hör mal zu!
+wieten|wääten|wit|wissen|Wit ist heute Witz und Verstand, war aber einmal ein Verb. „To wit“ heißt in alten Urkunden noch „nämlich“, wörtlich: zu wissen.|Dat weet ik nich.|Das weiß ich nicht.
+küennen|köenen|can|können|Können hieß zuerst wissen, wie etwas geht. Daher kommen cunning, gerissen, und das schottische ken, kennen.|Kaas du dat?|Kannst du das?
+## Körper|Vom Kopf abwärts sind die Unterschiede klein.
+Haor|Hoar|hair|Haar|Im englischen Horsehair und im Rosshaar steckt gleich doppelte Verwandtschaft, denn Ross und horse sind ebenfalls dasselbe Wort.|He häff grao Haor.|Er hat graues Haar.
+Nacken||neck|Nacken|Neck ist der ganze Hals, der Nacken nur die Rückseite. Die Redensart vom Schalk im Nacken funktioniert auf Englisch deshalb nicht.|Mi döht de Nacken weh.|Mir tut der Nacken weh.
+Niäse|Näse|nose|Nase|Das Nasenloch nostril ist ein „nose-thirl“, ein Nasenloch im Wortsinn. Das alte thirl für Loch steckt auch in thrill, das zuerst durchbohren hieß.|Putz di de Niäse!|Putz dir die Nase!
+Knei|Knäie|knee|Knie|Das k in knee sprach man in England noch bis ins 17. Jahrhundert. Shakespeares Publikum hätte unser Knie gut verstanden.|Mien Knei is dick.|Mein Knie ist dick.
+Lippe||lip|Lippe|Hochdeutsch sagte Lefze, bis Luther die mitteldeutsche und niederdeutsche Lippe in seine Bibel schrieb. Die Lefze behielt nur der Hund.|Ik häbb mi up de Lippe biëtten.|Ich habe mir auf die Lippe gebissen.
+Kinn||chin|Kinn|Hier wird aus deutschem k ein englisches ch, wie bei Kirche und church. Das geschieht im Englischen vor hellen Vokalen und hat mit unserer Lautverschiebung nichts zu tun.|Kinn haug!|Kinn hoch!
+Ellbuogen||elbow|Ellenbogen|Die Elle ist der Unterarm und der Bogen seine Biegung. Als Maß war sie von Stadt zu Stadt verschieden, weil jeder Rat andere Arme hatte.|Nimm den Ellbuogen weg!|Nimm den Ellenbogen weg!
+## au und ea|Für hochdeutsches au stehen auf Platt au oder oo, im Englischen oft ea.
+Baum|Bohm|beam|Baum|Beam war zuerst ein Baum, dann ein Balken, und der Lichtstrahl sah offenbar ebenso gerade aus. Im hornbeam, der Hainbuche, wächst der Baum noch.|De Baum is haug.|Der Baum ist hoch.
+Auge|Ooge|eye|Auge|Im älteren Englisch hieß die Mehrzahl noch „eyen“ oder „eyne“, bei Shakespeare reimt sie sich bequem. Das ist fast unser „Augen“.|Maak de Augen to!|Mach die Augen zu!
+Lauf|Loof|leaf|Laub|Aus dem Laub an allen Bäumen wurde im Englischen das einzelne Blatt, auch das im Buch. Auch unsere Laube gehört dazu, sie war zuerst ein Dach aus grünen Zweigen.|Dat Lauf fällt.|Das Laub fällt.
+Baune||bean|Bohne|Ackerbohnen aß man hier schon in der Vorzeit. Die grüne Gartenbohne kam erst nach 1500 aus Amerika und übernahm den Namen einfach.|Baunen met Speck.|Bohnen mit Speck.
+Straum|Stroom|stream|Strom|Dass Strom auch aus der Steckdose kommt, verdankt er dem Bild vom Fließen. Im Englischen übernahm diese Aufgabe das Wort current.|De Straum is weg.|Der Strom ist weg.
+Osten||east|Osten|Im Osten steckt die Morgenröte. Österreich, Essex und Ostfriesland haben alle ihren Namen nach der Lage: Essex ist das Land der Ostsachsen.|De Wind kümp van Osten.|Der Wind kommt von Osten.
+Aor||ear|Ohr|Aus s wurde hier einmal r, im Gotischen hieß das Ohr noch „auso“. Mit der Ähre, im Englischen ebenfalls ear, ist es nicht verwandt.|Holl de Aoren uopen!|Halt die Ohren offen!
+## In der Schule|Eine Woche für das Klassenzimmer.
+Schole||school|Schule|Das griechische Urwort bedeutete Muße. Alle drei Sprachen haben die Schule übernommen und das mit der Muße unterwegs verloren.|De Schole is uut.|Die Schule ist aus.
+läern||learn|lernen|Platt unterscheidet oft nicht zwischen lernen und lehren. Auch im englischen Dialekt heißt es „That’ll learn you!“, das wird dir eine Lehre sein.|Wi läert Platt.|Wir lernen Platt.
+schriewen||shrive|schreiben|Englisch sagt write, das heißt eigentlich ritzen und gehört zu reißen. Shrive bedeutete, eine Buße aufzuschreiben. Daher der Name Shrove Tuesday für Fastnachtsdienstag.|Schriew dat up!|Schreib das auf!
+raoden||read|raten|Lesen ist im Englischen Raten: Read kommt von „auslegen, deuten“, etwa bei Runen. Das Rätsel riddle gehört auch dazu. Lehrer finden dafür gelegentlich Belege.|Raod es!|Rate mal!
+denken|dinken|think|denken|Think und thank hängen zusammen wie denken und Dank: Der Dank war zuerst das Gedenken an eine Wohltat.|Denk es nao!|Denk mal nach!
+Bookstaff||staff|Buchstabe|Der Stab im Buchstaben war wohl ein Holzstäbchen mit eingeritzten Runen. Die Angelsachsen sagten dafür „bocstæf“, ihre Nachfahren begnügen sich mit letter.|Dao feihlt en Bookstaff.|Da fehlt ein Buchstabe.
+smöken||smoke|rauchen|Schmökern kommt daher: Der Schmöker war ein altes Buch, aus dem man Seiten riss, um sich die Pfeife anzuzünden. So lautet die übliche Erklärung, denn das Wort stammt aus der Studentensprache.|Hier wärd nich smökt.|Hier wird nicht geraucht.
+## gh und ch|Das stumme gh im Englischen sprach man früher wie ch. Wer es wieder einsetzt, landet fast beim Platt.
+Nacht|Nächt|night|Nacht|Die Germanen zählten nicht Tage, sondern Nächte. Deshalb heißt die Nacht vor dem Fest in beiden Sprachen nach dem Fest: Weihnacht, Twelfth Night.|Guede Nacht!|Gute Nacht!
+Lecht|Lucht|light|Licht|Vorsicht im Emsland: „Lucht“ ist dort das Licht, im Münsterland aber die Luft. Wer die Lucht ausmacht, sollte wissen, wo er steht.|Maak dat Lecht an!|Mach das Licht an!
+recht||right|recht|Rechts und im Recht zu sein, ist in beiden Sprachen ein Wort. Linkshänder konnten sich dagegen nie wehren, denn links heißt in vielen Sprachen auch ungeschickt.|Du häs recht.|Du hast recht.
+Macht||might|Macht|Might gehört zu may, Macht zu mögen, und beides hieß einmal können. Wer mag, der vermag also etwas.|He häff kine Macht.|Er hat keine Macht.
+genoog|genauch|enough|genug|Das Emsland spricht es am schönsten: „gnauch“. Man höre dazu enough, einst „genog“, und denke sich das gh wieder als ch.|Dat is genoog!|Das ist genug!
+lachen||laugh|lachen|Im Englischen wurde das gh manchmal stumm und manchmal zu f, wie hier. Eine Regel dafür gibt es nicht, und genau das bringt Schüler zum Weinen.|Dao mott ik üöwer lachen.|Darüber muss ich lachen.
+haug||high|hoch|Im Highway steckt die hohe Straße: Der Weg war aufgeschüttet, damit man trocken blieb. Mit Autobahnen und Tempo hatte das zunächst nichts zu tun.|De Taorn is haug.|Der Turm ist hoch.
+## Gleiches Wort, anderer Sinn|Die Wörter blieben sich ähnlich, die Bedeutung ging eigene Wege.
+Tuun||town|Zaun|Was einen Zaun hatte, war ein Hof, und viele Höfe wurden eine Stadt: town. Im Deutschen blieb der Zaun, in den Niederlanden wurde tuin der Garten dahinter.|De Tuun is to siede.|Der Zaun ist zu niedrig.
+Deer|Deier|deer|Tier|Deer war jedes Tier, bis es beim Hirsch hängen blieb, dem wichtigsten Wild der Jäger. In Shakespeares „Lear“ meint „small deer“ noch Kleingetier.|Wat is dat för’n Deer?|Was ist das für ein Tier?
+Hund||hound|Hund|Dog tauchte im Englischen spät und ohne erkennbare Herkunft auf und verdrängte hound zum Jagdhund. Im Münsterland sagt man für den Hund ohnehin lieber „Rüe“.|De Hund blafft.|Der Hund bellt.
+Stohl|Staul|stool|Stuhl|Für den bequemen Sitz holten sich die Engländer das französische chair. Der germanische stool musste seine Lehne abgeben und wurde zum Hocker.|Nimm di en Stohl!|Nimm dir einen Stuhl!
+Stuowe|Stoawe|stove|Stube|Die Stube war der Raum, der sich heizen ließ. Bei uns behielt der Raum den Namen, im Englischen bekam ihn der Ofen.|In de Stuowe is et warm.|In der Stube ist es warm.
+Knecht||knight|Knecht|Beide fingen als Junge an. Der eine stieg beim König zum Ritter auf, der andere blieb beim Bauern. Karrieren hängen eben vom Arbeitgeber ab.|De Knecht slöpp no.|Der Knecht schläft noch.
+kaupen|koopen|cheap|kaufen|Cheap war der Handel selbst, die Londoner Straße Cheapside war der Markt. Ein „good cheap“ war ein guter Kauf, und davon blieb nur das Billige.|Wi mött no Braud kaupen.|Wir müssen noch Brot kaufen.
+## Zeit und Jahreszeit|Zum Herbstanfang die Wörter, mit denen man die Zeit einteilt.
+Hiärwst|Häerst|harvest|Herbst|Der Herbst war die Ernte, und dort ist das Englische geblieben. Für die Jahreszeit nahm es später autumn aus dem Französischen oder schlicht fall.|De Hiärwst is dao.|Der Herbst ist da.
+Maon|Moand|moon|Mond|Der Mond ist im Deutschen männlich und die Sonne weiblich, im Altenglischen war es genauso. Dass es anderswo umgekehrt ist, liegt nicht an den Gestirnen.|De Maon is upgaohn.|Der Mond ist aufgegangen.
+Maond|Moante|month|Monat|Der Monat ist die Zeit von einem Neumond zum nächsten. Auf Platt sind Mond und Monat oft gar nicht zu unterscheiden, im Englischen trennt sie nur das Ende.|Biss naigsten Maond!|Bis nächsten Monat!
+Muorn||morning|Morgen|Morning ist nach dem Vorbild von evening gebaut, das alte Wort war morn. Und tomorrow heißt „auf morgen“, so wie das deutsche Morgen auch beides kann.|Muorn is auk no en Dag.|Morgen ist auch noch ein Tag.
+Middag||midday|Mittag|Im Mittag steckt der Tag nur noch halb, das d wurde vom t verschluckt. Platt und Englisch zeigen beide Teile unverkürzt.|To Middag giff et Riewekoken.|Zu Mittag gibt es Reibekuchen.
+Summer||summer|Sommer|Altenglisch „sumor“ und Platt „Summer“ haben denselben Vokal bewahrt. Der Altweibersommer heißt in England Indian summer, ein Ausdruck aus Nordamerika.|De Summer is vörbi.|Der Sommer ist vorbei.
+Winter||winter|Winter|Kein Buchstabe Unterschied in drei Sprachen. Woher das Wort kommt, ist offen, gedeutet wird es als die nasse oder als die weiße Zeit.|De Winter is lang.|Der Winter ist lang.
+## Werkzeug und Hausrat|Aus Küche, Stall und Werkstatt.
+Hamer|Hoamer|hammer|Hammer|In den alten Verwandten des Wortes steckt der Stein, altnordisch „hamarr“ hieß auch Felsen. Der erste Hammer war demnach genau das.|Giff mi den Hamer!|Gib mir den Hammer!
+Nagel|Noagel|nail|Nagel|Das Englische ließ das g zerfließen wie bei Regen und Hagel. Finger und Wand teilen sich das Wort in allen drei Sprachen, der Finger war zuerst da.|De Nagel is krumm.|Der Nagel ist krumm.
+Naodel|Noadel|needle|Nadel|Die Nadel ist das Nähgerät, das Wort gehört zum Nähen. Das Heu, in dem man sie sucht, kommt in der englischen Redensart ebenfalls vor.|Wao is de Naodel?|Wo ist die Nadel?
+Liäder|Läer|leather|Leder|Wieder steht im Englischen ein th, wo Platt und Hochdeutsch ein d haben. Im Emsland ist selbst das verschwunden.|De Schoh sint ut Liäder.|Die Schuhe sind aus Leder.
+Ledder|Lädder|ladder|Leiter|Die Leiter ist „die Angelehnte“, sie gehört zum Wort lehnen. Auf Platt sollte man Leder und Leiter sauber aussprechen, bevor man hinaufsteigt.|De Ledder steiht an’n Baum.|Die Leiter steht am Baum.
+Bessem|Bessen|besom|Besen|Der gewöhnliche englische Besen heißt broom, nach dem Ginster, aus dem man ihn band. Der besom ist der Reisigbesen, also das Modell für Hexen.|De Bessem steiht in de Eck.|Der Besen steht in der Ecke.
+Bank|Bänk|bench|Bank|Geldbank und Sitzbank sind verwandt: Italienische Wechsler saßen an einem Tisch, der banco hieß, und dieses Wort war einmal germanisch.|Sett di up de Bank!|Setz dich auf die Bank!
+## g und y|Das alte g vor hellen Vokalen wurde im Englischen zu y oder verschwand ganz.
+Wiäg|Wäch|way|Weg|Im englischen away steckt „auf dem Weg“, und unser „weg“ ist genauso entstanden. Wer weg ist, ist also bloß unterwegs.|De Wiäg is wiet.|Der Weg ist weit.
+gistern|güstern|yesterday|gestern|Im Altenglischen genügte „geostran“ allein nicht, der Tag musste dazu. Neben yesterday gab es auch yesteryear, das Vorjahr.|Dat was gistern.|Das war gestern.
+giäl|gääl|yellow|gelb|Zum Gelb gehören Gold und vermutlich auch die Galle. Der Eidotter heißt im Englischen yolk, das ist ebenfalls „das Gelbe“.|De Blome is giäl.|Die Blume ist gelb.
+Gaoren|Goarn|yard|Garten|Der yard ist ein Hof, der Garten etwas Eingezäuntes. Garden holten sich die Engländer aus dem Französischen, das es zuvor von den Germanen hatte.|De Gaoren is graut.|Der Garten ist groß.
+leigen|läigen|lie|lügen|Aus dem g wurde ein y und dann gar nichts. Dadurch klingen lügen und liegen im Englischen gleich, und Dichter lügen seither gern im Liegen.|Leig nich!|Lüg nicht!
+leggen|läggen|lay|legen|Legen ist „liegen machen“, wie setzen zu sitzen. Selbst Engländer verwechseln lay und lie so oft, dass es dafür eigene Eselsbrücken gibt.|Legg dat up’n Disk!|Leg das auf den Tisch!
+hillig||holy|heilig|In Halloween steckt der Vorabend von Allerheiligen: All Hallows’ Even. Auch holiday war zuerst ein heiliger Tag und kein freier.|Dat is mi hillig.|Das ist mir heilig.
+## Du, ich und die anderen|Fürwörter werden so oft benutzt, dass sie kaum jemand austauscht.
+he||he|er|Hochdeutsch steht mit er allein. Platt, Englisch und Niederländisch beginnen alle mit h, ebenso bei him und „em“, das sein h verloren hat.|He is nich to Huus.|Er ist nicht zu Hause.
+wi||we|wir|Das r am Ende hat nur das Hochdeutsche behalten. Im Norden ließ man es früh fallen, genauso bei mir und dir.|Wi kuemt auk.|Wir kommen auch.
+mi||me|mir, mich|Mir oder mich? Auf Platt stellt sich die Frage nicht, dort heißt beides mi, und im Englischen heißt beides me. Wer Berlinern zuhört, versteht den Vorteil.|Dat hört mi.|Das gehört mir.
+di||thee|dir, dich|Das Englische hatte ein Du, nämlich thou und thee. Aus Höflichkeit sagte man immer öfter you, bis niemand mehr geduzt wurde.|Ik saih di.|Ich sehe dich.
+ji|ie|ye|ihr|„Hear ye!“ riefen die Ausrufer, also „Hört, ihr Leute!“ Das ye in „Ye Olde Pub“ ist etwas anderes: ein the mit verlesenem Buchstaben.|Wat maakt ji?|Was macht ihr?
+em|üm|him|ihm, ihn|Im schnellen Englisch sagt man „tell’im“, und schon ist das h weg wie auf Platt. Ihm und ihn sind auch hier nicht zu unterscheiden.|Segg em dat!|Sag ihm das!
+sölwst||self|selbst|Hier stehen b, w und f in schönster Ordnung nebeneinander. Das st am Ende ist im Hochdeutschen und auf Platt erst später angewachsen.|Dat kann ik sölwst.|Das kann ich selbst.
+## Essen|Auf dem Tisch stehen lauter alte Bekannte.
+Buotter|Botter|butter|Butter|Das Wort kam aus dem Griechischen zu Völkern, die vermutlich längst Butter machten. Im deutschen Südwesten sagte man dafür Anken, und die Schweiz tut es noch.|Buotter up’t Braud.|Butter aufs Brot.
+Kaise|Käise|cheese|Käse|K vor hellem Vokal wird im Englischen zu ch. Die Friesen machten es ebenso, bei ihnen heißt der Käse „tsiis“. Näher kommt dem Englischen keine Sprache des Festlands.|En Stück Kaise.|Ein Stück Käse.
+Huonnig|Honnig|honey|Honig|Viele Sprachen nennen den Honig nach dem Met. Die Germanen nahmen ein eigenes Wort, wahrscheinlich nach der goldgelben Farbe.|Huonnig is sööt.|Honig ist süß.
+Miähl|Mähl|meal|Mehl|Das Mehl ist das Gemahlene. Die Mahlzeit heißt im Englischen ebenfalls meal, ist aber ein anderes Wort und steckt in unserem „Mal“.|Dat Miähl is alle.|Das Mehl ist alle.
+Deeg||dough|Teig|Die Lady war im Altenglischen die „hlæfdige“, vermutlich die Brotkneterin. Im zweiten Teil steckt der Teig. Ihr Lord war der Brotwart.|De Deeg mott gaohn.|Der Teig muss gehen.
+Fleesk|Fläisk|flesh|Fleisch|Flesh liegt nicht mehr auf dem Teller, dort heißt es meat. Und meat war früher jede Speise. So rückt in der Küche immer einer nach.|Friedags giff et kin Fleesk.|Freitags gibt es kein Fleisch.
+Prume||plum|Pflaume|Aus dem r in der Mitte wurde im Hochdeutschen und im Englischen ein l. Platt hat das r des ursprünglichen Wortes behalten, die Niederlande ebenso.|De Prumen sint riep.|Die Pflaumen sind reif.
+## Fragen und Antworten|Mit diesen kleinen Wörtern kommt man überall durch.
+wao|woar|where|wo|Das r am Ende hört man im Englischen kaum noch, im Hochdeutschen taucht es in worin und woran wieder auf. Im Emsland ist es noch da.|Wao geihst du hen?|Wo gehst du hin?
+wu||how|wie|How hat sein w hinten statt vorn. Es war einmal „hwo“, ganz ähnlich wie der Frageanfang in who und what.|Wu geiht et di?|Wie geht es dir?
+wann|wannehr|when|wann|Wenn und wann waren einmal dasselbe Wort, erst im 18. Jahrhundert trennte man sie ordentlich. Das Englische macht bis heute alles mit when.|Wann kümps du?|Wann kommst du?
+wecke|weckere|which|welcher|Vollständig hieß es „so-wie-gestaltet“: Im zweiten Teil steckt das alte Wort für Körper, unsere Leiche. Im Englischen und auf Platt ging dabei das l verloren.|Wecke Dag is vandage?|Welcher Tag ist heute?
+well|well|who|wer|Das ll kommt vermutlich vom Wort „welch“. Mit dem englischen well hat das nichts zu tun, auch wenn man damit ebenfalls gern einen Satz beginnt.|Well is dao?|Wer ist da?
+nich||not|nicht|Not ist ein verkürztes nought, und nicht ist genauso entstanden: aus „kein Ding“. Verneint wurde zuerst also etwas übertrieben.|Ik weet et nich.|Ich weiß es nicht.
+so||so|so|Also ist „all so“, im Englischen ebenso wie im Deutschen. Daraus wurde bei uns später „als“ und im Englischen as. Viel Karriere für zwei Buchstaben.|So is dat.|So ist das.
+## Noch mehr Doppelgänger|Aufstieg und Abstieg: Aus Bauern wurden Flegel und aus Vieh wurde Geld.
+Buer||boor|Bauer|In der Stadt machte man aus dem Bauern einen Grobian: boor. In Südafrika wurde er ein ganzes Volk, die Buren. Auf Platt ist er einfach Bauer.|De Buer is up’t Feld.|Der Bauer ist auf dem Feld.
+Kärl||churl|Kerl|Der Kerl war ein freier Mann einfachen Standes. Der Name Karl ist eng verwandt. Im Englischen sank er zum churl, dem ungehobelten Menschen.|Dat is en gueden Kärl.|Das ist ein guter Kerl.
+slecht||slight|schlecht|Schlecht hieß glatt und einfach, daran erinnert noch „schlechthin“. Dann bekam schlicht die gute Hälfte. Im Englischen wurde daraus „gering“.|Dat is nich slecht.|Das ist nicht schlecht.
+kleen||clean|klein|Klein bedeutete früher glänzend, sauber und fein, wie noch im Wort Kleinod. Das Englische blieb bei der Sauberkeit, das Deutsche bei der Zierlichkeit.|Dat Huus is kleen.|Das Haus ist klein.
+Väih||fee|Vieh|Vieh war Vermögen, und Vermögen wurde zu Geld. Die englische Gebühr fee steht wohl in dieser Reihe, auch wenn der Weg über Frankreich führte.|Dat Väih is in’n Stall.|Das Vieh ist im Stall.
+quick||quick|lebendig|Im Glaubensbekenntnis richtet Christus „the quick and the dead“, die Lebenden und die Toten. Quicklebendig ist also doppelt lebendig, und Quecksilber ist das lebendige.|De Junge is quick.|Der Junge ist munter.
+sielig||silly|selig|Silly war einmal gesegnet, dann unschuldig, dann hilflos und schließlich albern. Tiefer ist kaum ein Wort gefallen. Selig blieb oben.|He slöpp so sielig.|Er schläft so selig.
+## zum dritten Mal t|t statt ss, ß oder s. Wer es bis hierher geschafft hat, verschiebt die Laute schon allein.
+bieten||bite|beißen|Bitter ist, was beißt, das gilt in beiden Sprachen. Und der Bissen heißt bit, von dem noch jeder Computer Millionen verbraucht, das ist allerdings Zufall.|De Hund bitt nich.|Der Hund beißt nicht.
+uut|ut|out|aus|In kaum einem Wort treffen sich zwei Regeln so klar: langes u statt au und t statt s. Damit lässt sich „uut“ fast ausrechnen.|Dat Lecht is uut.|Das Licht ist aus.
+et||it|es|Im Altenglischen hieß es „hit“, mit h wie bei he und him. Das h fiel weg, weil das Wörtchen fast nie betont wird.|Et is kaolt.|Es ist kalt.
+Niettel||nettle|Nessel|Aus Nesseln machte man Stoff, daher der Name Nesseltuch. Ob das Wort zum Netz gehört, wird vermutet, bewiesen ist es nicht.|De Niettel brennt.|Die Nessel brennt.
+Haat||hate|Hass|Zum Hass gehört vermutlich die Hetze. Auch hässlich kommt daher und hieß zuerst: voller Hass. Das Aussehen kam später dazu.|Haat helpt kineen.|Hass hilft keinem.
+Sweet|Schweit|sweat|Schweiß|Vorsicht, sweet und Sweet: Auf Platt ist es der Schweiß, im Englischen die Süßigkeit. Das Verwechseln könnte beim Bäcker Folgen haben.|De Sweet löpp mi.|Mir läuft der Schweiß.
+miätten|määten|mete|messen|Man findet das Wort nur noch in „mete out justice“, Recht zumessen. Gemessen wird heute mit measure, das aus Frankreich kam.|Dat mött wi miätten.|Das müssen wir messen.
+## Zahlen|Zahlen leiht man selten aus. Sie zeigen Verwandtschaft besonders zuverlässig.
+drai|dreie|three|drei|Das th in three war der Ausgangslaut, aus dem Deutsch und Platt ein d machten. Unser Mund ist hier also der modernere.|Alle guede Dinge sint drai.|Aller guten Dinge sind drei.
+veer|väiere|four|vier|Mit der Vier sind auch farthing und forty verwandt. Der farthing war ein Viertel Penny. Warum forty sein u verlor, kann niemand schön erklären.|Et is veer Uhr.|Es ist vier Uhr.
+acht|achte|eight|acht|Setzt man bei eight das gh wieder als ch ein, steht beinahe die Acht da. Mit der Achtung hat sie nichts zu tun.|Ik kuem üm acht.|Ich komme um acht.
+niegen|nägen|nine|neun|Das g in der Mitte ist im Englischen und Hochdeutschen verschwunden. Altenglisch hieß die Zahl noch „nigon“ und wäre im Emsland nicht weiter aufgefallen.|Niegen un een sint teihn.|Neun und eins sind zehn.
+hunnert||hundred|hundert|Das nordische Hundert waren früher oft 120 Stück, man nannte es das Großhundert. In England hieß es long hundred und galt etwa für Fische und Nägel.|Dat kost’t hunnert Euro.|Das kostet hundert Euro.
+dusend||thousand|tausend|Tausend ist vermutlich ein „dickes Hundert“, ein stark geschwollenes. Genau gezählt hat das am Anfang wohl niemand.|Dusend Dank!|Tausend Dank!
+veerteihn|veiertein|fourteen|vierzehn|Vierzehn Tage heißen in England fortnight, das sind vierzehn Nächte. Früher gab es dazu auch sennight, die sieben Nächte einer Woche.|In veerteihn Dagen.|In vierzehn Tagen.
+## Handwerk|Aus Berufen wurden Nachnamen, in beiden Ländern oft dieselben.
+Bäcker||baker|Bäcker|Neben Baker gibt es den Nachnamen Baxter. Er kommt von der alten Form für die Bäckerin, wurde dann aber auch Männern gegeben.|De Bäcker steiht fröh up.|Der Bäcker steht früh auf.
+Müeller||miller|Müller|Der Müller stand hier wie dort im Ruf, beim Mehl zu betrügen. Chaucers Miller stiehlt Korn und spielt auf dem Dudelsack.|De Müeller mahlt dat Kaorn.|Der Müller mahlt das Korn.
+Schoh|Schau|shoe|Schuh|Die alte englische Mehrzahl war „shoon“, fast wie das gesprochene „Schuhn“. Den Schuster nennt man shoemaker, auf Platt „Schohmaker“.|De Schoh sint nie.|Die Schuhe sind neu.
+wiäwen||weave|weben|Weber heißen im Englischen Weaver, Webb oder Webster. Das Wörterbuch Webster’s ist also nach einem Weber benannt. Im Münsterland webte fast jeder Hof.|Se wiäwt Lienen.|Sie weben Leinen.
+spinnen||spin|spinnen|Die spinster, die unverheiratete Frau, war eine Spinnerin. In englischen Trauregistern hieß so noch bis ins 21. Jahrhundert jede ledige Braut.|Spinnst du?|Spinnst du?
+Siewe||sieve|Sieb|Sieb und sift gehören zusammen, ebenso sichten. Der Siebmacher war ein eigener Beruf und brachte den Nachnamen Siebert trotzdem nicht hervor, der ist ein Siegbert.|Dat Siewe häff Löcker.|Das Sieb hat Löcher.
+Schaiper|Scheper|shepherd|Schäfer|Der shepherd ist ein „sheep-herd“, ein Schafhirte. Ausgesprochen wird das h nicht mehr. Schäfer, Scheper und Shepherd stehen in jedem Telefonbuch.|De Schaiper häff en Rüen.|Der Schäfer hat einen Hund.
+## Eigenschaften|Kurze Wörter für das, was man anfassen kann.
+druoge|dröge|dry|trocken|Dröge ist im Hochdeutschen als Wort für langweilig angekommen. Auch der englische Humor gilt als dry, dort ist es allerdings ein Lob.|De Wäsk is druoge.|Die Wäsche ist trocken.
+dick||thick|dick|Der berühmte Londoner Nebel war pea soup und thick. Durch dick und dünn geht man in beiden Sprachen, in England through thick and thin.|Dat Book is dick.|Das Buch ist dick.
+dünn||thin|dünn|Dünn ist, was man ausgedehnt hat, das Wort gehört zum Dehnen. Hier zeigt sich noch einmal: englisches th gegen deutsches und plattes d.|Dat Ies is to dünn.|Das Eis ist zu dünn.
+hatt||hard|hart|Hard work und hardly work liegen nahe beieinander und sind das Gegenteil. Das r ist auf Platt verschwunden wie im Süden Englands.|Dat Braud is hatt.|Das Brot ist hart.
+vull||full|voll|Aus full wurde die Endung ful, wie in careful. Unser „voll“ kann das auch, sorgenvoll und wundervoll. Betrunken ist man nur auf Deutsch und auf Platt voll.|Dat Glas is vull.|Das Glas ist voll.
+jung||young|jung|Der Junker ist ein „junger Herr“, und über die Niederlande kam er als younker ins Englische. Die Stadt Yonkers bei New York heißt nach einem.|Du büs no jung.|Du bist noch jung.
+warm||warm|warm|Drei Sprachen, ein Wort. Nur die Aussprache trennt: Im Englischen verdunkelt das w den Vokal, sodass sich warm auf storm reimt.|In de Küek is et warm.|In der Küche ist es warm.
+## zum dritten Mal k|Noch sieben Wörter mit k, das im Hochdeutschen zu ch wurde.
+strieken||strike|streichen|Strike hieß streichen, ehe es schlagen wurde. Ein Streik ist ursprünglich ein Streichen: Seeleute strichen die Segel und weigerten sich auszulaufen.|Wi striekt de Wand.|Wir streichen die Wand.
+gliek||like|gleich|Im gleich steckt die „gleiche Gestalt“, genau wie in alike. Auch die Endung lich und das englische ly sind daraus entstanden.|Dat is mi gliek.|Das ist mir gleich.
+waken||wake|wachen|Wake ist auch die Totenwache, bei der man in Irland nicht nur schwieg. Und wer aufwacht, ist awake. Platt und Englisch haben beide das k.|Ik sin all wach.|Ich bin schon wach.
+riäken|räken|reckon|rechnen|Im amerikanischen Süden sagt man „I reckon“ für „ich schätze“. Auch auf Deutsch rechnet man mit Besuch, ohne etwas auszurechnen.|Dao mött wi met riäken.|Damit müssen wir rechnen.
+Biëk||beck|Bach|In Nordengland heißt der Bach beck, das Wort brachten die Wikinger mit. Bei uns steckt er in Beckum, Gladbeck und in Nachnamen wie Beckmann.|De Biëk is vull Water.|Der Bach ist voll Wasser.
+Dack||thatch|Dach|Dächer waren mit Stroh gedeckt, und genau das meint thatch noch. Margaret Thatcher trug also den Namen eines Dachdeckers.|Dat Dack is nich dicht.|Das Dach ist nicht dicht.
+Stuork|Stork|stork|Storch|Der Name gehört vermutlich zu „starr“, wegen des steifen Gangs. Im Münsterland heißt der Storch auch Addebaar. Kinder bringt er unter beiden Namen.|De Stuork is weg.|Der Storch ist weg.
+## l und d|Nach l blieb das d auf Platt und im Englischen stehen, Hochdeutsch hat oft t.
+aolt|old|old|alt|Elders sind Ältere, in den Vereinigten Staaten auch Kirchenälteste. Und Eltern sind im Deutschen wörtlich nur „die Älteren“. Das hören sie ungern.|He is aolt wuorden.|Er ist alt geworden.
+kaolt|kolt|cold|kalt|Kalt ist „gefroren“, das Wort gehört zu cool, chill und kühl. Wer cool ist, ist der Herkunft nach also bloß ein wenig erkältet.|Vandage is et kaolt.|Heute ist es kalt.
+hollen||hold|halten|Halten hieß zuerst hüten, etwa das Vieh. Auf Platt ist das d im l aufgegangen, im Englischen steht es noch da.|Holl di fast!|Halt dich fest!
+Middel||middle|Mitte, Mittel|Das Mittel ist, was zwischen Absicht und Ergebnis liegt, also in der Mitte. Der Middleman verdient genau dort sein Geld.|Dao giff et en Middel tiëgen.|Dagegen gibt es ein Mittel.
+Schuller||shoulder|Schulter|Den kalten Rücken zeigt man im Englischen mit der Schulter: the cold shoulder. Das Platt hat das d in der Mitte dem l überlassen.|He häff breede Schullern.|Er hat breite Schultern.
+unner||under|unter|Beim Verstehen steht man unter etwas: understand. Vermutlich hieß under hier „zwischen, nahe bei“, so wie unter Freunden.|De Katte is unner’n Disk.|Die Katze ist unter dem Tisch.
+Feld||field|Feld|In Sheffield und Huddersfield steckt das Feld, bei uns in Coesfeld und Bielefeld. Dass Letzteres nicht existiert, wurde auf Englisch nie behauptet.|Dat Feld is witt.|Das Feld ist weiß.
+## Weihnachten|Sieben Wörter für die dunkelste und hellste Woche des Jahres.
+Stärn||star|Stern|Das n am Ende fehlt im Englischen, weil es schon im Altenglischen „steorra“ hieß. Stern ist im Englischen dafür das Heck eines Schiffes und unverwandt.|De Stärn wiest den Wäg.|Der Stern zeigt den Weg.
+Frost||frost|Frost|Im Altenglischen stand das Wort auch als „forst“ da, mit gewandertem r. Dass wir an Forst denken, ist Zufall. Gefroren hat es dort trotzdem.|Et giff Frost.|Es gibt Frost.
+Klocke||clock|Glocke|Clock ist die Uhr, weil Uhren zuerst nur schlugen und kein Zifferblatt hatten. Auf Platt fragt man noch heute: „Wat is de Klocke?“|De Klocke slött twiälf.|Die Glocke schlägt zwölf.
+Füer|Füür|fire|Feuer|Im englischen bonfire steckt der Knochen, es war ein „bone fire“. Platt „Füer“ und altenglisch „fyr“ hatten denselben Vokal, das ü ging in England verloren.|Dat Füer is warm.|Das Feuer ist warm.
+Engel||angel|Engel|Der Engel ist wörtlich ein Bote. Über den Anblick englischer Kinder auf einem Sklavenmarkt soll Papst Gregor gesagt haben, das seien keine Angeln, sondern Engel.|De Engel singt.|Die Engel singen.
+Kind||kin|Kind|Das Englische hat child, der eigentliche Verwandte ist kin, die Sippe. In kindergarten hat es das Kind später doch noch hinübergeschafft.|Dat Kind ligg in de Kribbe.|Das Kind liegt in der Krippe.
+Gast||guest|Gast|Gast war ursprünglich jeder Fremde, der freundliche und der feindliche. Welche Sorte zu Weihnachten kommt, zeigt sich oft erst am zweiten Feiertag.|De Gäste gaoht nao Huus.|Die Gäste gehen nach Hause.
+## Zum Abschied|Drei letzte Wörter für ein ganzes Jahr.
+Frönd||friend|Freund|Der Freund ist „der Liebende“ und der Feind „der Hassende“, im Englischen friend und fiend. Auf dem Land waren mit den Freunden oft die Verwandten gemeint.|Guede Frönde bliewt.|Gute Freunde bleiben.
+Wiält||world|Welt|Die Welt ist ein „Menschenalter“: Vorn steckt der Mann wie im Werwolf, hinten das Alter. Im Englischen ist das noch halb zu sehen, wer-old.|De Wiält is graut.|Die Welt ist groß.
+föern||fare|fahren|Farewell heißt „fahre wohl“. Fahren hieß einst jede Art zu reisen, auch zu Fuß. Damit endet dieser Kurs. Wer alles gelesen hat, kann nun fast Englisch.|Gaoh guet!|Mach es gut!

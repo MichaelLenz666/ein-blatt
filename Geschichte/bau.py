@@ -9,6 +9,7 @@ for f in sorted(glob.glob(str(G / 'texte/woche*.py'))): T.update(importlib.impor
 from jahrestexte import T as JT, quelle
 T.update(JT)
 from wort import W
+from platt import P as PLATT
 import kalender
 B = {b['id']: b for b in json.loads((G / 'texte/bilder.json').read_text())}
 def setze(t, ids):
@@ -52,6 +53,18 @@ def mehr(d, s):
 def mehr_wort(q):
     url, wort = re.search(r'href="(https://www\.dwds\.de/[^"]+)">([^<]+)', q).groups()
     return link(url, f'„{wort}“ im Etymologischen Wörterbuch')
+KUPER = 'https://www.hallo-wippingen.de/wp/wp-content/uploads/2022/11/PlattdeutschesWoerterbuch_2022.pdf'
+def platt(d):
+    thema, regel, ms, el, en, de, tx, satz, sinn = PLATT[d]
+    region = f'<small>Im Emsland: {el}</small>' if el and el.lower() != ms.lower() else ''
+    eng = ' eng' if len(ms) + len(en) + len(de) > 19 else ''  # lange Wörter kleiner setzen
+    return (f'<dl class="drei{eng}"><div><dt>Platt</dt><dd>{ms}{region}</dd></div><div><dt>Englisch</dt><dd lang="en">{en}</dd></div><div><dt>Hochdeutsch</dt><dd>{de}</dd></div></dl>'
+            f'<p>{tx}</p><p class="satz"><i>{satz}</i>{sinn}</p><details><summary>Diese Woche: {thema}</summary><p>{regel}</p></details>')
+def platt_quellen(d):
+    if d not in PLATT: return []
+    w = PLATT[d][5].split(',')[0]
+    return [link(f'https://www.dwds.de/wb/etymwb/{w}', f'„{w}“ im Etymologischen Wörterbuch') + ' (für „Platt, fast Englisch“)',
+            f'Emsländer Formen: Bernd Kuper, {link(KUPER, "Plattdeutsches Wörterbuch")}, Wippingen 2022. Platt wird von Ort zu Ort anders gesprochen und geschrieben. Die Übungssätze sind selbst gebildet.']
 def zeile(D):
     """Das Datum im römischen Kalender und im Revolutionskalender, unten im Datums- und Wetterblock."""
     datum, f, n, artikel = kalender.revolution(D)
@@ -86,12 +99,13 @@ def tag(d, t):
     o += teil('nuss', 'Kleine Nuss für Nerds', f'<h2>{f}</h2><details><summary>Auflösung zeigen</summary><p><strong>{a}</strong> {e}</p>{fig(b) if b else ""}{mehr(d, "N")}</details>')
     if d in W: o += teil('wort', 'Wortgeschichte', f'<h2>{W[d][0]}</h2>{W[d][1]}{mehr_wort(W[d][2][0])}')
     if t['fund']: o += teil('fund', 'Fundstück', f'<div class="karte"><h2>{t["fund"][0]}</h2>{im(t["fund"][1])}{mehr(d, "F")}</div>')
+    if d in PLATT: o += teil('platt', 'Platt, fast Englisch', platt(d))
     o += teil('glauben', 'Kaum zu glauben', f'<h2>{t["kzg"][0]}</h2>{im(t["kzg"][1])}{mehr(d, "K")}')
-    return o + f'<section class="ende">{icon("quellen")}<p>Das war dein Blatt für heute.</p><details><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []))}</details></section></article>\n'
+    return o + f'<section class="ende">{icon("quellen")}<p>Das war dein Blatt für heute.</p><details><summary>Quellen für die kurzen Teile</summary>{ul(t["q"] + (W[d][2] if d in W else []) + platt_quellen(d))}</details></section></article>\n'
 INTRO = f'''<dialog id="intro" aria-label="Einführung"><div class="seiten">
 <div class="titel"><p class="z365" role="img" aria-label="365"><img src="ziffer/mittelalter-3.webp" alt=""><img src="ziffer/mittelalter-6.webp" alt=""><img src="ziffer/mittelalter-5.webp" alt=""></p><h2>Blätter für ein Jahr</h2><p class="fuer">Jeden Morgen kommt ein neues dazu.</p><img class="breit" src="wetterbild/fest-wolken.webp" alt="Tiere und Fabelwesen sitzen an einer Festtafel"></div>
 <div><h2>Datum und Wetter</h2><p>Oben bilden Figuren das Datum, darunter steht das Wetter für Greven. Dazu kommt derselbe Tag bei den Römern und im Revolutionskalender. Dort trug jeder Tag den Namen einer Pflanze, eines Tiers, eines Stoffs oder eines Geräts.</p><p><strong>Tipp auf das Bild</strong>, wenn du wissen willst, was es zeigt. Ein Tipp auf den Spruch des Tages zeigt die Übersetzung.</p><p class="frage">Welcher Stil gefällt dir? Mit dem Pinsel oben rechts kannst du später wechseln.</p><div class="stil gross"></div></div>
-<div><h2>Das steht jeden Tag drin</h2><ul>{''.join(f'<li>{icon(i)}<div><b>{n}</b>{x}</div></li>' for i, n, x in (('heute', 'Heute vor …', 'Was an diesem Tag geschah.'), ('schule-damals', 'Das Hauptblatt', 'Mal Schule, mal die eigene Gegend, mal ein großer Fund.'), ('nuss', 'Kleine Nuss für Nerds', 'Eine Frage, die Auflösung zum Aufklappen.'), ('wort', 'Wortgeschichte', 'Woher ein Wort kommt.'), ('fund', 'Fundstück', 'Etwas aus einer ganz anderen Ecke. Nicht an jedem Tag.'), ('glauben', 'Kaum zu glauben', 'Klingt erfunden, ist es aber nicht.')))}</ul><p>Mit den Symbolen am unteren Rand springst du direkt hin. Wische nach rechts, um einen Tag zurückzublättern.</p></div>
+<div><h2>Das steht jeden Tag drin</h2><ul>{''.join(f'<li>{icon(i)}<div><b>{n}</b>{x}</div></li>' for i, n, x in (('heute', 'Heute vor …', 'Was an diesem Tag geschah.'), ('schule-damals', 'Das Hauptblatt', 'Mal Schule, mal die eigene Gegend, mal ein großer Fund.'), ('nuss', 'Kleine Nuss für Nerds', 'Eine Frage, die Auflösung zum Aufklappen.'), ('wort', 'Wortgeschichte', 'Woher ein Wort kommt.'), ('fund', 'Fundstück', 'Etwas aus einer ganz anderen Ecke. Nicht an jedem Tag.'), ('platt', 'Platt, fast Englisch', 'Ein plattdeutsches Wort und sein englischer Verwandter.'), ('glauben', 'Kaum zu glauben', 'Klingt erfunden, ist es aber nicht.')))}</ul><p>Mit den Symbolen am unteren Rand springst du direkt hin. Wische nach rechts, um einen Tag zurückzublättern.</p></div>
 <div><h2>Woher das alles kommt</h2><p>Die Quellen stehen auf jedem Blatt ganz unten.</p><p>Wetterbilder und Figurenzahlen sind mit KI gezeichnet, frei nach gotischen Randfiguren und nach Landkarten um 1600.</p><p>Auf der Landkarte spricht das Wetter wie Johannes Kepler: Die Wörter stammen aus <a href="https://www.zobodat.at/pdf/Abhandlungen-Akademie-Bayern_25_0001-0061.pdf#page=24">seinen Vorhersagen für 1604 und 1624</a>.</p><p>Die Wetterdaten liefert <a href="https://open-meteo.com/">Open-Meteo.com</a>.</p></div>
 </div><div class="fuss"><button class="zu">Überspringen</button><span class="punkte" aria-hidden="true"></span><button class="weiter">Weiter</button></div></dialog>'''
 seite = f'''<!DOCTYPE html>

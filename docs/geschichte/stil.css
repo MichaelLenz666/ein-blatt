@@ -85,6 +85,8 @@ section>header em{font:700 19px/1.2 Alegreya,Georgia,serif;color:var(--druck)}
 .nuss summary{display:inline-block;list-style:none;background:var(--zweit);color:#16202a;padding:11px 20px;border-radius:3px}.nuss summary::-webkit-details-marker{display:none}
 .nuss .mehr a,.nuss small{color:inherit}.nuss .mehr a::after{color:var(--zweit)}
 .wort i{font-style:normal;font-weight:700;color:var(--druck)}.wort{border-top:0}
+.platt{border-top:0}.drei{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 14px;margin:4px 0 0;border-block:2px solid var(--ink);padding:14px 0 12px}.drei dt{font-size:14px;color:var(--soft)}.drei dd{margin:2px 0 0;font:800 clamp(21px,6.2vw,34px)/1.1 Alegreya,Georgia,serif}.drei.eng dd{font-size:clamp(17px,5vw,34px)}.drei div:first-child dd{color:var(--druck)}.drei small{display:block;font:400 15px/1.3 Alegreya,Georgia,serif;color:var(--soft);margin-top:4px}
+.platt .satz{border-left:3px solid var(--druck);padding-left:14px;color:var(--soft)}.satz i{display:block;font:700 22px/1.25 Alegreya,Georgia,serif;color:var(--ink)}
 .fund{background:var(--feld);border:0}.karte{background:var(--papier);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-7px;padding:24px 22px 16px}.karte h2{font-size:clamp(28px,5.4vw,36px)}
 .glauben{border-top:0}.glauben .ic{width:96px;height:96px;padding:9px}
 .ende{text-align:center;background:var(--feld);border:0}.ende .ic{margin:0 auto;width:72px;height:72px;background:none;fill:var(--druck);padding:0}.ende p{font:700 21px/1.3 Alegreya,Georgia,serif;margin:12px auto 0}.ende details{text-align:left}

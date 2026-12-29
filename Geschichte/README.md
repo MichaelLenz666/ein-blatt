@@ -36,3 +36,5 @@ Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskal
 - Einführung (`INTRO` in `bau.py`): erscheint beim ersten Start (`localStorage.intro`), danach über „Einführung ansehen“ am Ende des Blatts. Hinweise zu KI-Bildern, Kepler und Open-Meteo stehen dort.
 - Die Bilder sind mit GPT Image 2.6 (über Recraft) erzeugt, das steht auch auf der Seite.
 - Testleiste: Vor dem ersten Blatt (30.12.2026) und mit `?test` steht oben eine Leiste, mit der sich alle Tage und jedes Wetter ansehen lassen, auch in der App. Ab dem 30.12.2026 ist sie in der App weg.
+
+`texte/platt.txt`: Rubrik „Platt, fast Englisch“, ein Wort je Tag ab Neujahr 2027 in der Reihenfolge der Datei, Aufbau steht im Kopf der Datei.
