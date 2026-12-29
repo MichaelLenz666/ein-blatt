@@ -1,5 +1,5 @@
 import numpy as np, wave
-SR=44100; BPM=168; B=60/BPM; rng=np.random.default_rng(3)
+SR=44100; BPM=150; B=60/BPM; rng=np.random.default_rng(3)
 f=lambda m:440*2**((m-69)/12)
 def zupf(m,d,v=1,hell=.5):
     n=int(SR*max(d*1.0+.9,1.2)); p=SR/f(m); N=int(p); x=rng.uniform(-1,1,N); x=np.convolve(np.r_[x,x[:3]],[.25,.5,.25],'same')[:N]
@@ -31,40 +31,47 @@ def bumm(v=1,hoch=0):
     n=int(SR*.6); t=np.arange(n)/SR; ph=2*np.pi*np.cumsum((62+60*hoch)+70*np.exp(-t*35))/SR; return v*(np.sin(ph)*np.exp(-t*(8+10*hoch))+.12*rng.normal(0,1,n)*np.exp(-t*90))
 def schelle(v=1):
     n=int(SR*.22); t=np.arange(n)/SR; r=np.diff(rng.normal(0,1,n+2),2); r=r*(.5+.5*np.sin(2*np.pi*31*t)**2); return v*r*np.exp(-t*20)*.18
-L=int(SR*70); mix=np.zeros((L,2))
+L=int(SR*75); mix=np.zeros((L,2))
 def dazu(y,b,pan=0):
     i=int(b*B*SR); e=min(L,i+len(y)); y=y[:e-i]; mix[i:e,0]+=y*np.sqrt((1-pan)/2)*1.2; mix[i:e,1]+=y*np.sqrt((1+pan)/2)*1.2
-# Zum Geburtstag viel Glück in G, Auftakt auf Schlag 3
-HB=[(62,.5),(62,.5),(64,1),(62,1),(67,1),(66,2),(62,.5),(62,.5),(64,1),(62,1),(69,1),(67,2),(62,.5),(62,.5),(74,1),(71,1),(67,1),(66,1),(64,1),(72,.5),(72,.5),(71,1),(67,1),(69,1),(67,2)]
-UN=[55,50,50,55,55,60,57,55]  # Grundtöne je Takt
-# eigener Tanz als Zwischenspiel, dorisch
-TZ=[(67,1),(69,.5),(70,.5),(69,1),(67,1),(65,.5),(67,.5),(69,1),(74,1),(72,.5),(70,.5),(69,1),(67,2),(65,1),(67,1),(69,.5),(70,.5),(69,1),(67,1),(65,.5),(64,.5),(62,1),(65,1),(64,.5),(65,.5),(66,1),(67,3)]
-def spiel(N,b,ins,tr=0,v=1,pan=0,kurz=.92):
-    for m,d in N:
-        dazu(ins(m+tr,d*B*kurz,v*rng.uniform(.92,1.05)),b+rng.uniform(-.008,.008),pan); b+=d
-def takt(b,n,voll=1):
-    for k in range(n):
-        dazu(bumm(.75),b+3*k); 
-        if voll: dazu(bumm(.32,1),b+3*k+1.5); dazu(bumm(.4,1),b+3*k+2); dazu(schelle(.7),b+3*k+1,.4); dazu(schelle(.5),b+3*k+2,.4); dazu(schelle(.35),b+3*k+2.5,.4)
-def laute(b,G,v=.5):
+
+def warm(y,fc):
+    F=np.fft.rfft(y);q=np.fft.rfftfreq(len(y),1/SR);return np.fft.irfft(F/(1+(q/fc)**4)**.5,len(y))
+def fidel(m,d,v=1):
+    n=int(SR*(d+.1));t=np.arange(n)/SR;ph=2*np.pi*np.cumsum(f(m)*(1+.003*np.sin(2*np.pi*5*t)*np.clip(t*4-.5,0,1)))/SR;y=0
+    for h in range(1,16):
+        q=f(m)*h
+        if q>6000:break
+        y=y+np.sin(h*ph+h*h*.7)/h*(.5+np.exp(-((q-450)/250)**2)+.6*np.exp(-((q-1500)/600)**2))
+    return v*y*hk(d,.05,.1,n)*(1+.04*np.sin(2*np.pi*3*t))*.3
+def darm(m,d,v=1):return warm(zupf(m,d,1),1900)*v*1.6
+def holz(m,d,v=1):return warm(floete(m,d,v),2600)
+def trommel(v=1,h=0):return warm(bumm(v,h*.45),900)
+# Melodie von „Happy Birthday“ in g-dorisch (b statt h, f statt fis), Auftakt auf 3
+HB=[(62,.5),(62,.5),(64,1),(62,1),(67,1),(65,2),(62,.5),(62,.5),(64,1),(62,1),(69,1),(67,2),(62,.5),(62,.5),(74,1),(70,1),(67,1),(65,1),(64,1),(72,.5),(72,.5),(70,1),(67,1),(69,1),(67,2)]
+UN=[43,41,41,43,43,48,43,43]
+TZ=[(67,1),(69,.5),(70,.5),(69,1),(67,1),(65,.5),(67,.5),(69,1),(74,1),(72,.5),(70,.5),(69,1),(67,2),(65,1),(67,1),(69,.5),(70,.5),(69,1),(67,1),(65,.5),(64,.5),(62,1),(65,1),(64,.5),(65,.5),(65,1),(67,3)]
+def spiel(N,b,ins,tr=0,v=1,pan=0):
+    for m,d in N: dazu(ins(m+tr,d*B*.95,v*rng.uniform(.88,1.06)),b+rng.uniform(-.015,.015),pan); b+=d
+def takt(b,n):
+    for k in range(n): dazu(trommel(.8),b+3*k); dazu(trommel(.3,1),b+3*k+1.5); dazu(trommel(.42,1),b+3*k+2)
+def laute(b,G,v=.6):
     for k,g in enumerate(G):
-        for o,(q,m) in enumerate(((0,g),(1,g+7),(1.5,g+12),(2,g+(16 if g!=57 else 15)),(2.5,g+12))): dazu(zupf(m,1*B,v),b+3*k+q,-.45)
-b=0; takt(0,4,0); takt(6,2); laute(0,[55,55,55,55],.45)
-def borduen(b,t): dazu(leier(43,t*3*B+.3,.35),b,.2); dazu(leier(50,t*3*B+.3,.3),b,.25)
-borduen(0,4); b=12
-def strophe(b,wer):
-    borduen(b,8); takt(b,8); laute(b,UN)
-    for ins,tr,v,pan in wer: spiel(HB,b-1,ins,tr,v,pan)
-strophe(b,[(floete,12,.5,.15)]); b+=24
-strophe(b,[(floete,12,.45,.3),(schalmei,0,.5,-.15)]); b+=24
-borduen(b,9); takt(b,9); laute(b,[55,53,55,53,55,53,50,55,55],.45); spiel(TZ[:],b,floete,12,.45,.2); b+=27
-strophe(b,[(schalmei,0,.5,-.2),(schalmei,-5,.28,.3),(floete,12,.5,.1)]); b+=24
-for m in(43,55,59,62,67): dazu(zupf(m,3,.6),b,-.3)
-dazu(bumm(1),b); dazu(schelle(1),b,.4)
-ende=int((b+4)*B*SR); mix=mix[:ende+int(SR*.8)]
+        for q,m in ((0,g),(0,g+12),(1,g+19),(1.5,g+24),(2,g+19),(2.5,g+24)): dazu(darm(m,B,v*rng.uniform(.85,1.05)),b+3*k+q,-.35)
+def bord(b,t):
+    for m,v in((43,.3),(50,.26),(55,.12)): dazu(warm(leier(m,t*3*B+.4,v),1500),b,.25)
+b=0; laute(0,[43,43,43,43]); bord(6,2); takt(6,2); b=12
+def str_(b,W): bord(b,8);takt(b,8);laute(b,UN);[spiel(HB,b-1,*w) for w in W]
+str_(b,[(fidel,0,.7,.1)]); b+=24
+str_(b,[(fidel,0,.55,.2),(fidel,-5,.38,-.2),(holz,12,.28,.05)]); b+=24
+bord(b,9);takt(b,9);laute(b,[43,41,43,41,43,41,43,43,43]);spiel(TZ,b,holz,12,.34,.15);spiel(TZ,b,fidel,0,.3,-.15); b+=27
+str_(b,[(fidel,0,.65,-.1),(fidel,-5,.4,.25),(holz,12,.3,0)]); b+=24
+for m in(43,50,55,62,67): dazu(darm(m,4,.7),b,-.2)
+dazu(trommel(1),b)
+ende=int((b+5)*B*SR); mix=mix[:ende+int(SR*.8)]
 # Hall eines Saals
 n=int(SR*1.5); t=np.arange(n)/SR; out=mix*.8
 for c in(0,1):
-    ir=rng.normal(0,1,n)*np.exp(-t*4.2); ir=np.convolve(ir,np.ones(6)/6,'same'); N=len(mix)+n; w=np.fft.irfft(np.fft.rfft(mix[:,c],N)*np.fft.rfft(ir,N),N)[:len(mix)]; out[:,c]+=w/np.abs(w).max()*np.abs(mix[:,c]).max()*.28
+    ir=rng.normal(0,1,n)*np.exp(-t*3.4); ir=np.convolve(ir,np.ones(14)/14,'same'); N=len(mix)+n; w=np.fft.irfft(np.fft.rfft(mix[:,c],N)*np.fft.rfft(ir,N),N)[:len(mix)]; out[:,c]+=w/np.abs(w).max()*np.abs(mix[:,c]).max()*.34
 out=np.tanh(out/np.percentile(np.abs(out),99.7)*.85); out[-int(SR*.8):]*=np.linspace(1,0,int(SR*.8))[:,None]
-w=wave.open('selbst.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*30000).astype('<i2').tobytes()); w.close(); print(len(out)/SR)
+w=wave.open('vorlage2.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*30000).astype('<i2').tobytes()); w.close(); print(len(out)/SR)
