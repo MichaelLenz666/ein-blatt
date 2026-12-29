@@ -81,7 +81,7 @@ public final class ReaderActivity extends Activity {
                     try {
                         InputStream file = web.open(path.substring(1));
                         String type = mediaType(path);
-                        String charset = type.startsWith("image/") || type.startsWith("font/") ? null : "UTF-8";
+                        String charset = type.startsWith("image/") || type.startsWith("font/") || type.startsWith("audio/") ? null : "UTF-8";
                         return new WebResourceResponse(type, charset, file);
                     } catch (IOException ignored) { }
                 }
@@ -128,6 +128,7 @@ public final class ReaderActivity extends Activity {
         if (p.endsWith(".jpg") || p.endsWith(".jpeg")) return "image/jpeg";
         if (p.endsWith(".png")) return "image/png";
         if (p.endsWith(".webp")) return "image/webp";
+        if (p.endsWith(".mp3")) return "audio/mpeg";
         if (p.endsWith(".woff2")) return "font/woff2";
         return "text/html";
     }
