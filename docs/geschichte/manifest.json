@@ -830,7 +830,7 @@
   "einfuehrung/vettern.webp": "bb84fba17f1664126ed03de83e50326b6a7d5b52d36825ea33f33bb6cb7c272e",
   "index.html": "9f7b435b804c34352b454a9946acca622e7e1b9494beb845e40262a291de98f0",
   "lesen.js": "e8c5b7269f8a644bf6290354b14390b69cb1811b1c1d1c9e00a0014b1c5bc487",
-  "musik.mp3": "c53c12fd0f583ae531a6958cd7b7b74e23dc11959b4e6c8972b6ea381ad957c4",
+  "musik.mp3": "33ee6a4c2657caecf2eb8258190a19290177faeb030d51aab4470f3a1a3ae86a",
   "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
@@ -922,5 +922,5 @@
   "ziffer/mittelalter-9.webp": "f8b9a676262f29927d28d6b86ffb96545a24551b86139e3e4779095c9e5cd819"
  },
  "minApp": 1,
- "version": 45
+ "version": 46
 }
