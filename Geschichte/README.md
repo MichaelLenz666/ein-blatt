@@ -37,4 +37,4 @@ Unter dem Tagessatz steht das Datum im römischen Kalender und im Revolutionskal
 - Die Bilder sind mit GPT Image 2.6 (über Recraft) erzeugt, das steht auch auf der Seite.
 - Testleiste: Vor dem ersten Blatt (30.12.2026) und mit `?test` steht oben eine Leiste, mit der sich alle Tage und jedes Wetter ansehen lassen, auch in der App. Ab dem 30.12.2026 ist sie in der App weg.
 
-`texte/platt.txt`: Rubrik „Platt, fast Englisch“, ein Wort je Tag ab Neujahr 2027 in der Reihenfolge der Datei, Aufbau steht im Kopf der Datei.
+`texte/platt.txt`: Rubrik „Platt, fast Englisch“, ein Wort je Tag ab 30.12.2026 in der Reihenfolge der Datei, Aufbau steht im Kopf der Datei.

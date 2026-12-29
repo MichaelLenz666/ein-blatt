@@ -1,7 +1,9 @@
-# Platt, fast Englisch: ein Wort je Tag ab 1. Januar 2027, in dieser Reihenfolge.
+# Platt, fast Englisch: ein Wort je Tag ab 30. Dezember 2026, in dieser Reihenfolge.
 # Zeile „# Thema|Erklärung“ beginnt eine neue Woche (Montag). Felder: Münsterland|Emsland|Englisch|Hochdeutsch|Text|Satz|Übersetzung
 # Emsland nach Bernd Kuper, Plattdeutsches Wörterbuch (Wippingen 2022). Übungssätze selbst gebildet.
 ## Zum Auftakt|Platt ist kein verbogenes Hochdeutsch. Es ist dem Englischen in vielem näher als dem Hochdeutschen.
+Geburtsdag||birthday|Geburtstag|Den zweiten Teil teilen sich Platt und Englisch: Dag und day. Beim ersten hängte das Englische ein th an, das wohl die Wikinger mitbrachten. Der birthday suit, der Geburtstagsanzug, ist übrigens gar keiner: So nennt man es, wenn jemand nichts anhat.|Viëll Glück to’n Geburtsdag!|Viel Glück zum Geburtstag!
+lest|lest|last|letzt|Das Letzte ist das Späteste: late, later, last. Auch auf Platt ist die Reihe noch vollständig, „laat, läter, lest“. Im Hochdeutschen heißt es spät und später, und das Wort letzt steht ganz allein da.|Vandage is de leste Dag van’t Jaor.|Heute ist der letzte Tag des Jahres.
 nie|näi|new|neu|Das Englische sprach das Wort früher fast so aus, wie es geschrieben wird, mit hörbarem w. Alle drei Formen gehen auf dasselbe alte Wort zurück.|Prost Niejaor!|Prost Neujahr!
 Jaor|Joahr|year|Jahr|Wo das Deutsche ein J schreibt, schreibt das Englische oft ein y: Jahr und year, jung und young, Joch und yoke. Gesprochen ist es derselbe Laut.|Dat Jaor is no jung.|Das Jahr ist noch jung.
 guet|gaut|good|gut|Steigern lässt sich das Wort in keiner der drei Sprachen regelmäßig: guet und biätter, good und better, gut und besser. Der Fehler im System ist also uralt.|Et geiht mi guet.|Es geht mir gut.
