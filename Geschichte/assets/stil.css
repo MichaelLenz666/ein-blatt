@@ -29,7 +29,9 @@ p{margin:12px 0;max-width:66ch}a{color:inherit;text-underline-offset:3px;text-de
 small{font-size:15px;color:var(--soft)}
 :focus-visible{outline:3px solid var(--druck);outline-offset:2px}
 article,.wahl,.hinweis,.farben{max-width:760px;margin-inline:auto}
-article{background:var(--papier);overflow:hidden}
+article{background:var(--papier);overflow:hidden;touch-action:pan-y pinch-zoom}
+@media (prefers-reduced-motion:no-preference){article.von-links{animation:herein .28s ease-out;--her:-60px}article.von-rechts{animation:herein .28s ease-out;--her:60px}}
+@keyframes herein{from{transform:translateX(var(--her));opacity:0}}
 .ic{display:block;width:50px;height:50px;padding:6px;border-radius:4px;background:var(--druck);fill:var(--papier);flex:none}
 /* Tag wählen */
 .wahl{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:44px 1fr 44px 50px;background:var(--kopf);color:var(--auf)}

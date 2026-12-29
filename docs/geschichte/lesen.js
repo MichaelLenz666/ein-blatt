@@ -27,6 +27,12 @@ const D=A.filter(a=>TEST||a.dataset.d<=heute);if(!D.length)D.push(A[0]);
 D.forEach(a=>{const t=a.querySelector('header p').textContent;S.add(new Option(innerWidth<400?t.replace(/^(\S\S)\S*,/,'$1.,'):t,a.dataset.d))});
 function zeig(i,o){A.forEach(a=>{a.hidden=a!==D[i]});S.selectedIndex=i;register(D[i]);Z.disabled=!i;V.disabled=i===D.length-1;if(o)scrollTo(0,0)}
 S.onchange=()=>zeig(S.selectedIndex,1);Z.onclick=()=>zeig(S.selectedIndex-1,1);V.onclick=()=>zeig(S.selectedIndex+1,1);
+// Wischen: nach rechts einen Tag zurück, nach links einen vor. Am Bildrand gehört die Geste dem Handy
+{let t0=null;const o={passive:true};document.addEventListener('touchstart',e=>{const t=e.touches[0];t0=e.touches.length===1&&e.target.closest('article')&&t.clientX>24&&t.clientX<innerWidth-24?[t.clientX,t.clientY,Date.now()]:null},o);
+  document.addEventListener('touchcancel',()=>{t0=null},o);
+  document.addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],x=t.clientX-t0[0],y=t.clientY-t0[1],z=Date.now()-t0[2],n=S.selectedIndex+(x>0?-1:1);t0=null;
+    if(Math.abs(x)<60||Math.abs(x)<2*Math.abs(y)||z>800||!D[n]||String(getSelection()))return;
+    zeig(n,1);const a=D[n],k=x>0?'von-links':'von-rechts';a.classList.add(k);a.addEventListener('animationend',()=>a.classList.remove(k),{once:true})},o)}
 const h=D.findIndex(a=>a.dataset.d===heute);
 zeig(h>=0?h:TEST?0:D.length-1);
 document.querySelector('.hinweis').hidden=h>=0||TEST||heute<A[0].dataset.d;
@@ -34,6 +40,16 @@ document.querySelector('.hinweis').hidden=h>=0||TEST||heute<A[0].dataset.d;
 window.tagPruefen=()=>{if(datum()!==heute)location.reload()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tagPruefen()});
 const W=c=>c<1?'sonnig':c<2?'meist sonnig':c<3?'teils bewölkt':c<4?'bedeckt':c<50?'neblig':c===56||c===57||c===66||c===67?'gefrierender Regen':c<68?'Regen':c<78?'Schnee':c<83?'Schauer':c<87?'Schneeschauer':'Gewitter';
+// Der Tageswert von Open-Meteo nennt das schlimmste Wetter des Tages, auch wenn es nur nachts eine Stunde tröpfelt.
+// Deshalb aus den Stunden von 6 bis 22 Uhr: Nass wird das Bild ab 50 % Regenwahrscheinlichkeit, sonst zählt das vorherrschende trockene Wetter
+const TAGESWETTER=j=>{const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]},H=j.hourly;
+  const c=H?H.weather_code.slice(6,23).filter(x=>x!=null):[];if(!c.length)return d;
+  const w=H.precipitation_probability.slice(6,23).filter(x=>x!=null);if(w.length)d.regen=Math.max(...w);
+  const oft=l=>l.sort((a,b)=>l.filter(x=>x===b).length-l.filter(x=>x===a).length||b-a)[0],nass=c.filter(x=>x>50);
+  if(d.regen>=50&&nass.length)d.code=nass.find(x=>x>94)||oft(nass);
+  else if(d.regen>=70)d.code=d.max<=1?73:61;
+  else{const t=H.weather_code.slice(8,18).map(x=>x>50?3:x);d.code=t.filter(x=>x>44).length>3?45:t.filter(x=>x<2).length*2>=t.length?1:t.filter(x=>x===3).length*2>=t.length?3:2}
+  return d};
 // Wetterbild nach Wettercode und Böen (km/h)
 const LAGE=(c,b)=>c>94?'gewitter':c>70&&c<78||c===85||c===86?'schnee':b>=60?'sturm':c>50?'regen':c>44?'nebel':c>1?'wolken':'sonne';
 const MBH='https://weirdmedievalguys.substack.com/p/how-to-interpret-medieval-marginalia',WIKI='https://de.wikipedia.org/wiki/';
@@ -200,8 +216,8 @@ if(TESTZEIT){const t=m('div',document.body,'','test');document.body.prepend(t);
   TW.onchange=()=>{const w=TW.value&&JSON.parse(TW.value),d=w?{code:w[0],min:w[1],max:w[2],regen:w[3],boen:w[4]}:ECHT;D.forEach(a=>wetter(a.querySelector('.wx'),d))};
   if(!TESTSEITE)m('small',t,'Testleiste. Sie verschwindet am 30. Dezember von selbst.')}
 const wt=heute<A[0].dataset.d?0:h;
-if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
-  const y=j.daily,d={code:y.weather_code[0],min:y.temperature_2m_min[0],max:y.temperature_2m_max[0],regen:y.precipitation_probability_max[0],boen:y.wind_gusts_10m_max[0]};
+if(wt>=0)fetch('https://api.open-meteo.com/v1/forecast?latitude=52.09&longitude=7.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&hourly=weather_code,precipitation_probability&timezone=Europe%2FBerlin&forecast_days=1').then(r=>r.json()).then(j=>{
+  const d=TAGESWETTER(j);
   // Mit ?test bekommt jeder Tag die Vorhersage von heute, damit überall ein Bild zu sehen ist
   ECHT=d;if(!TW||!TW.value)(TEST?D:[D[wt]]).forEach(a=>wetter(a.querySelector('.wx'),d));if(h>=0){ALTWETTER[heute]=d;Object.keys(ALTWETTER).sort().slice(0,-60).forEach(k=>delete ALTWETTER[k]);try{localStorage.wetter=JSON.stringify(ALTWETTER)}catch(e){}}}).catch(()=>{});
 // Einführung: beim ersten Start, danach über den Knopf am Ende des Blatts

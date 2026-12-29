@@ -816,8 +816,8 @@
   "bilder/J1229h1.jpg": "08854ed927df69f75d8d62e0463629b647af3c1d41858c6dd66d944f9cc68e09",
   "bilder/J1229k11.jpg": "784bb0b8f092dde9eeb215b93c669a46b4188ea8760a4756cd3e2f5d8deb78cc",
   "bilder/J1230k1.jpg": "08242ceecdd30f352d5fd24316526200c202320ff7f317978e47723350e2688b",
-  "index.html": "c0acc6764becd7773c0be1ee900d39444cda860f3bf2e61d7f9b714048bb4c8e",
-  "lesen.js": "afc598890bc58c43ba4f1fa114f19e0281881e77c9f36cc928e8d2640a33af14",
+  "index.html": "b8c574fdd36180bc1d4a40eb646dfe7f9928135a672a90fcf668897a2e5b0056",
+  "lesen.js": "be5257c45539190710b59b73166719da257f65c83bc97a0d0c071f82c6c9e375",
   "schrift/LIZENZ-IM-Fell.txt": "8548dead93b1e3272e6f107452f8f3698627b21172b91f7b0fbd505c394bd6d2",
   "schrift/LIZENZ-UnifrakturCook.txt": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
   "schrift/LIZENZ.txt": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
@@ -834,7 +834,7 @@
   "schrift/im-fell-double-pica-latin-400-italic.woff2": "183167928fea165097ebf1e8579654881cfa99e7be0746f815bc8e229bf99bab",
   "schrift/im-fell-double-pica-latin-400-normal.woff2": "bca4d422a885a5d968bdf4831252810f73deb237fd3141b5821b2a0f838790fd",
   "schrift/unifrakturcook-latin-700-normal.woff2": "ff0cd7b4edd854691c8df41a75bc0ea68bb379e19a5d6802b49bf684873b795f",
-  "stil.css": "efc4e76d85654dca6b7fccaeafaebc5e5e52a1c1d15b117874ecd968c9733636",
+  "stil.css": "36c16d2f56f0b0ad73359193f80722c442a0f8cf8caf57c99e9420a239ff42b6",
   "wetterbild/dreikoenig-regen.webp": "c706cb9e96141843fc9b510013de71667d0665130f24025ba61d67c7c9d4122e",
   "wetterbild/dreikoenig-schnee.webp": "3f8d4db687c255723a625eb1ed8607959e2acde840c5c936178755c26d34db82",
   "wetterbild/dreikoenig-sonne.webp": "7bb0a9230ade27532b603dd87381ed8c0aae4efcfedf0b6b7d266f0aa6712135",
@@ -909,5 +909,5 @@
   "ziffer/mittelalter-9.webp": "f8b9a676262f29927d28d6b86ffb96545a24551b86139e3e4779095c9e5cd819"
  },
  "minApp": 1,
- "version": 38
+ "version": 39
 }
