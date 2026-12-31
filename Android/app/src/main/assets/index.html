@@ -564,11 +564,14 @@ aside.memorial .memorial-more ul{margin-top:6px}
 .glance span{display:block;font-size:14px;color:var(--muted);line-height:1.3}
 .lesen-kurz:not(.offen) .rest{display:none!important}
 .weiter{display:block;width:100%;margin:14px 0 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--k,#5d6b2f) 8%,#fffdf8);color:var(--k,#5d6b2f);font:600 17px system-ui;cursor:pointer}
-.archiv-card details.archiv summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}.archiv-card details.archiv summary::-webkit-details-marker{display:none}
-.archiv-card summary h2{margin:0;flex:1}.archiv-sub{font-size:15px;color:var(--muted)}.archiv-card details[open] .apo-chevron{transform:rotate(90deg)}
-#archiv-list{list-style:none;margin:14px 0 0;padding:0}#archiv-list li{border-top:1px solid #e6e0d2}
-#archiv-list button{all:unset;box-sizing:border-box;display:flex;gap:12px;align-items:baseline;width:100%;padding:12px 2px;cursor:pointer;font-size:17px;line-height:1.35}
-#archiv-list .when{flex:0 0 7.2em;font-weight:700;color:var(--accent,#4a3a2a)}#archiv-list .what{flex:1}
+.archiv-leiste{margin:4px 0 24px}.archiv-kopf{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 10px;font:800 14px/1.2 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#5d6b2f}
+.archiv-kopf small{font:500 14px system-ui;letter-spacing:0;text-transform:none;color:var(--muted)}
+#archiv-list{list-style:none;margin:0 calc(-1 * clamp(20px,6vw,48px));padding:6px clamp(20px,6vw,48px) 12px;scroll-padding:0 clamp(20px,6vw,48px);display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+#archiv-list li{flex:0 0 auto;display:flex;scroll-snap-align:start}
+#archiv-list button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;width:112px;min-height:150px;background:#fffdf8;border:1px solid #e3dccb;border-radius:12px;overflow:hidden;box-shadow:0 2px 0 #e8e1d0,0 4px 0 #f1ebdd;cursor:pointer;text-align:center}
+#archiv-list .mon{background:#7a2a24;color:#fbf3e4;font:700 12px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;padding:7px 4px 6px;border-bottom:2px dashed #fbf3e4}
+#archiv-list .tag{font:700 40px/1 Georgia,serif;color:#3a2a22;margin:10px 0 2px}#archiv-list .wd{font:600 12px system-ui;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+#archiv-list .what{font:500 13px/1.3 system-ui;color:#3a3a34;padding:8px 8px 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #archiv-view{position:fixed;inset:0;z-index:50;overflow-y:auto;background:var(--bg,#f8f6ef);-webkit-overflow-scrolling:touch}
 .archiv-inner{max-width:740px;margin:auto;padding:18px clamp(16px,5vw,40px) 48px}
 #archiv-back,.archiv-back2{font:600 17px system-ui;padding:10px 16px;border-radius:12px;border:1px solid #d8d0bf;background:#fffdf8;color:inherit;cursor:pointer}
@@ -644,6 +647,7 @@ body.archiv-offen{overflow:hidden}
 <section class="lesen-kurz story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="story-ico">📖</span><span class="label">Heute vor …</span></h2><time class="date" id="date"></time><article id="story"></article><button type="button" class="weiter" hidden>Weiterlesen</button></section>
 <section class="lesen-kurz daycard theme-nature" id="nature" hidden><h2><span class="ico" aria-hidden="true" id="nature-ico">🐦</span><span class="label" id="nature-kind">Natur des Tages</span></h2>
 <div id="nature-body"></div><button type="button" class="weiter" hidden>Weiterlesen</button></section>
+<section class="archiv-leiste" id="archiv-card" hidden><h2 class="archiv-kopf"><span>Frühere Blätter</span><small>zum Nachlesen antippen</small></h2><ul id="archiv-list"></ul></section>
 </div>
 <div class="kap kap-region" style="--k:#7a2a24"><h2 class="kapitel"><span>Aus der Region</span></h2>
 <aside class="memorial"><h2><span class="ico" aria-hidden="true">🕯️</span><span class="label">Gedenkportal</span></h2><p>Gedenkseiten bei Volkery</p><ul id="memorial-list"></ul><details class="bins-more memorial-more" id="memorial-more" hidden><summary>Weitere Gedenkseiten</summary><ul id="memorial-rest"></ul></details><small id="memorial-status"></small><a href="https://gemeinsam-trauern.volkery-bestattungen.de/">Zum Gedenkportal von Volkery</a></aside>
@@ -666,7 +670,6 @@ body.archiv-offen{overflow:hidden}
 <ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
 <small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a></small></details></section>
 </div>
-<section class="daycard archiv-card" id="archiv-card" hidden><details class="archiv"><summary><h2><span class="ico" aria-hidden="true">🗂️</span><span class="label">Frühere Blätter</span></h2><span class="archiv-sub">Zum Nachlesen</span><span class="apo-chevron" aria-hidden="true">›</span></summary><ul id="archiv-list"></ul></details></section>
 <div id="archiv-view" hidden><div class="archiv-inner"><button type="button" id="archiv-back">‹ Zurück zu heute</button>
 <p class="archiv-kicker">Früheres Blatt</p><h2 id="archiv-date"></h2>
 <section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="archiv-ico">📖</span><span class="label">Heute vor …</span></h2><article id="archiv-story"></article></section>
@@ -1124,7 +1127,11 @@ function renderArchive(today) {
   list.replaceChildren(...past.map(d => {
     const li = node("li", ""), b = document.createElement("button");
     b.type = "button";
-    b.append(node("span", dateLabel(d.date).replace(/^\w+,\s*/, "").replace(/\s*\d{4}$/, ""), "when"), node("span", (d.ico ? d.ico + " " : "") + d.title, "what"));
+    const dt = new Date(d.date + "T12:00:00Z");
+    b.setAttribute("aria-label", dateLabel(d.date) + ": " + d.title);
+    b.append(node("span", dt.toLocaleDateString("de-DE", { month: "short", timeZone: "UTC" }).replace(".", ""), "mon"),
+      node("span", String(dt.getUTCDate()), "tag"), node("span", dt.toLocaleDateString("de-DE", { weekday: "short", timeZone: "UTC" }).replace(".", ""), "wd"),
+      node("span", (d.ico ? d.ico + " " : "") + d.title, "what"));
     b.addEventListener("click", () => openArchive(d));
     li.append(b); return li;
   }));
