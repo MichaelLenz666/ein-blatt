@@ -211,6 +211,7 @@ section.daycard.weather{background:linear-gradient(180deg,var(--navy),var(--navy
 .now .range{font-size:15px;color:#b9cadb;white-space:pre}
 .weather .weather-hourly{border-top:1px solid #ffffff22;margin:12px -18px 0;padding:4px 18px 10px}
 .weather .weather-hourly h3{display:none}
+.weather .weather-hourly a.weather-more{display:block;text-align:right;margin:8px 2px 0;font:500 14px system-ui;color:#cfe0ea;text-decoration:none}
 .weather .weather-hour{background:transparent;min-width:58px;gap:4px;padding:6px 2px}
 .weather .weather-hour:first-child .weather-hour-time{color:#ffd76a;font-weight:700}
 .weather .weather-hour strong{font:400 21px system-ui;color:#fff}
@@ -870,7 +871,12 @@ function hourlyForecast(live) {
     }
     strip.append(item);
   }
-  group.append(title,strip);
+  // Antippen der Vorhersage öffnet WetterOnline für Ochtrup (App, falls installiert, sonst Browser)
+  const more=node('a','Mehr bei WetterOnline ↗','weather-more');
+  more.href='https://www.wetteronline.de/wetter/ochtrup';
+  strip.style.cursor='pointer';
+  strip.addEventListener('click',()=>more.click());
+  group.append(title,strip,more);
   if (rows.some(hour=>Number.isFinite(hour.rain))) group.setAttribute('title','💧 Niederschlagswahrscheinlichkeit');
   return group;
 }
