@@ -564,6 +564,17 @@ aside.memorial .memorial-more ul{margin-top:6px}
 .glance span{display:block;font-size:14px;color:var(--muted);line-height:1.3}
 .lesen-kurz:not(.offen) .rest{display:none!important}
 .weiter{display:block;width:100%;margin:14px 0 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--k,#5d6b2f) 8%,#fffdf8);color:var(--k,#5d6b2f);font:600 17px system-ui;cursor:pointer}
+.archiv-card details.archiv summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}.archiv-card details.archiv summary::-webkit-details-marker{display:none}
+.archiv-card summary h2{margin:0;flex:1}.archiv-sub{font-size:15px;color:var(--muted)}.archiv-card details[open] .apo-chevron{transform:rotate(90deg)}
+#archiv-list{list-style:none;margin:14px 0 0;padding:0}#archiv-list li{border-top:1px solid #e6e0d2}
+#archiv-list button{all:unset;box-sizing:border-box;display:flex;gap:12px;align-items:baseline;width:100%;padding:12px 2px;cursor:pointer;font-size:17px;line-height:1.35}
+#archiv-list .when{flex:0 0 7.2em;font-weight:700;color:var(--accent,#4a3a2a)}#archiv-list .what{flex:1}
+#archiv-view{position:fixed;inset:0;z-index:50;overflow-y:auto;background:var(--bg,#f8f6ef);-webkit-overflow-scrolling:touch}
+.archiv-inner{max-width:740px;margin:auto;padding:18px clamp(16px,5vw,40px) 48px}
+#archiv-back,.archiv-back2{font:600 17px system-ui;padding:10px 16px;border-radius:12px;border:1px solid #d8d0bf;background:#fffdf8;color:inherit;cursor:pointer}
+.archiv-back2{display:block;margin:24px auto 0}.archiv-kicker{margin:22px 0 0;font:800 13px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#archiv-date{margin:4px 0 18px;font:700 26px/1.25 Georgia,serif}#archiv-view .story-card,#archiv-view .daycard{margin-bottom:24px}
+body.archiv-offen{overflow:hidden}
 .blatt-ende{text-align:center;margin:34px 0 8px;font:italic 18px/1.5 Georgia,serif;color:var(--muted)}
 .blatt-ende::before{content:"✂ · · · · · · · · · · · ·";display:block;letter-spacing:.2em;font-style:normal;color:#c9bca8;margin-bottom:10px}
 
@@ -655,6 +666,12 @@ aside.memorial .memorial-more ul{margin-top:6px}
 <ul id="pharmacies"></ul><small class="source" id="apo-state"></small>
 <small class="source"><a href="https://www.aponet.de/notdienstsuche/48607-Ochtrup">Alle Notdienste bei aponet ↗</a></small></details></section>
 </div>
+<section class="daycard archiv-card" id="archiv-card" hidden><details class="archiv"><summary><h2><span class="ico" aria-hidden="true">🗂️</span><span class="label">Frühere Blätter</span></h2><span class="archiv-sub">Zum Nachlesen</span><span class="apo-chevron" aria-hidden="true">›</span></summary><ul id="archiv-list"></ul></details></section>
+<div id="archiv-view" hidden><div class="archiv-inner"><button type="button" id="archiv-back">‹ Zurück zu heute</button>
+<p class="archiv-kicker">Früheres Blatt</p><h2 id="archiv-date"></h2>
+<section class="story-card"><h2 class="story-label"><span class="ico" aria-hidden="true" id="archiv-ico">📖</span><span class="label">Heute vor …</span></h2><article id="archiv-story"></article></section>
+<section class="daycard theme-nature" id="archiv-nature" hidden><h2><span class="ico" aria-hidden="true" id="archiv-nature-ico">🐦</span><span class="label" id="archiv-nature-kind">Natur des Tages</span></h2><div id="archiv-nature-body"></div></section>
+<button type="button" class="archiv-back2">‹ Zurück zu heute</button></div></div>
 <p class="blatt-ende">Das war dein Blatt für heute.<br>Morgen gibt es ein neues.</p>
 </div><footer class="credits"><details class="credits-more"><summary id="credits-title">Quellen und Hinweise</summary>
 <ul>
@@ -1017,14 +1034,14 @@ async function showPlatt(date) {
 }
 // ---- Natur des Tages / Rätsel zum Wochenende (content/natur.json) ----
 let natureData;
-async function showNature(date) {
-  const card = get("nature"), body = get("nature-body");
+async function showNature(date, pre = "") {
+  const card = get(pre + "nature"), body = get(pre + "nature-body");
   try {
     natureData ??= load("content/natur.json", "json");
     const e = (await natureData)[date];
     if (!e) { card.hidden = true; return; }
-    get("nature-ico").textContent = e.ico || "🌿";
-    get("nature-kind").textContent = e.kind;
+    get(pre + "nature-ico").textContent = e.ico || "🌿";
+    get(pre + "nature-kind").textContent = e.kind;
     const parts = [node("h3", e.title, "nature-title")];
     if (e.img) {
       const fig = node("figure", "", "nature-img"), img = document.createElement("img");
@@ -1090,6 +1107,7 @@ async function render() {
   get("story").textContent = "Das Blatt wird geladen …";
   historic(day, request);
   showNature(day.date);
+  renderArchive(today);
   showPlatt(day.date); showSky(day.date);
   forecast(day, today, request);
   try {
@@ -1099,6 +1117,40 @@ async function render() {
     if (request === revision) get("story").textContent = "Dieses Blatt konnte gerade nicht geladen werden.";
   }
 }
+// ---- Frühere Blätter: nur vergangene Tage, mit Heute vor … und Natur des Tages ----
+function renderArchive(today) {
+  const past = days.filter(d => d.date < today).reverse();
+  const list = get("archiv-list");
+  list.replaceChildren(...past.map(d => {
+    const li = node("li", ""), b = document.createElement("button");
+    b.type = "button";
+    b.append(node("span", dateLabel(d.date).replace(/^\w+,\s*/, "").replace(/\s*\d{4}$/, ""), "when"), node("span", (d.ico ? d.ico + " " : "") + d.title, "what"));
+    b.addEventListener("click", () => openArchive(d));
+    li.append(b); return li;
+  }));
+  get("archiv-card").hidden = !past.length;
+}
+async function openArchive(d, fromHistory = false) {
+  const view = get("archiv-view");
+  get("archiv-date").textContent = dateLabel(d.date);
+  get("archiv-ico").textContent = d.ico || "📖";
+  get("archiv-story").textContent = "Das Blatt wird geladen …";
+  view.hidden = false; view.scrollTop = 0; document.body.classList.add("archiv-offen");
+  if (!fromHistory) history.pushState({ archiv: d.date }, "");
+  showNature(d.date, "archiv-");
+  try {
+    const html = await load("content/" + d.date + ".html", "text").catch(() => load("content/" + d.date.slice(-2) + ".html", "text"));
+    get("archiv-story").innerHTML = html; await addTag(d.date, get("archiv-story"));
+  } catch { get("archiv-story").textContent = "Dieses Blatt konnte gerade nicht geladen werden."; }
+}
+function closeArchive() {
+  get("archiv-view").hidden = true; document.body.classList.remove("archiv-offen");
+}
+for (const b of document.querySelectorAll("#archiv-back, .archiv-back2")) b.addEventListener("click", () => history.state?.archiv ? history.back() : closeArchive());
+window.addEventListener("popstate", e => {
+  const d = e.state?.archiv && days.find(x => x.date === e.state.archiv);
+  if (d) openArchive(d, true); else closeArchive();
+});
 window.addEventListener("hashchange", render);
 fetch("manifest.json",{cache:"no-store"}).then(r=>r.json()).then(m=>{get("page-version").textContent="Seitenversion "+m.version;}).catch(()=>{});
 selectedDate.addEventListener("change", render);
